@@ -1,0 +1,375 @@
+{
+  "version": "0.0.61",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "scope": "GCC/Linux/shims per-function frames; not AppleClang or total call-chain stack",
+  "reports": [
+    {
+      "unit": "Ath9kPCITX",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "bool Ath9kPCIDevice::prepareStationTX()",
+          "bytes": 1376,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::configureStationTX()",
+          "bytes": 1376,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1216,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::serviceStationTX(uint64_t, bool)",
+          "bytes": 736,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9k::Station::State::configure(const Ath9k::Station::Config&)",
+          "bytes": 592,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::harvestStationAggregate(uint64_t)",
+          "bytes": 288,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002TX::stop(const Bus&, StopReport*)",
+          "bytes": 224,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::LegacyRateControl::Plan Ath9k::LegacyRateControl::State::select(uint16_t, uint64_t)",
+          "bytes": 224,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIStation",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "AthSecurity::Supplicant<Crypto>::Result AthSecurity::Supplicant<Crypto>::receive(const uint8_t*, size_t) [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 2096,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::stationLinkUpdate()",
+          "bytes": 1840,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9k::LegacyRateControl::State::configure(const uint8_t*, unsigned int, uint8_t, bool)",
+          "bytes": 816,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Crypto::hmac(const uint8_t*, size_t, const uint8_t*, size_t, uint8_t*)",
+          "bytes": 560,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9k::Crypto::SHA1::transform()",
+          "bytes": 400,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Crypto::ccm(bool, const uint8_t*, const uint8_t*, const uint8_t*, size_t, const uint8_t*, size_t, uint8_t*, uint8_t*)",
+          "bytes": 384,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Crypto::decrypt(const uint8_t*, const uint8_t*, uint8_t*)",
+          "bytes": 224,
+          "allocation": "static"
+        },
+        {
+          "function": "size_t Ath9k::CCMP::decrypt(State&, const uint8_t*, size_t, uint8_t*, size_t)",
+          "bytes": 224,
+          "allocation": "dynamic,bounded"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIRecovery",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "bool Ath9kPCIDevice::completeOperationalReset(uint32_t)",
+          "bytes": 2080,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::resetOperationalHardware(uint32_t&, bool)",
+          "bytes": 224,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::recoverRXDMA(bool)",
+          "bytes": 128,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::expect(const Bus&, uint32_t, uint32_t, uint32_t, State&, uint32_t*)",
+          "bytes": 96,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::mask(const Bus&, State&)",
+          "bytes": 96,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9k::BlockAck::State::reset()",
+          "bytes": 96,
+          "allocation": "static"
+        },
+        {
+          "function": "static IOReturn Ath9kPCIDevice::passivePowerNotice(void*, void*, UInt32, IOService*, void*, vm_size_t)",
+          "bytes": 96,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "void Ath9kPCIDevice::requestRuntimeRecovery(const char*)",
+          "bytes": 96,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIPassiveRX",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "Ath9k::AR9002ANI::Result Ath9k::AR9002ANI::monitor(const Bus&, State&, uint64_t, unsigned int, int)",
+          "bytes": 1248,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::applyTemperatureCompensation()",
+          "bytes": 1152,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287PowerControl::temperature(uint8_t, int8_t, uint32_t, Ath9k::RegisterPlan&, int32_t&)",
+          "bytes": 1088,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::preparePassiveRX()",
+          "bytes": 960,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "void Ath9kPCIDevice::drainPassiveRX(unsigned int, uint64_t)",
+          "bytes": 368,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "void Ath9kPCIDevice::servicePassiveRX(bool)",
+          "bytes": 256,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::nextPassiveRXDone()",
+          "bytes": 256,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::restart(const Bus&, const Ath9k::AR9002PassiveRXGate::Conditions&, uint32_t, State&, bool)",
+          "bytes": 240,
+          "allocation": "dynamic,bounded"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCITX",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "bool Ath9kPCIDevice::prepareStationTX()",
+          "bytes": 1776,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::configureStationTX()",
+          "bytes": 1312,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1168,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::serviceStationTX(uint64_t, bool)",
+          "bytes": 432,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002TX::stop(const Bus&, StopReport*)",
+          "bytes": 208,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::LegacyRateControl::Plan Ath9k::LegacyRateControl::State::select(uint16_t, uint64_t)",
+          "bytes": 208,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::harvestStationAggregate(uint64_t)",
+          "bytes": 208,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::HTRateControl::Plan Ath9k::HTRateControl::State::select(uint16_t, uint64_t)",
+          "bytes": 160,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIStation",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "AthSecurity::Supplicant<Crypto>::Result AthSecurity::Supplicant<Crypto>::receive(const uint8_t*, size_t) [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 1088,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::stationLinkUpdate()",
+          "bytes": 1024,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9k::Crypto::SHA1::transform()",
+          "bytes": 384,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Crypto::ccm(bool, const uint8_t*, const uint8_t*, const uint8_t*, size_t, const uint8_t*, size_t, uint8_t*, uint8_t*)",
+          "bytes": 384,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Crypto::hmac(const uint8_t*, size_t, const uint8_t*, size_t, uint8_t*)",
+          "bytes": 352,
+          "allocation": "static"
+        },
+        {
+          "function": "bool AthSecurity::Supplicant<Crypto>::unwrap(const uint8_t*, size_t, uint8_t*) [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 336,
+          "allocation": "static"
+        },
+        {
+          "function": "size_t Ath9k::CCMP::decrypt(State&, const uint8_t*, size_t, uint8_t*, size_t)",
+          "bytes": 192,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool AthSecurity::Supplicant<Crypto>::derive() [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 192,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIRecovery",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "bool Ath9kPCIDevice::completeOperationalReset(uint32_t)",
+          "bytes": 992,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::resetOperationalHardware(uint32_t&, bool)",
+          "bytes": 208,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::recoverRXDMA(bool)",
+          "bytes": 128,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::stop(const Bus&, State&)",
+          "bytes": 96,
+          "allocation": "static"
+        },
+        {
+          "function": "static bool Ath9kPCIDevice::resumeWrite32(void*, uint32_t, uint32_t)",
+          "bytes": 80,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::requestRuntimeRecovery(const char*)",
+          "bytes": 80,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::expect(const Bus&, uint32_t, uint32_t, uint32_t, State&, uint32_t*)",
+          "bytes": 64,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9002RXEngine::rmw(const Bus&, uint32_t, uint32_t, uint32_t, State&)",
+          "bytes": 64,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIPassiveRX",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "Ath9k::AR9002ANI::Result Ath9k::AR9002ANI::monitor(const Bus&, State&, uint64_t, unsigned int, int)",
+          "bytes": 1184,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::applyTemperatureCompensation()",
+          "bytes": 1168,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::preparePassiveRX()",
+          "bytes": 656,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "void Ath9kPCIDevice::drainPassiveRX(unsigned int, uint64_t)",
+          "bytes": 304,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::recyclePassiveRX(bool)",
+          "bytes": 304,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::nextPassiveRXDone()",
+          "bytes": 240,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::servicePassiveRX(bool)",
+          "bytes": 224,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::Station::State::beacon(const uint8_t*, size_t, uint64_t)",
+          "bytes": 192,
+          "allocation": "static"
+        }
+      ]
+    }
+  ]
+}

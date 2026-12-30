@@ -1,0 +1,1119 @@
+{
+  "version": "0.0.69",
+  "source_files": {
+    "Shared/Ath9kControlABI.h": {
+      "sha256": "3a48f3990b1f05f39e6eb32adcd1c48cc1ac403096869e2714396ff06adfbbfa",
+      "bytes": 2716
+    },
+    "Ath9kMac/Info.plist": {
+      "sha256": "bf3284a8c207e9f5b7dccd7f67f3c4738f27aa716579ea6576a2ecd07a0245ff",
+      "bytes": 2982
+    },
+    "Ath9kMac/Ath9kMac.c": {
+      "sha256": "10dba52e4a2013f5fbac3516630b161ff4d002c7a34f3a5be7f9d8116ae764bb",
+      "bytes": 384
+    },
+    "scripts/tx-performance.py": {
+      "sha256": "3a33fa824b9b8b10568269a7ee83e2f8e91943e809ecbb78acdf824825511ba1",
+      "bytes": 11807
+    },
+    "scripts/configure-station.py": {
+      "sha256": "762cbade5ae987c0312ee71eeb703b2d45f07d23cac514c77a1440e7f848f1c1",
+      "bytes": 5029
+    },
+    "scripts/activate-network.sh": {
+      "sha256": "d4b3abdb4f7383d950f68efcbc902834a8acd5368fa835fe469cd08453fa4270",
+      "bytes": 2017
+    },
+    "scripts/validate-kext.sh": {
+      "sha256": "b9735b686d9ad5b8a066d04821d534c5db114ae6d1e10a0e2d2b8c9e726c08c7",
+      "bytes": 3122
+    },
+    "scripts/network-interface.awk": {
+      "sha256": "d592e856841f7d12680471d17818a3bbc0d63becd52c84e3d3695513fe400de6",
+      "bytes": 289
+    },
+    "scripts/check-macos-adapter-syntax.sh": {
+      "sha256": "c71888f6f9e5c2863aa87506a9115e9fbd4b21ae1a71d12004f1fd2d17dcd84d",
+      "bytes": 1064
+    },
+    "scripts/generate-regulatory.py": {
+      "sha256": "7d8b02e73a870dbdaca754506956b16a7af570c26189475e3d1a91bd712160d9",
+      "bytes": 6569
+    },
+    "scripts/enable-calibration.sh": {
+      "sha256": "a4142654476101ca51a3dc55770ce3cd4c1cba2f11084aafe056c91b9ea425c1",
+      "bytes": 1157
+    },
+    "scripts/enable-passive-rx.sh": {
+      "sha256": "aa98b5ce32bb89bc3e933a59fcdd5e0d07564c46a303eaa614be08b3a49706b5",
+      "bytes": 354
+    },
+    "scripts/collect-rx-accounting.py": {
+      "sha256": "9f67290284910de543a752f59e1077180799a315ee49a1e273d678828165e887",
+      "bytes": 7016
+    },
+    "scripts/build-macos.sh": {
+      "sha256": "27c458495f11bf52d96cdd282631d23b01d6cc805ec0c24cb75d59a4c88da888",
+      "bytes": 1510
+    },
+    "scripts/enable-continuous-rx.sh": {
+      "sha256": "dd97348c49862340a9722de83ff70c31d8286f4329c8f0f04b90ae0956df1b36",
+      "bytes": 443
+    },
+    "scripts/collect-control-diagnostics.sh": {
+      "sha256": "0b7735c328034bbee2bbf680702dc10c181131258989f599a8d1788bf429fa0a",
+      "bytes": 885
+    },
+    "scripts/run-host-tests.sh": {
+      "sha256": "1c3255eb13afcc0a3b05d05ce6bb1840d7b8f2f6c3eeb3cbfa16769b931da741",
+      "bytes": 12301
+    },
+    "scripts/load-built-kext.sh": {
+      "sha256": "1f3219130b548e8ec37623fc9097f002540a9364156d475389fe3c4fba0f0e2b",
+      "bytes": 892
+    },
+    "scripts/collect-rf-diagnostics.sh": {
+      "sha256": "953c3d786033d08cd2aac1fb8ce1d2091cfe66a3a154bb7d621533299af6c129",
+      "bytes": 1227
+    },
+    "scripts/check-kernel-headers.py": {
+      "sha256": "7504e8eb4f37a42235c4878181cb187c8eeeb9c8a7f4e16d459c5dfd9f300fa4",
+      "bytes": 3009
+    },
+    "Ath9kMac.xcodeproj/project.pbxproj": {
+      "sha256": "38f23d634e43ce97e993c264dc189c387ad399c001077c54a9db3f952cd4083a",
+      "bytes": 44847
+    },
+    "tests/test_ar9287_board_values.cpp": {
+      "sha256": "8f724ace10ffa9f8d2b1142f8c5ad21dd4c88f39dcc642cce2fca8697cf05516",
+      "bytes": 1896
+    },
+    "tests/test_regulatory_policy.cpp": {
+      "sha256": "3960b5a51a7b7e94e95968f507b0a75f140a177b6d7e5d0b5c54cb1016d8c511",
+      "bytes": 6128
+    },
+    "tests/test_macos_continuous_rx_adapter.cpp": {
+      "sha256": "a3fb82ad0048909cd22a207336945197f26d159935c32ffc9020eff3c2d43eea",
+      "bytes": 10479
+    },
+    "tests/test_ar9002_multirate_linux.cpp": {
+      "sha256": "36a03f4be041d76a5cab4783a96f5b6d92f39a5273acd2dab066369fa8ced7e6",
+      "bytes": 5402
+    },
+    "tests/test_macos_wpa2_adapter.cpp": {
+      "sha256": "dcc783530fdbb47118c353fbebc8a96e27f03e15100ec136f1ff3b8899265dea",
+      "bytes": 7616
+    },
+    "tests/test_macos_tx_pipeline.cpp": {
+      "sha256": "314687379214dc2385726bac24df59407155a436e93314a00c3933cd7eaa5a71",
+      "bytes": 13088
+    },
+    "tests/test_macos_security_failures.cpp": {
+      "sha256": "d9a452378f365b55cf5c2cd325cff669d638d51db165c5598e09d50c61735ea7",
+      "bytes": 2447
+    },
+    "tests/test_ar9287_phy_plan.cpp": {
+      "sha256": "1458ca7f9bf540aa46131aeed0c75e06afd7e05e35101a426671d86476d8608b",
+      "bytes": 3200
+    },
+    "tests/test_macos_rx_budget.cpp": {
+      "sha256": "04da57f65c7f6d27ddd47b33b06d75d21381ac233a42e5e04eda3abcd9015794",
+      "bytes": 3069
+    },
+    "tests/test_macos_smps.cpp": {
+      "sha256": "07ae323350d3b50bbcbea6af94bf5eb42e3fa3b24ce9813d639770fdf4bd2902",
+      "bytes": 1470
+    },
+    "tests/test_macos_passive_rx_adapter.cpp": {
+      "sha256": "e1fb91477d81853df0602c18ba52ee148ab7328df04677649ab43b18826a9bb2",
+      "bytes": 12057
+    },
+    "tests/test_chip_catalog.cpp": {
+      "sha256": "c05bf0eb6004d4294b15dd2e8d14a63dda9a71687ab9c851d56abd10f745759a",
+      "bytes": 2489
+    },
+    "tests/test_ar9002_rx_engine.cpp": {
+      "sha256": "fe47828adcdcba4df6bdac47bdccf857e587411911eb0ffb7ae8d1ef5dadcd16",
+      "bytes": 13571
+    },
+    "tests/test_ar9287_pcie_power.cpp": {
+      "sha256": "34848f5bfecbc193f9dcde4efe3c4c561fce463a5e7f0e28b950ac60a5bf8e11",
+      "bytes": 1685
+    },
+    "tests/test_active_scan.cpp": {
+      "sha256": "837c09cb91887cc8b8b33a41254b952ab8bfd303bb7e1c828c27fed36270ae9f",
+      "bytes": 2062
+    },
+    "tests/test_station_supervision.cpp": {
+      "sha256": "fa4a52565875543a6573726414a53675ba015dc2835ded50d348c9f30be33475",
+      "bytes": 2090
+    },
+    "tests/test_macos_wmm.cpp": {
+      "sha256": "0c7a8dc5624f0402d36c3c51cb614eb996e09592d3f29a0f4197830106825b03",
+      "bytes": 2437
+    },
+    "tests/test_ar9287_ctl_domain.cpp": {
+      "sha256": "3f72e7ce40b4ebcebd74d072afbe5ab068788381dfa2596ba0e93cbdc48c67ef",
+      "bytes": 1752
+    },
+    "tests/test_ar9287_linux_rf_power.cpp": {
+      "sha256": "ef5872f16cbba5d593d0fc169a3fc2d4f6699eb185b048f5a5964775c62b2f9c",
+      "bytes": 7847
+    },
+    "tests/test_ar9002_phy_calibrator.cpp": {
+      "sha256": "55ee7049c964f551395993627002dcf298ce1db317b0fe6bae82c6d4e2fe519a",
+      "bytes": 3321
+    },
+    "tests/test_ar9002_tx_linux.cpp": {
+      "sha256": "810e1c8cd3b7507e2d31decccf406cbab541d01c4bbd60c91e28b43ab8eb2761",
+      "bytes": 1209
+    },
+    "tests/test_ccmp.cpp": {
+      "sha256": "c51574e3f2d0543a75291654d9da191d9fcd642e9a875cc04656952393c1d8c9",
+      "bytes": 3773
+    },
+    "tests/test_macos_active_scan.cpp": {
+      "sha256": "9b4f53d66c9805175afb081c928b2b26e8de9467b0fb312a81bcafa235287276",
+      "bytes": 2018
+    },
+    "tests/test_ar9287_analog_plan.cpp": {
+      "sha256": "8c3900a59fb8f5677ccd20ef535ce89b23726e3aea47c2cfc4a477e2e4cef97e",
+      "bytes": 2038
+    },
+    "tests/test_kext_validation.py": {
+      "sha256": "707ed6d7e55199b4d53168a7a86d89fa33823f08cbcf8065459f4db7be83e85d",
+      "bytes": 3540
+    },
+    "tests/test_ar9002_tx_stop.cpp": {
+      "sha256": "87b8aabd9809926dc253068643d82c57c9b104a208756f86c5d7269ad5c9f3c1",
+      "bytes": 4444
+    },
+    "tests/test_ar9287_operational_stages.cpp": {
+      "sha256": "8e8e9257abc2968c51b4930a4d170859a391608a70a5e8572fc56868b7a34d5d",
+      "bytes": 1337
+    },
+    "tests/test_ar9002_periodic_nf.cpp": {
+      "sha256": "95f6f86ec7602cc2fdfa4417fbd108d3d7733373590a04e4497cb25262171701",
+      "bytes": 2621
+    },
+    "tests/test_macos_regulatory.cpp": {
+      "sha256": "c4c6232074944221154785109206f220f93de1c945f99e75bb91128791778390",
+      "bytes": 2297
+    },
+    "tests/test_ar9287_chainmask.cpp": {
+      "sha256": "4eace22616f1c5b8fbd5ad4a5c63b285a015b63639efb639c98bfb65c02b0470",
+      "bytes": 6958
+    },
+    "tests/test_macos_rx_overrun.cpp": {
+      "sha256": "cc4bec058bf3a0732fdd6267a6f29c3b61f9055f383e8c8457ef74f6d420d591",
+      "bytes": 7587
+    },
+    "tests/test_macos_restore_failures.cpp": {
+      "sha256": "44cc20ed10c3d2fb5de8739c7b1574098213c12a416242f99e08c211a1e9ab99",
+      "bytes": 2975
+    },
+    "tests/test_macos_runtime_recovery.cpp": {
+      "sha256": "134c50e47b3069779c19519716188b3d5a73261cf9341d435953d04a3c09d017",
+      "bytes": 11361
+    },
+    "tests/test_macos_rx_lookahead.cpp": {
+      "sha256": "716f9ca6ee7c6451705d1720a0caf51e8aab44264692757c653f2031d0012022",
+      "bytes": 8336
+    },
+    "tests/rekey_vectors.inc": {
+      "sha256": "6a80ae1c36a34d7befe54053e4329d32b406134ed83daa84b0603409ae28124f",
+      "bytes": 4248
+    },
+    "tests/test_ar9287_channel_plan.cpp": {
+      "sha256": "a1a79981b4599e731f9fc15f11f142b6636302a77fd2fa8b2d797cc965c8db8f",
+      "bytes": 2750
+    },
+    "tests/test_station_configuration.py": {
+      "sha256": "690cc5f26d038b4add230b39feaa24533493acdff94338348b7f382d9a1b5bad",
+      "bytes": 2107
+    },
+    "tests/test_macos_multirate_adapter.cpp": {
+      "sha256": "1287c19a22935fd7ab6efba29a043f9dbfe13bacc9f776e43a9481c29488fbff",
+      "bytes": 7142
+    },
+    "tests/StationAdapterFixture.hpp": {
+      "sha256": "1f71bd01c88e2ffdff9cfbbdb30bbcfe8031fcb56474a04aaa6d17a377a84c45",
+      "bytes": 2076
+    },
+    "tests/test_station_power_save.cpp": {
+      "sha256": "460fe961f1ab7ed33e7266303cdef72d7cf64459e42a37cd61ace5cec184e008",
+      "bytes": 4730
+    },
+    "tests/test_rx_accounting.py": {
+      "sha256": "0162bcf6d74a472c1ca489ea359629f0a109befdccebb963448373fa514e48b6",
+      "bytes": 2536
+    },
+    "tests/test_ar9287_ini_tables.cpp": {
+      "sha256": "f5157cc824faa968b6bded14f6562abfb84eb1bd8fa14a39384fd35cce2141b8",
+      "bytes": 3901
+    },
+    "tests/test_smps_ba_timers.cpp": {
+      "sha256": "04c6f80d27278d5fcb2664dd9af42857ad9eec1791f603810d8e47974e8e7d3e",
+      "bytes": 1488
+    },
+    "tests/test_ar9002_pll.cpp": {
+      "sha256": "786a55c159afca779e72b41aaa0dbd659f194906c2a94cce2371f5667758692c",
+      "bytes": 6111
+    },
+    "tests/test_ht20_protocol.cpp": {
+      "sha256": "cf3256352037e1751bd31517d7367bfaad4ce502eeb27d9d4d2ca7e5e03e3ce7",
+      "bytes": 5066
+    },
+    "tests/test_tx_amsdu.cpp": {
+      "sha256": "27f728eca1b8e962ca6449010e5ea923b79fa4ca0882b76a3e7aad233dcc2f43",
+      "bytes": 1758
+    },
+    "tests/test_macos_ht_completion.cpp": {
+      "sha256": "cec6cbafcf0fd911783982c5131b8eb61b7d646486a5cdc91622f92f0a3f6e71",
+      "bytes": 7316
+    },
+    "tests/test_legacy_rate_control.cpp": {
+      "sha256": "0f155463cea7821f8b0f29f2a5c624a2306a92ad6fe0b8d1459582f7c3fc8d45",
+      "bytes": 2861
+    },
+    "tests/security_vectors.inc": {
+      "sha256": "3b3d1aa3ae0db60db599b63ba715e1d7fe3c1dabc60bb343e718ee1b2bec1938",
+      "bytes": 4045
+    },
+    "tests/test_macos_lifecycle_regressions.cpp": {
+      "sha256": "6a54c2c06c01fdd738ebe96f873407f20e5958e9aed6e7b0fef453f8469c5ce9",
+      "bytes": 7521
+    },
+    "tests/test_ar9287_linux_registers.cpp": {
+      "sha256": "54221665128b09d9a721108cc78f68416f9813936f85e9ab6eae15fd2ad95dec",
+      "bytes": 1066
+    },
+    "tests/test_ar9287_ini_bulk_plan.cpp": {
+      "sha256": "a00a59b95b5372a7e7518e2dc735fd93bf37186f747d025d4be63f4659fe5899",
+      "bytes": 7895
+    },
+    "tests/test_macos_device_pm.cpp": {
+      "sha256": "6be1af961a6ea3d23648ef39ddeb796779a76fa147e37efc31ed361b69edeb6c",
+      "bytes": 3230
+    },
+    "tests/AR9287Fixtures.hpp": {
+      "sha256": "7e2cbf7f2ecc630cb6bfb9221754b92a492a2f1777b97ba0c0bc235d851360b5",
+      "bytes": 1433
+    },
+    "tests/test_ar9002_agc_executor.cpp": {
+      "sha256": "bb311a8caa473fe2dd2d902fb4c67f5987b70bc41f097af9082142ad18c2d33c",
+      "bytes": 2253
+    },
+    "tests/test_radio_discovery.cpp": {
+      "sha256": "ab46afa314cf659b250d59ea6b1967842a1375d7ac3c52f56cdc8eba6728b47a",
+      "bytes": 2440
+    },
+    "tests/test_ar9287_addac.cpp": {
+      "sha256": "0a6d32c29a596617ab234349a7199c1743b40982aef9a06ab0a2d6a1f762ad24",
+      "bytes": 8167
+    },
+    "tests/test_macos_rx_transactions.cpp": {
+      "sha256": "7fd4e8a7cbd619ff47a33cbb90760a04b773982a6003f984353eeb81cd19de8f",
+      "bytes": 2429
+    },
+    "tests/test_macos_tx_amsdu.cpp": {
+      "sha256": "18609844197fb227fe29cfda1738d8cb3cc087bd560ea03244a7930a19558644",
+      "bytes": 2038
+    },
+    "tests/test_beacon_parser.cpp": {
+      "sha256": "6b58e11fd44e40404a65f2f79b71f9be003539926578eadd80662b2c9c3e2a1f",
+      "bytes": 2635
+    },
+    "tests/test_ar9002_tx_fifo.cpp": {
+      "sha256": "10720b9a0f13cc0729fc83ed9e381a4a5400c9b1e9be78c2c062c72bcfb36bfa",
+      "bytes": 2666
+    },
+    "tests/test_ar9002_warm_reset.cpp": {
+      "sha256": "21dc236877b9e07d239a3352d9507c157c165391e68fbf03c3ded0a57aacb1a0",
+      "bytes": 5095
+    },
+    "tests/test_macos_native_frontend.cpp": {
+      "sha256": "556661d07308e40c91565629409d9abeba98fd35d29c8082d3ded27aefa85565",
+      "bytes": 2793
+    },
+    "tests/test_ar9287_ini_mode_write.cpp": {
+      "sha256": "04ce8ce152d5f0183f6725913681346fc6e6f8bf649cd620c78ecab1b5b5bde2",
+      "bytes": 10864
+    },
+    "tests/test_ba_multitid.cpp": {
+      "sha256": "051ad26df60dccc0d81aa71a3f9ba31da62213a7ace4f531b69810dfecbea757",
+      "bytes": 2432
+    },
+    "tests/test_ar9287_bringup_plan.cpp": {
+      "sha256": "e76be42c47850851fa1f46a50a15ed84eb16f189afd026805841b6cb14c94490",
+      "bytes": 3285
+    },
+    "tests/test_ar9002_async_nf_iq.cpp": {
+      "sha256": "029cf96e28c6e21bd4b84be78c8b3e8cb898d10f5364623fcf712cbe39fafe2b",
+      "bytes": 11345
+    },
+    "tests/test_ar9002_ani.cpp": {
+      "sha256": "0f91a0ad2298a79a1ceced2d127589b6d8b8ac6b1ad42ed9fdf17edbf83c3bba",
+      "bytes": 1733
+    },
+    "tests/test_ar9287_integrated_ini.cpp": {
+      "sha256": "794dc308db6a68996884d071be0d6a65767f76d118587c1c05577d3917a952bf",
+      "bytes": 13229
+    },
+    "tests/HTAdapterFixture.hpp": {
+      "sha256": "12bb8a3d097e9db13517dd8a2f4ae645e7c7b2f8152aec8dc40ec28f598bc848",
+      "bytes": 2126
+    },
+    "tests/test_ar9287_phy_write.cpp": {
+      "sha256": "c813cb14d3dbbce8ecca4a73622a37d53ab73fcdc9ccb76f43032a4583a09c9f",
+      "bytes": 6621
+    },
+    "tests/test_macos_legacy_tx_policy.cpp": {
+      "sha256": "99937f11eedff5abb694fca1ae91bec794f280b15790463876bf9ee97e802d8a",
+      "bytes": 2527
+    },
+    "tests/test_macos_ba_multitid.cpp": {
+      "sha256": "4c92eb2575615396b9548f3fb7f182a80864cf6c05310a2c0cc21457df6fc4b6",
+      "bytes": 1869
+    },
+    "tests/test_network_interface_parser.py": {
+      "sha256": "a7a831ca0aee8ec16a2cfa7ff5ed01c1a8e75036d420aeb84af6c6369b79cef9",
+      "bytes": 868
+    },
+    "tests/test_ar9287_board_executor.cpp": {
+      "sha256": "57e3caa1aa67792f96b8dc13c3ac79b86589dd9a3c42f737ccadba9b62021940",
+      "bytes": 2106
+    },
+    "tests/test_ht_reorder.cpp": {
+      "sha256": "7a1863238ee2b8c69bfda2705c2487d080d39ba574733c89507d05b7207c3625",
+      "bytes": 1805
+    },
+    "tests/test_ar9002_rx_status.cpp": {
+      "sha256": "c6d9b05a20aedb53bda59a727e005dd81d978ecbc231a30e6ec0948ca19f3629",
+      "bytes": 2740
+    },
+    "tests/test_wmm.cpp": {
+      "sha256": "388e3b17561c5765651ff71c1c54077950e42ae3c6bfca20e8f886e7dbffda41",
+      "bytes": 3516
+    },
+    "tests/test_macos_station_supervision.cpp": {
+      "sha256": "0a89387ac0e482436d2701b2fd8253615bc4a6e1a339fee0afcb8e077333c8de",
+      "bytes": 1328
+    },
+    "tests/test_tx_performance.py": {
+      "sha256": "7d9e03a212404824f48d393312978ab9b7ba7ff41723ac0254b4a543226346ab",
+      "bytes": 5557
+    },
+    "tests/test_station.cpp": {
+      "sha256": "7c3a5a4ac7b345baa951722383325d7ce1b8cdaf30e06c46153cc38a027c602a",
+      "bytes": 3850
+    },
+    "tests/test_macos_ba_timers.cpp": {
+      "sha256": "5e14ba21575668e50611f10c1545c28fab40af16aa003fbfebd5fbea72bbb2f3",
+      "bytes": 2311
+    },
+    "tests/test_macos_station_power.cpp": {
+      "sha256": "eb19335be0f345c0cdc5f9b58c9a13153d8fc0362d6d8b2b2aa9d08c6fbe6b1f",
+      "bytes": 3854
+    },
+    "tests/EthernetFrontendFixture.hpp": {
+      "sha256": "2027294594912dea7d8ed9dbd1733e4bc10b6f552a6c24135e219e01a36112b3",
+      "bytes": 7162
+    },
+    "tests/test_macos_tx_fifo.cpp": {
+      "sha256": "f5768be6c17b07ee150732db3354205de44cd7a42cadca693f7520ac4a05f682",
+      "bytes": 3458
+    },
+    "tests/test_ar9287_full_bringup.cpp": {
+      "sha256": "7e3742a71132742f91b4d86d99cfa14040e0dc0bc55fb77ea1ae8c53e4a6c596",
+      "bytes": 30316
+    },
+    "tests/test_ar9002_passive_rx_gate.cpp": {
+      "sha256": "cfae65de4779a5401e2fa44bceacbee347a591a6a6bd07b215d0ca3fb3264cd7",
+      "bytes": 1627
+    },
+    "tests/test_mmio_revision.cpp": {
+      "sha256": "a4d047eb9f901b446f9057f7aa17c64623c0508ea9684c6fd1dc8f6251df6311",
+      "bytes": 1803
+    },
+    "tests/test_macos_tx_timer.cpp": {
+      "sha256": "602269aa7f786959d26ad93d92bfd7c55fe68183753903613f89078cf834c033",
+      "bytes": 7476
+    },
+    "tests/test_macos_network_frontend.cpp": {
+      "sha256": "e2a50621459928e98142bc677e1dbb5ff9ae5e29f0cd249006b6f89778c9bdae",
+      "bytes": 3493
+    },
+    "tests/test_macos_dma_recovery.cpp": {
+      "sha256": "e41fa7cadcd67dd1c5daf0f83b55825020f5feda8e52c39a9b8f91e2c657f0d4",
+      "bytes": 5293
+    },
+    "tests/test_ar9287_rf_plan.cpp": {
+      "sha256": "01cc467f8c4a19de595a2b1bc97930a6e452acc5b92091d9c9e3c60d7b94d7c3",
+      "bytes": 2515
+    },
+    "tests/test_ar9002_rx_lifecycle.cpp": {
+      "sha256": "7c8fddd37618f85d59b41210220b353eaf110954a2303023e82df53ca1ed0c10",
+      "bytes": 5021
+    },
+    "tests/test_ar9002_calibration_plan.cpp": {
+      "sha256": "36de986c95227582680370882d34b59d487742f7bb7ec074fc815aafecbf4411",
+      "bytes": 1221
+    },
+    "tests/test_ar9002_rx_preflight.cpp": {
+      "sha256": "23c4b8dae3481cf19a24cee56a2b674b861625c50c04f13b823b90b10f486884",
+      "bytes": 1796
+    },
+    "tests/test_ar9287_olc_plan.cpp": {
+      "sha256": "e06bcbf2ef12a392c277c18db80016913396e353b21e8e3211c55bef17658039",
+      "bytes": 661
+    },
+    "tests/test_ar9002_power_on.cpp": {
+      "sha256": "33e1a4dccbf50f8a67f4806b5f4df61d6a4cfcb8abf8b0e1f6852c61e520180b",
+      "bytes": 5284
+    },
+    "tests/test_macos_ht_failures.cpp": {
+      "sha256": "fe087e5d1880cd114bce37c447bd057e202b554582efb830b8a2c67cea836d69",
+      "bytes": 4141
+    },
+    "tests/test_wpa2.cpp": {
+      "sha256": "a66f78c3d203a1a2019663c21f8fbed954dd9b71b3a14dd5ac73bf892be61cf2",
+      "bytes": 4822
+    },
+    "tests/test_ar9002_reset.cpp": {
+      "sha256": "499b1b34d5c9b1fa4da0e3db99bbd739321f6e78d946b421795066bcd1887028",
+      "bytes": 4356
+    },
+    "tests/test_rx_data.cpp": {
+      "sha256": "1752d44fbb77c300f5a24df5b7eb7865a89620a1b4770d5d2e4f95a0c35839d9",
+      "bytes": 1763
+    },
+    "tests/test_eeprom.cpp": {
+      "sha256": "9d6bd94f2bd51f506a1de56e86f59264776bb80c2bbda1c05b87037b7fa5c559",
+      "bytes": 14331
+    },
+    "tests/test_macos_ht_runtime.cpp": {
+      "sha256": "3e24470376177cef6b4ba8c307900f32179918aca926bfc01d2008bef6884844",
+      "bytes": 4594
+    },
+    "tests/test_macos_control.cpp": {
+      "sha256": "3742f16add397bd1f13be7acbb02d8bc552987d8a4811c961e9be7640de3e714",
+      "bytes": 25163
+    },
+    "tests/test_macos_streaming_rx.cpp": {
+      "sha256": "d4483168cfac46e0733284cf0699a91ca3ccd11b8744cda61a7c27dd2f8f1b41",
+      "bytes": 11209
+    },
+    "tests/test_legacy_tx_policy.cpp": {
+      "sha256": "6a194ac66c7c2abba80728989aed38dc0915cd646c8fb8d22dc7e2cc390bc297",
+      "bytes": 3202
+    },
+    "tests/ControlAdapterFixture.hpp": {
+      "sha256": "b91aa7ecb1ee00f0dacd7969a5c3813941a5bd533d7643bbfdbd9530dd1a471c",
+      "bytes": 2825
+    },
+    "tests/test_macos_station_adapter.cpp": {
+      "sha256": "a50223db7e898d8b9bb5e42535cd81f5a55e7fe6fba4b9db556be924bd594511",
+      "bytes": 5711
+    },
+    "tests/MacOSRXFixture.hpp": {
+      "sha256": "de3a71572d7c919d18715f573058c413aad8a01ae949b4e139cdf8fe3c2801d6",
+      "bytes": 19598
+    },
+    "tests/test_macos_rfkill_policy.cpp": {
+      "sha256": "9c8e25ea6b01c1f77bf7208bd6874f547ce65db41b8ec2eb1e482acab5e9162d",
+      "bytes": 913
+    },
+    "tests/test_ar9287_linux_parity.cpp": {
+      "sha256": "3c9838719242fd0eeaf7cdd10d3dedaea5a1fadc3a13d9c7cd6135ce791fd1bc",
+      "bytes": 1417
+    },
+    "Ath9kMac/Hardware/FamilyOps.hpp": {
+      "sha256": "ed24063a84c3849a1d1703271cb983a481731747abd2c8cf851a08dd4f6b5d68",
+      "bytes": 1134
+    },
+    "Ath9kMac/Hardware/FamilyOps.cpp": {
+      "sha256": "7ef72c327ccf7a5553a7e6ddb9987b9cb04266d45d5a2918503f84cab2f6c0a4",
+      "bytes": 387
+    },
+    "Ath9kMac/Hardware/Ath9kHAL.hpp": {
+      "sha256": "ad2ab16cc55b80c6096fbe86cbcecea8ef5ca85de8e33ba4e349cb4207d4ddc2",
+      "bytes": 4600
+    },
+    "Ath9kMac/Core/ChipCatalog.hpp": {
+      "sha256": "bce0570446320ff9a1914eb15f4a5ebe7efdb820f7ed42dd4a6a53f004f1b6b3",
+      "bytes": 968
+    },
+    "Ath9kMac/Core/Version.hpp": {
+      "sha256": "1ecc8fce638d571653bfb5fea637103def3342762360cba1d650fc2c1da9620c",
+      "bytes": 111
+    },
+    "Ath9kMac/Core/ChipCatalog.cpp": {
+      "sha256": "bf74c20ec9f2b4a9487aa61dd8c0af6c073710aa0d9860258b46e7ce2c74a294",
+      "bytes": 2622
+    },
+    "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp": {
+      "sha256": "07a86042b23a6f674fad608783d040e116b4d194d18d8d7618b2fd61b2b3fa0e",
+      "bytes": 16356
+    },
+    "Ath9kMac/macOS/Ath9kPCIDevicePower.cpp": {
+      "sha256": "c86171e2e1c9b00edfd5c47d07aa7d0f1f0234845bcf7d9220ec9eb1c6d4862c",
+      "bytes": 3676
+    },
+    "Ath9kMac/macOS/Ath9kRuntime.hpp": {
+      "sha256": "65c33a1b3744bda3f89d8d7440cc3e6f1d4fa0d82d1123e58ecac7fc2f579ddd",
+      "bytes": 1711
+    },
+    "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp": {
+      "sha256": "34e07177c918c491433a823824f33e3bf576c7a694a12ae2eb2cd1d7fd6d5888",
+      "bytes": 29436
+    },
+    "Ath9kMac/macOS/Ath9kSecuritySession.hpp": {
+      "sha256": "8af1a9bb16b7fb556e28457bf5d432cae86a6d4e5d6defb28c45325a29f53448",
+      "bytes": 1514
+    },
+    "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp": {
+      "sha256": "1cf2cad53cbec7cd284b8b8f8c3f515c2dc648cd0270d97319dbc89a81e2df13",
+      "bytes": 35127
+    },
+    "Ath9kMac/macOS/Ath9kPCIBringup.cpp": {
+      "sha256": "48fbfb9d643984f5a507ba2d1d827f495c2e587279a296925514c4b10caa4421",
+      "bytes": 54841
+    },
+    "Ath9kMac/macOS/Ath9kUserClient.hpp": {
+      "sha256": "acb9688c05c51e13ef1dd02636e41ee2c2457f4d075f7ae8c8a15146c8cb83b0",
+      "bytes": 657
+    },
+    "Ath9kMac/macOS/Ath9kPCIStation.cpp": {
+      "sha256": "e6554eadae509022b0e50d47294b26994643ac970753f3d878a585f3af75fad6",
+      "bytes": 16926
+    },
+    "Ath9kMac/macOS/Ath9kControlState.hpp": {
+      "sha256": "9517a5abf129806b11552103c0f11241a11f0b6349f1b7df7a0a1e5b99291b0d",
+      "bytes": 1588
+    },
+    "Ath9kMac/macOS/Ath9kKernelMMIO.hpp": {
+      "sha256": "755323e2c603b54e5e9ef77483147881ae8f33e87a8f9db1f857726ee8755e2c",
+      "bytes": 1372
+    },
+    "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp": {
+      "sha256": "92dba6cdef1edfe481725b8c3cf36a9b676ad6829f4d18394a900d50ae1505ef",
+      "bytes": 76120
+    },
+    "Ath9kMac/macOS/Ath9kEthernetController.cpp": {
+      "sha256": "95e1275f540b38ca4a135ba73e19151d8dbf1d34223b82ecfd0af46d483fd8e9",
+      "bytes": 15652
+    },
+    "Ath9kMac/macOS/Ath9kPCIControl.cpp": {
+      "sha256": "c53815183f79cd061de134d949c4c1a0c993df4a81c502234f9459801cf08851",
+      "bytes": 26895
+    },
+    "Ath9kMac/macOS/Ath9kNetworkSink.hpp": {
+      "sha256": "eb0e05dd2576d12b6c3c95a458f7a205434242589fbeb1317a0ac833bc4ea927",
+      "bytes": 660
+    },
+    "Ath9kMac/macOS/Ath9kPCIRecovery.cpp": {
+      "sha256": "cb946ce5631d8ed416545be2ac75e0033e778b933061cbd28e16466770ade21c",
+      "bytes": 20221
+    },
+    "Ath9kMac/macOS/Ath9kPCIDevice.cpp": {
+      "sha256": "f383b6b9ec2f995eaf8d5b29196ea62bcbd4ae2ea243477f3580d9289233331e",
+      "bytes": 10264
+    },
+    "Ath9kMac/macOS/Ath9kUserClient.cpp": {
+      "sha256": "12f3ec437b77fd7a8ee0fb58744ffb9d6af68acf366064a3ccf83252227e599e",
+      "bytes": 3519
+    },
+    "Ath9kMac/macOS/Ath9kPassiveRXResources.hpp": {
+      "sha256": "d8e50208d8e58f31b9bd7873c0bd2a53dd36185d95a997f278e5275fb194ed31",
+      "bytes": 13697
+    },
+    "Ath9kMac/macOS/Ath9kPCIPower.cpp": {
+      "sha256": "bb697a2b62a522116b4ac172c91161ea16954ff17b171ba8630eb9e2db8f6c55",
+      "bytes": 7895
+    },
+    "Ath9kMac/macOS/Ath9kPCITX.cpp": {
+      "sha256": "5fbf97016dcfac9dc56c206edaad254ee7999a84cc5d71674c5d35626a86dccd",
+      "bytes": 53824
+    },
+    "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp": {
+      "sha256": "8dd1a7576211390b3ee7143aadeea9552d3247d3e7b8add3b6f55dbb1e157f55",
+      "bytes": 53540
+    },
+    "Ath9kMac/macOS/Ath9kPCIStationPower.cpp": {
+      "sha256": "2263d6d9d49a9a63daf94010f39192b76c22cd95416d3f9993c2bb861a71b492",
+      "bytes": 5259
+    },
+    "Ath9kMac/macOS/Ath9kPCIDevice.hpp": {
+      "sha256": "7688d2f6b33ee8f0af3dfe84d135c183ce4a6b40c607dc185d45530fa22e16b2",
+      "bytes": 13911
+    },
+    "Ath9kMac/macOS/Ath9kEthernetController.hpp": {
+      "sha256": "b8e092ccc15ed1967ecdccf75482fef95727932242adfc94c247f78bb3a1df15",
+      "bytes": 2555
+    },
+    "Ath9kMac/Hardware/EEPROM/AR9287Calibration.hpp": {
+      "sha256": "127a822cb0fafd98e3ebf8114db7122ace9f665e31fa0c7418045ab3bca13d9e",
+      "bytes": 12091
+    },
+    "Ath9kMac/Hardware/EEPROM/AR9287NVRAM.hpp": {
+      "sha256": "a53bb1e78cb02c3febc3ba7ea977b5723a9ae8c357ac7df8022e7e1c04944f31",
+      "bytes": 2281
+    },
+    "Ath9kMac/Hardware/EEPROM/AR9287EEPROM.hpp": {
+      "sha256": "3d07edb0367700109a92d198f785a711ee35926e36a3b26cd397e37f85a4f45c",
+      "bytes": 5519
+    },
+    "Ath9kMac/Hardware/TX/AMPDU.hpp": {
+      "sha256": "490f3ffe1f8ba6c606b7b7db3d6d44c6bd8016169b61a8c792ee4f525c23f2bc",
+      "bytes": 1358
+    },
+    "Ath9kMac/Hardware/TX/AR9002TX.hpp": {
+      "sha256": "e09e5c7140454df8cf4f6644fbf48a5c0ddf27b77ca75f9921af717996128de6",
+      "bytes": 16115
+    },
+    "Ath9kMac/Hardware/Common/SiliconRevision.hpp": {
+      "sha256": "a8ae98ac9fcb7542ae3344bbbaf37d5f984eacb560ea73f62e938f523f8725d9",
+      "bytes": 1155
+    },
+    "Ath9kMac/Hardware/Common/RegisterPlan.hpp": {
+      "sha256": "750791a86cb56dcf946f408f6bb97d844f0c6f432deebd69a77892ca5b3e5ecb",
+      "bytes": 923
+    },
+    "Ath9kMac/Hardware/Common/HardwareLifecycle.hpp": {
+      "sha256": "84f38017bf17a2b61f629c60c40983ea3706bd57ac88d1356d56462a9d7f6627",
+      "bytes": 2868
+    },
+    "Ath9kMac/Hardware/Common/INIRegisterTable.hpp": {
+      "sha256": "ac06edc8726b43dddf3d4e31026fd095bbf0fc4f2127283bbe59667f5f42215f",
+      "bytes": 1320
+    },
+    "Ath9kMac/Hardware/Common/ReadOnlyMMIO.hpp": {
+      "sha256": "0c9893131e4bb331f5017a5f7b1132e270c4eafe01d8f0b6e0cf53d8d3a04792",
+      "bytes": 1344
+    },
+    "Ath9kMac/Hardware/80211/PowerSave.hpp": {
+      "sha256": "cbf2997ed91a90e0f618bb37b3ead77a346159a1ea56c77e0dd4923173292540",
+      "bytes": 4200
+    },
+    "Ath9kMac/Hardware/80211/BeaconParser.hpp": {
+      "sha256": "76a59e7b6dc52e8882fa47ffddd5d85bdd96df68d12fcb6b3d6f799b645e1cea",
+      "bytes": 2725
+    },
+    "Ath9kMac/Hardware/80211/WMM.hpp": {
+      "sha256": "bde62d30eff3afc7905cc7eccd3272cdde3ae6be7e44bbf18ae6cfaa294f1378",
+      "bytes": 1579
+    },
+    "Ath9kMac/Hardware/80211/Station.hpp": {
+      "sha256": "a1e0a896e2fe137b496facce3915017e7ec590d72d2150d7ae863961ab1053bb",
+      "bytes": 14750
+    },
+    "Ath9kMac/Hardware/80211/Crypto.hpp": {
+      "sha256": "29c3f63f73f6644a3ef60a193d9d49ba417e05efdf7b409f5c8f8e6acaedd692",
+      "bytes": 4694
+    },
+    "Ath9kMac/Hardware/80211/RadioDiscovery.hpp": {
+      "sha256": "71d897696ebb7ff689725d5c79ce0322470250df6c24c48c8bd19e0cd519d275",
+      "bytes": 5341
+    },
+    "Ath9kMac/Hardware/80211/LegacyRateControl.hpp": {
+      "sha256": "ef92f2ada00ac93300de5f4b328a64a43a1e9c712ec2e6da72141a75faefff34",
+      "bytes": 6916
+    },
+    "Ath9kMac/Hardware/80211/HT20.hpp": {
+      "sha256": "b6e3ac73fefedac66441dfb82eea0fc0f56dcdd86120fcc711245472382cf0b4",
+      "bytes": 4765
+    },
+    "Ath9kMac/Hardware/80211/WPA2Security.hpp": {
+      "sha256": "38857de992cc5ddbbcee9b7aca07b77eb91afe322ab12c738ed140df46071618",
+      "bytes": 1896
+    },
+    "Ath9kMac/Hardware/80211/HTRateControl.hpp": {
+      "sha256": "c4d9595eabe9c19970c6e97f4042eeaf9e566ca52df4e7e9e5ec29e0cefd8715",
+      "bytes": 4055
+    },
+    "Ath9kMac/Hardware/80211/RXData.hpp": {
+      "sha256": "72fa9012a0281f549d831b64ff7c29b3fed64f07840c45f168cab7ce01ae2063",
+      "bytes": 3356
+    },
+    "Ath9kMac/Hardware/80211/BlockAck.hpp": {
+      "sha256": "035cbb9754a195449c528e569fea0ae7b0fa6bf2ad5c7f6711959732a65a7c54",
+      "bytes": 4665
+    },
+    "Ath9kMac/Hardware/80211/TXAMSDU.hpp": {
+      "sha256": "dd2cae28767c5af5d84bf1bb97af2e6747710388d9c9146d9cc750e806fe9d68",
+      "bytes": 1684
+    },
+    "Ath9kMac/Hardware/80211/RXReorder.hpp": {
+      "sha256": "02b45dc2dbc9dde3813933ad587976cca08044a9c5666f39644b6d313f19d2fe",
+      "bytes": 3706
+    },
+    "Ath9kMac/Hardware/80211/LegacyTXPolicy.hpp": {
+      "sha256": "9d817c1b48b92a8244ee532edc51f6c63a1805e5d143f382e42b604c4c17b485",
+      "bytes": 2463
+    },
+    "Ath9kMac/Hardware/80211/ActiveScan.hpp": {
+      "sha256": "4ac8f3f596694506b928fadc24232e109268b80446b583927e7840b91008f816",
+      "bytes": 1354
+    },
+    "Ath9kMac/Hardware/80211/CCMP.hpp": {
+      "sha256": "be91cff3f0b8704bdaddc6d7f70738bd14235634c0005a42876a836c0b0644b8",
+      "bytes": 3441
+    },
+    "Ath9kMac/Hardware/80211/WPA2Supplicant.hpp": {
+      "sha256": "85ea4cbd532bae0637669dea32373d91ca772834eb7bdaa02fcff8876f939d72",
+      "bytes": 10413
+    },
+    "Ath9kMac/Hardware/RX/AR9002RXStatus.hpp": {
+      "sha256": "c70a15a68ecaad09377ae736424c775039b59063c095fd76f442c64d2e1b3a03",
+      "bytes": 4005
+    },
+    "Ath9kMac/Hardware/RX/AR9002LegacyRX.hpp": {
+      "sha256": "8a58406c2fb1bd95414f60abbf3e769534b0b451dbbfaa42362ae493645a5c80",
+      "bytes": 6093
+    },
+    "Ath9kMac/Hardware/RX/AR9002RXPreflight.hpp": {
+      "sha256": "a7168ed97dbc0e577f732e752ef66399d9cc5c0436fd96dd511e1df1c0c0dfed",
+      "bytes": 3465
+    },
+    "Ath9kMac/Hardware/RX/AR9002PassiveRXGate.hpp": {
+      "sha256": "42466982f8ab68702ed1d4d56a7355f13d5f553abf241a01846328d2ed771d64",
+      "bytes": 2810
+    },
+    "Ath9kMac/Hardware/RX/AR9002RXEngine.hpp": {
+      "sha256": "b1852a4f4fef3cf3a3bf9c570a137a22dac1411a7fb66ba5b0ad6d38b977d4b8",
+      "bytes": 14808
+    },
+    "Ath9kMac/Hardware/Regulatory/RegulatoryTables.hpp": {
+      "sha256": "93588cce068bc6de30ebcf87fc3acb73fa9e63170b98fcb7460c9ba017eee809",
+      "bytes": 20887
+    },
+    "Ath9kMac/Hardware/Regulatory/RegulatoryPolicy.hpp": {
+      "sha256": "fffa3c72e44103b20f6dbb2df699eebd02109a637760d55f5eb7aa9fd5c47fcd",
+      "bytes": 5149
+    },
+    "Ath9kMac/Hardware/80211/TinyAES/aes.h": {
+      "sha256": "9f74a4de3bd11621ff6e8fb9b352b060f699e6c1c67f81a22d104aacad61a23b",
+      "bytes": 2790
+    },
+    "Ath9kMac/Hardware/80211/TinyAES/unlicense.txt": {
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "bytes": 1211
+    },
+    "Ath9kMac/Hardware/80211/TinyAES/aes.c": {
+      "sha256": "f7f78b44654efd3542b6886923dd05194286807ebcfeb078ea05d21fe901ee9e",
+      "bytes": 19017
+    },
+    "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp": {
+      "sha256": "2048d49209ad8d574dd7297008b37145057be2518f40047b3ab7a50231cb712e",
+      "bytes": 353
+    },
+    "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp": {
+      "sha256": "16e8d15a627ed20354db68ff630d609f6cb85066423c6dcffc1bdfe424a97f1c",
+      "bytes": 633
+    },
+    "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp": {
+      "sha256": "8aff34539149a458cb250b69f8e03b0dc806f22e43f7724a83db7de2234985cc",
+      "bytes": 407
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287PHYPlan.hpp": {
+      "sha256": "d1ba1d2516dd1a3f8d311c24d96a6f87df0cf49ddf7149b783bcf5787d8162e8",
+      "bytes": 6616
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287ChannelPlan.hpp": {
+      "sha256": "062e0702e1fd538b005bd2bfeb2e44f933ca9ee6570ea1685c53cc061941d85e",
+      "bytes": 4761
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287INITables.hpp": {
+      "sha256": "b39661ce264dad54611aedd7ca42fcae496a9eca454e018a88dcc43e3f391d1e",
+      "bytes": 22146
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287AnalogPlan.hpp": {
+      "sha256": "061d1f60800b960318e45f75a93bfee9cbd4a64f68a4ed47b2babefb0c03a90a",
+      "bytes": 3844
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287BoardExecutor.hpp": {
+      "sha256": "3f10a309633413733fb1d16a44c19e9bf3ab85da245e5132ca20b2e3f4a1a103",
+      "bytes": 3361
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287BringupPlan.hpp": {
+      "sha256": "1c374b925cfd532ed8da6f424f8adb54eaff035452f15cc1264823328744e293",
+      "bytes": 7305
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287PCIePower.hpp": {
+      "sha256": "868553fb654cd46c8c16cee6c9fbe9f24dc3757dffcec38d8f5148091db2cb82",
+      "bytes": 1664
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002NoiseFloor.hpp": {
+      "sha256": "f2b4b8d45fe246ccf75ab72f942aa4162d63260ed76b1cadef0980ca657ab401",
+      "bytes": 9806
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002PLL.hpp": {
+      "sha256": "808c6df571957bacc14f08113ed089e870366407b526cbeda531c0478942aa0c",
+      "bytes": 8817
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002ANI.hpp": {
+      "sha256": "3cf575eec97db407f43b3b0599fd69477ea0c628b15df73f30e43558d236add1",
+      "bytes": 4904
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp": {
+      "sha256": "5e1468e9b4a438358dc97c93e8bd3183e88bf334a445ed86df4d4e7810440aab",
+      "bytes": 827
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287LinuxParity.hpp": {
+      "sha256": "b03a075aff85812e2a7a5a52e0ef0b9e5d33a5eb582b547122fe94276d017daf",
+      "bytes": 4742
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002AGCExecutor.hpp": {
+      "sha256": "fa5e5bb6010ebcd2a1f6b886b5f1bda3d9298306f49ef5d3e2a7a5d77bec7d7e",
+      "bytes": 3957
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002PowerOn.hpp": {
+      "sha256": "0a342923b4b4419681ad3bd6d4a72726630184d098a32946098a51ec11c0971d",
+      "bytes": 7875
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287IntegratedINI.hpp": {
+      "sha256": "ee195a910c62bf9aad68b615da87976849739eb24de527938dd2ccfb9aebc82c",
+      "bytes": 25972
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002PHYCalibrator.hpp": {
+      "sha256": "2dfe64701b1a2f79947b290af3dfa37196b5d29bf87ff3cc9cbe8eb8903633f8",
+      "bytes": 23315
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287RFSetup.hpp": {
+      "sha256": "9ac3e66c331bcb2a458a321210e601a52a1a08e5bfb56796042f0ed62d8af482",
+      "bytes": 12211
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002Reset.hpp": {
+      "sha256": "c4da03408aa821928c216ee81c27a6ffc526864eb598d619055b6f8f39f27037",
+      "bytes": 5171
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002WarmReset.hpp": {
+      "sha256": "84835949993008d68b91ff0e9ee02b396b04eea75f44f2086c6b0f3bb0143872",
+      "bytes": 8315
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287ADDAC.hpp": {
+      "sha256": "67196b93546dd65ba7bdcc27c9c179b5b6ed265063910f8d0a64ff7ac683a7c0",
+      "bytes": 9554
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287INIModeWrite.hpp": {
+      "sha256": "e7fb0458b081d57d43b192b18205bb51b67934ac3c24b97e33f2245fb3320a0d",
+      "bytes": 11165
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287RFPlan.hpp": {
+      "sha256": "968afb37098d8dcada80ed6d702951d86ba6a98afd06e6a056c1a9653e59ce0a",
+      "bytes": 3462
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287INIBulkPlan.hpp": {
+      "sha256": "759717e72feebac46b5301a5844c51835b5f30820b739e5c70389a37fecea857",
+      "bytes": 10913
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287Regulatory.hpp": {
+      "sha256": "baf6420b3d69d5e25a27e036ac6ae15987af28df1508852c4761ca77e163fa81",
+      "bytes": 4514
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287OLCPlan.hpp": {
+      "sha256": "596b77e32e94e3071b1b0b1cc294f37e0759134ebb43becbf43c8737d971868d",
+      "bytes": 1459
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287LinuxRegisters.hpp": {
+      "sha256": "be2a2efab93fc5bda9edc4d54a648ae5f98b79494f4af0e0c0296ce3d576f1c6",
+      "bytes": 3653
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287ChainmaskTest.hpp": {
+      "sha256": "64598000654ee9dd5eafda34423df4e038c3bcc51ba55e65cfac1fc39f950b62",
+      "bytes": 9109
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287FullBringup.hpp": {
+      "sha256": "d6312a2317a19c709cefcfda9fb5591650527af61c0de11be2f1471146dfeebd",
+      "bytes": 39847
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9002CalibrationPlan.hpp": {
+      "sha256": "d212271190958a3ffb1695fbd4ce2581f1374f105458e2b9772c7946c2d0e692",
+      "bytes": 3684
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287StationPower.hpp": {
+      "sha256": "8dc6cf5629ea7c1041b21b3c3efc4631baa24200b4bff571db439344e5fb513a",
+      "bytes": 3762
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287PHYWrite.hpp": {
+      "sha256": "603815c1043223f765d49183d9afbe9d1a569f983309c388a5efe9cb40924178",
+      "bytes": 7813
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287OperationalStages.hpp": {
+      "sha256": "6d2a4f337e8c89e9600ecb3acb76f2725d0819b6bdaec46f798487b5a4fbcb35",
+      "bytes": 3685
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287INIPlan.hpp": {
+      "sha256": "a33b018c85762dfd44cccf8d001a1a773ce0f9ad172700eaa0b892e20b5ab975",
+      "bytes": 4218
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287BoardValues.hpp": {
+      "sha256": "f48e17e3c6be910104acb5e635333239dd2d7b8508e5401b18bcac65bea2e260",
+      "bytes": 4102
+    },
+    "Ath9kMac/Hardware/Families/AR9002/AR9287PowerControl.hpp": {
+      "sha256": "0aa362a407fde0fe5a917d2a8d16d2b5c66bf334c242e34cec2c49d9b401a1c5",
+      "bytes": 9959
+    },
+    "tests/linux_reference/README.md": {
+      "sha256": "0e8406da6e3b597e7f042b1c492eb6d1b6fa28f6a9fcbbbedfdbfc7cfb0d7454",
+      "bytes": 1786
+    },
+    "tests/linux_reference/AR9002TXReference.hpp": {
+      "sha256": "f7f5bd8b047bc89efef34565fea5264e516a4b441f1e6577cb85859a44cdac7a",
+      "bytes": 14743
+    },
+    "tests/linux_reference/AR9287Reference.hpp": {
+      "sha256": "89936f0793b16e5df8f18531a9be8708f858f852b505969cef0633d3b3a6b2ee",
+      "bytes": 32302
+    },
+    "tests/iokit_shims/IOKitShims.hpp": {
+      "sha256": "a738786df7f3efbf5b199b06a5d2b3d2e8c8e27a14fde61be28eea008b16b95e",
+      "bytes": 9427
+    },
+    "tests/iokit_shims/sys/kpi_mbuf.h": {
+      "sha256": "eef41564a94a81da4e1248b9d85c5b1eb879d1e801c79b0772d7f104f9710022",
+      "bytes": 42
+    },
+    "tests/iokit_shims/IOKit/IOInterruptEventSource.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOTimerEventSource.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOMapper.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOUserClient.h": {
+      "sha256": "83b152afcb2d4a089de17b56a1f14880a0584638c3bf4a7009f11cbe1771a219",
+      "bytes": 866
+    },
+    "tests/iokit_shims/IOKit/IOMessage.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOLib.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOWorkLoop.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IODMACommand.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOBufferMemoryDescriptor.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IONotifier.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOMemoryDescriptor.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/IOService.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/kern/clock.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/kern/task.h": {
+      "sha256": "5760da266bcc5b944b78461dece2657e19b35a58a41f342a84f4b27cc44f8e50",
+      "bytes": 65
+    },
+    "tests/iokit_shims/libkern/libkern.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/net/kpi_interface.h": {
+      "sha256": "eef41564a94a81da4e1248b9d85c5b1eb879d1e801c79b0772d7f104f9710022",
+      "bytes": 42
+    },
+    "tests/iokit_shims/net/bpf.h": {
+      "sha256": "eef41564a94a81da4e1248b9d85c5b1eb879d1e801c79b0772d7f104f9710022",
+      "bytes": 42
+    },
+    "tests/iokit_shims/IOKit/pwr_mgt/IOPMpowerState.h": {
+      "sha256": "416c6043652b7ef0d99dc2cee888c1afac05d3acf369bb60b4b2842d30a45605",
+      "bytes": 260
+    },
+    "tests/iokit_shims/IOKit/pwr_mgt/RootDomain.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/pwr_mgt/IOPM.h": {
+      "sha256": "22bef327fbe949d22f261a93630c1844ba835dec3f4a68643cf2789957b568c4",
+      "bytes": 118
+    },
+    "tests/iokit_shims/IOKit/pci/IOPCIDevice.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/IOKit/network/IOGatedOutputQueue.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IOEthernetInterface.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IOEthernetController.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IONetworkMedium.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IONetworkStats.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IONetworkData.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/IOKit/network/IOEthernetStats.h": {
+      "sha256": "b4c9fe9b999f54a099d40b11693f162904fe7936518747d25967fe874810d2d9",
+      "bytes": 45
+    },
+    "tests/iokit_shims/libkern/crypto/rand.h": {
+      "sha256": "b9a4bdeb170020e39d0aa80a5909aa5a785135524e6fa39ff616993b955223fa",
+      "bytes": 64
+    },
+    "tests/iokit_shims/libkern/c++/OSArray.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/libkern/c++/OSDictionary.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/libkern/c++/OSString.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/libkern/c++/OSBoolean.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    },
+    "tests/iokit_shims/libkern/c++/OSNumber.h": {
+      "sha256": "d15321b86119c97166c6256bff58f3593a9bf58c100aaef027ad189eddd26b55",
+      "bytes": 39
+    }
+  },
+  "abi_sha256": "3a48f3990b1f05f39e6eb32adcd1c48cc1ac403096869e2714396ff06adfbbfa",
+  "scope": "active source, tests, scripts and Xcode project/scheme; generated reports excluded"
+}

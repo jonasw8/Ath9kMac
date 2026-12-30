@@ -1,0 +1,51 @@
+{
+  "version": "0.0.73",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-sanitize-recover=all",
+    "-fno-omit-frame-pointer",
+    "-fno-pie",
+    "-no-pie"
+  ],
+  "mock_leaks": "not checked: incomplete IOKit refcounts",
+  "tests": [
+    {
+      "test": "test_macos_external_scan",
+      "result": "passed",
+      "seconds": 28.58,
+      "output": "External scan: idle ScanDone exactly once after BSS, GUI serial fencing, native/external handover without profile restoration, SAE Commit/IQ/Confirm progression and connected background/rejection preservation passed\n"
+    },
+    {
+      "test": "test_macos_advanced",
+      "result": "passed",
+      "seconds": 31.02,
+      "output": "Advanced SME: owner/token fencing, key reinstall PN, M4/IGTK controlled port, overflow revocation and background reset/return preserving security passed\n"
+    },
+    {
+      "test": "test_macos_control",
+      "result": "passed",
+      "seconds": 39.87,
+      "output": "Control adapter: CTL prefix rejection at channel12 skips unpreparable channels and permits channel1; CPU-only coverage, rejected requests, late pure-plan failure with fresh idle proof and 5 unsafe proofs; physical channel-6 stop regression, 13 known-quirk transitions without mapping reuse before proof, cancel/forget/disconnect idle, restored WPA profile with new IQ/handshake, 10 unsafe stops quarantined, first-error/IQ status and queued-INI cancellation, 13-channel passive scan/reset, no TX while scanning, WPA2 PMK in volatile memory, IQ/authorization gates, cancel/disconnect, CSA quiet/invalid targets, same-SSID controlled roam, scan interrupted by sleep, local/foreground/task authorization and exact ABI bounds passed\n"
+    },
+    {
+      "test": "test_macos_device_pm",
+      "result": "passed",
+      "seconds": 31.81,
+      "output": "Device PM: root/PCI notification orders, no MMIO in D3, single fresh reset/INI/IQ generation and retained DMA mappings passed\n"
+    },
+    {
+      "test": "test_macos_runtime_recovery",
+      "result": "passed",
+      "seconds": 33.34,
+      "output": "Actual runtime recovery: TX timeout entry/quiet-abort success/nine unsafe cases, 30-second NF load/measurement/IQ-wait deadlines with traffic and boundary completion/four unsafe cases, RX nonprogress with EOL or RXDESC vs quiet RF, fresh IQ/key gates, same mappings and sleep during deferred restart passed\n"
+    },
+    {
+      "test": "test_macos_control_tx_recovery",
+      "result": "passed",
+      "seconds": 35.09,
+      "output": "Controlled TX recovery: exact Q0 pending=1 and joint RX 0x1c0, idle/retune proof, immutable mappings and 12 rejected/strict cases passed\n"
+    }
+  ]
+}

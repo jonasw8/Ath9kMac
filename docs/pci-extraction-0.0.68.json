@@ -1,0 +1,296 @@
+[
+  {
+    "method": "probe",
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "byte_identical": true,
+    "sha256": "1b03c7dfaa5b76f0b7eec420d6bbcad9e5d32c55968d6ee4ffe395834bcc3b85"
+  },
+  {
+    "method": "start",
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "byte_identical": true,
+    "sha256": "497f37a244924869feb8a94c7c4eef1e78675002170c1b24063f2d4a5c9b7288"
+  },
+  {
+    "method": "unmapBAR0",
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "byte_identical": true,
+    "sha256": "cad6fea0fe2542b356b140f6b28c9f7b99884f0504135c58e3658e345abd9b0d"
+  },
+  {
+    "method": "releasePCI",
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "byte_identical": true,
+    "sha256": "9d8d021408701b04e804e4d94b3caf4548dd5bf951bc70499848b82c6dfb20a8"
+  },
+  {
+    "method": "stop",
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "byte_identical": true,
+    "sha256": "377fe5fea9bb44e10c35cd9fabcf9066e741cf4c9796659113574db184081444"
+  },
+  {
+    "method": "inspectBAR0",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "f62c9e5a84581e331b6ebb1811af1add437d8a8bce0a8e458310c56c5ebb9785"
+  },
+  {
+    "method": "rxSurveyRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "cdce06013acd580342bc98d19c6e9642c1b9218a8c7e9ed611e602ef0fcd8913"
+  },
+  {
+    "method": "inspectAR9002RXBaseline",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "a9ffb2d68c5b105420f9e71f021d0a0ac4fc7f39adfdeea636dc8d3188b88733"
+  },
+  {
+    "method": "inspectAR9002Reset",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "1e05e6e5406a6ab161172d15a613d828db002291378883a8d0f12504f4ba0cbe"
+  },
+  {
+    "method": "powerRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "6f4814171958a6974ff2177e574ba339791e066d3eea00e8f1da1500f4540300"
+  },
+  {
+    "method": "powerWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "59a98bb0d70c607af5db7ccfd8017d15ab664c3b5082bb1bb6d98a7331ab73ca"
+  },
+  {
+    "method": "pllArmRestore",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "049eeed78c85f55c71bbd7e14e1a68dbba91232ed4036d36f56533dbf409af1a"
+  },
+  {
+    "method": "pllRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "5828aa95754320f580dad2e173955a097ac1a661ba4f6a237b80c218edf18dcc"
+  },
+  {
+    "method": "powerDelay",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "408238c7d9bbb9e292ebc911548adc9ba6f1b0bab8414af04ff53726e1b83a94"
+  },
+  {
+    "method": "maybeTestPowerOn",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "cc049321f3a66af2897cda3fee878d1e89dd0b656215cb190ffbd61dadbbf555"
+  },
+  {
+    "method": "maybeTestWarmReset",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "2abbcfdcb159420337f6cbb5a376aafc2b30e1438486a95968147dccbbe40186"
+  },
+  {
+    "method": "maybeTestPLL",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "1862895a6d60a865756250118454898b14d72b82f02e81f48e8560fe38a23792"
+  },
+  {
+    "method": "publishAR9287StageStatus",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "e66f69c74b12696fe9410640530f1342cc98bb6afef1d6b74f0b994c146d4a98"
+  },
+  {
+    "method": "inspectAR9287PHY",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "98554a66dd3fd52571c6fcb4069857e5b4319acc750a93feb4ffeadd6dba1b22"
+  },
+  {
+    "method": "inspectAR9287INITables",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "de4f0e9dd2f0267e8679dc19a81a915dbd27805216a308e0aa7df796b33754a4"
+  },
+  {
+    "method": "inspectAR9287Bringup",
+    "file": "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "byte_identical": true,
+    "sha256": "ac7acf1f26e6245f79ed444d781cc1f2f3869e41c1d30a06ea0a82264512bd49"
+  },
+  {
+    "method": "phyRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "0467ead054b63461837a5c586a3ad5175f481cfde92dcaf89999d0c224ce2365"
+  },
+  {
+    "method": "phyWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "6bec85e1e2898648b1b76a7d0475e484afdb8aeaf34b4ca49c7a1208aef92aa2"
+  },
+  {
+    "method": "phyArmRestore",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "ee4438a2dee4ce71df80cf8793ab353fce27a085e1587ad1af7dc49bd61fd3ef"
+  },
+  {
+    "method": "phyRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "aad41dd4039c309a5574465f5fa6d72286c0fdc4125574241079d2d565472538"
+  },
+  {
+    "method": "addacRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "6d9b95ec4f2744adb1a50e7debddc454e171044ca0dec6bd6208f371efb77e31"
+  },
+  {
+    "method": "addacWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "aaad66c077276642b8445fb3930454517b041d82000f386cc1a39d3c31f02713"
+  },
+  {
+    "method": "addacArmRestore",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "1498ccb7cf6567c69f4ed981346a3cc92c358b27fed4d6332b9ed050d6ee1665"
+  },
+  {
+    "method": "addacRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "69d682046d6d2b04d7a4f4de47a4d372deb6825ffe31490a701a875ed2a81c6f"
+  },
+  {
+    "method": "iniModeRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "56b61d34997c9e67d337a8dcf0f61c08695efbb608d29716b34837a0d252d218"
+  },
+  {
+    "method": "iniModeWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "473064b2f18a4c130ec00e3d534ec5b20d302b359ca90911e65b5dfcfe11f797"
+  },
+  {
+    "method": "iniModeArmRestore",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "e100a00d1ad12f3c793c679b8d90c89df2925769cc27d24a4d162e5f48cc83e8"
+  },
+  {
+    "method": "iniModeRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "4b437796714bf3011b49ef6cd5c1b8eeaf2c166ee9d192587778bfa4615c0584"
+  },
+  {
+    "method": "chainRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "7040854ab1bc4bc50214951fbf65b5db986e51f33d60bd9404bd163d79c20725"
+  },
+  {
+    "method": "chainArmRestore",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "ae01ccbbafd9973183580c2c3097e1a70a161aee25ae0f222808a852605d0efa"
+  },
+  {
+    "method": "chainWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "91d107e0c411f6bbf8e421d17c9061ca1be1d453ffbc156d6973b15327eba2fb"
+  },
+  {
+    "method": "chainRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "24d2e9c24e72b0b859bf0f0f474929c4555db0e0dccc44edac8b83284f8a734a"
+  },
+  {
+    "method": "maybeTestPHYWrite",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "bffa5cbaca788dcd2a66e536d83cd22a40c3396489e2f8aa720fbeeadb989409"
+  },
+  {
+    "method": "maybeTestADDAC",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "25dc692fa3e477f7798d110595ab7aa912d639fe388b23f0a452856817fcbe30"
+  },
+  {
+    "method": "maybeTestINIMode",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "0286b4c79f334bc38d65694f797e6336ab4ad62c45578864406ffcb5b023b6d2"
+  },
+  {
+    "method": "maybeTestINIExtended",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "6bb08e8477d63049e5ba23d52574fea2aaba822d943b7821b6876c5f7944a0c0"
+  },
+  {
+    "method": "maybeTestINIDigital",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "fbc6db3ec7eac8333e47841f942cddcacaf034eb14d790d61221c1a3559c6ad5"
+  },
+  {
+    "method": "maybeTestChainmask",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "08cffd7bc3a571aeae9580991096abbee03e200285f05d3b07eb675ac0c15074"
+  },
+  {
+    "method": "fullBringupEnabled",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "4a52e712b0e3c3eb2251be9352ce5228c0f103b0ed026ff83507c04abcab4f26"
+  },
+  {
+    "method": "fullRead32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "6dfd77b4bac2eb053306b97de38640505aba2498e5fd21da4abe18f2119b3ef5"
+  },
+  {
+    "method": "fullArm",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "7e8e18d7480bed164289f18bf568e5997d3bac9b5c8dce27c887be895abb73c4"
+  },
+  {
+    "method": "fullWrite32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "4669a58f76ca07e4f68258cbbfe078e98d5b01cb50c80911e66de3d5e8112dae"
+  },
+  {
+    "method": "fullRestore32",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "43049ef20b0fd2af84efa43e766286b0bee30d5cac9af3d78b32ae2d815c1b89"
+  },
+  {
+    "method": "maybeRunFullBringup",
+    "file": "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "byte_identical": true,
+    "sha256": "29632fead210ed1f6ee320b1dfabac874e8dd0d0f92cb170c6bce74cd22dd64c"
+  }
+]

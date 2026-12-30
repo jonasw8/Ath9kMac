@@ -1,0 +1,15 @@
+Ath9kMac 0.0.48 — targeted ASan/UBSan verification
+10 executables; exit_code=0; detect_leaks=0 (IOKit test shims do not model full object destruction).
+Targets: test_station, test_rx_data, test_ar9002_tx_linux, test_ar9002_ani, test_ccmp, test_wpa2,
+test_macos_passive_rx_adapter, test_macos_continuous_rx_adapter, test_macos_station_adapter, test_macos_wpa2_adapter.
+
+Station: auth/association/retry/link loss, exact Ethernet roundtrip, duplicate/security/length guards; TX legacy descriptor ABI passed
+RX: fragment identity/timeout/consecutive PN and complete A-MSDU validation, malformed tail and LLC reinterpretation guards passed
+
+Linux original ar9002_set_txdesc: 2880 complete descriptor images matched
+ANI: 90 Linux level combinations, firstep/spur/weak controls, old-family thresholds, listen time and freeze cleanup passed
+CCMP: RFC3610 ciphertext/MIC vector, data sizes, tamper, replay, failed-MIC PN, key reinstall and PN exhaustion passed
+Actual macOS RX adapter model: IRQ order/storm fallback, paced IQ, 1024 beacons, error/rate diagnostics, MSI BME and safe teardown passed
+Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed
+Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed
+Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed

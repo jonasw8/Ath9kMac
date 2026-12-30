@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "release": "0.1.18",
+  "build": 118,
+  "source": "Ath9kMac-0.1.17.zip",
+  "source_sha256": "0203e9647a431ef2c2bd099c359419c11f85f422042cb0750e699527d4038f73",
+  "target": "macOS Intel x86_64",
+  "host": "Linux",
+  "physical_hardware": false,
+  "macOS_SDK": false,
+  "baseline": {
+    "simulation": "Status changed between consecutive descriptor reads, active and passive scan in separate runs on 168c:002e",
+    "reproduced": [
+      "family-rx-drain",
+      "family-tx-completion-invalid"
+    ],
+    "confirmed_on_reported_hardware": false
+  },
+  "checks": {
+    "sh scripts/run-host-tests.sh": "passed",
+    "python3 tests/test_physical_checks.py": "passed with synthetic IORegistry and routing data, no real HTTP, exercised short collection allowlist and failure paths",
+    "sh scripts/check-macos-adapter-syntax.sh": "passed with declaration shims",
+    "clang_syntax_darwin_target_units_with_shims": 20,
+    "sh scripts/run-family-tests.sh --sanitize": "passed, GCC with ASan/UBSan and leak detection disabled for the IOKit simulation",
+    "simulated_pci_ids": [
+      "168c:0023",
+      "168c:0024",
+      "168c:0027",
+      "168c:0029",
+      "168c:002a",
+      "168c:002b",
+      "168c:002c",
+      "168c:002d",
+      "168c:002e",
+      "168c:0030",
+      "168c:0032",
+      "168c:0033",
+      "168c:0034",
+      "168c:0036",
+      "168c:0037"
+    ],
+    "AR9287_simulated": {
+      "ids": [
+        "168c:002d",
+        "168c:002e"
+      ],
+      "cases": [
+        "direct and indirect DMA, QCU busy and status ready",
+        "scan TX deferral and single completion",
+        "195 prior RX completions, wrap and late completion",
+        "delayed WPA2 M4 acknowledgement, no premature link",
+        "late predecessor versus lost RX DONE",
+        "invalid series, invalid words and short read with bus master off"
+      ]
+    },
+    "unchanged_headers_compared_to_Connectivity_0.1.33": [
+      "Ath9kAdvancedABI.h",
+      "Ath9kChannels.h",
+      "Ath9kControlABI.h",
+      "Ath9kHTCapabilities.h"
+    ]
+  },
+  "pending": [
+    "Xcode build and kext loading on macOS Intel",
+    "Connect, rescan and exchange traffic on the physical AR9287",
+    "Capture legacy DMA telemetry to verify the physical failure mechanism"
+  ]
+}

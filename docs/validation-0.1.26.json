@@ -1,0 +1,444 @@
+{
+  "version": "0.1.26",
+  "driver_build": 126,
+  "base_version": "0.1.25",
+  "configuration": "Release",
+  "target": "x86_64",
+  "sdk": "26.2",
+  "xcode": "26.3",
+  "signed": false,
+  "executable_sha256": "de0ee7fa639570fa98472066d2a7e007d9ef03dc027b9c92023007393d1315a1",
+  "build": "passed with warnings",
+  "validate_kext": "passed",
+  "host": "passed",
+  "adapter_syntax": "passed",
+  "stability_collector": "24 h simulated (8641 samples)",
+  "final_family": "passed",
+  "final_family_ubsan": "passed",
+  "on_device": "not tested",
+  "simulated": [
+    "Queue estimate: limits, retries, TID, sequence wrap, legacy and EDMA passed",
+    "DFS: 600 s passive observation, generation, interruption and radar guards passed",
+    "DynACK: opted-in HT station and RX telemetry on legacy and EDMA passed",
+    "WPA2 retries: ADDBA extensions, PN, MIC, BAR and DELBA passed on AR9287/AR9280/AR9462",
+    "84 retry selections and 28 split RX / oversize checks passed",
+    "Block Ack: 112 completions on 14 HT IDs, direct/indirect DMA passed",
+    "MCI: 17 slots including ring wrap on AR9462 and AR9565 with direct/indirect DMA passed"
+  ],
+  "rates": [
+    "n=30 15->14 acks=30/30 next=14 t+249=14 t+250=14",
+    "n=31 15->14 acks=31/31 next=14 t+249=14 t+250=14",
+    "n=32 15->14 acks=32/32 next=14 t+249=14 t+250=14",
+    "native n=7 tries15=4 tries14=2 MCS14acks=7 next=15",
+    "native n=8 tries15=4 tries14=2 MCS14acks=8 next=15",
+    "native n=16 tries15=4 tries14=1 MCS14acks=16 next=15",
+    "native n=32 tries15=4 tries14=1 MCS14acks=32 next=15",
+    "1600 selections spacing_ms=0 probes=1",
+    "1600 selections spacing_ms=1 probes=80",
+    "1600 selections spacing_ms=5 probes=100",
+    "1600 selections spacing_ms=20 probes=100"
+  ],
+  "addba": [
+    "length=9 rx_response_bytes=9 rx_active=1 tx_processed=1 tx_active=1 pending=0",
+    "length=12 rx_response_bytes=9 rx_active=1 tx_processed=1 tx_active=1 pending=0"
+  ],
+  "hal_checks": {
+    "fields": [
+      "pci_id",
+      "revision",
+      "mode",
+      "result"
+    ],
+    "mode": {
+      "0": "2.4GHz",
+      "1": "dual-band",
+      "2": "5GHz-only"
+    },
+    "results": [
+      [
+        "0023",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002b",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002c",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0032",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "1",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0036",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0037",
+        "1",
+        "0",
+        "PASS"
+      ]
+    ]
+  }
+}

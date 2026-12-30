@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-23",
+  "environment": "Linux x86_64, simulated PCI, MMIO, DMA, IOKit and access points",
+  "kext": "0.1.17",
+  "app": "0.1.33",
+  "shared_headers_identical": [
+    "Ath9kAdvancedABI.h",
+    "Ath9kChannels.h",
+    "Ath9kControlABI.h",
+    "Ath9kHTCapabilities.h"
+  ],
+  "macOS_SDK": false,
+  "physical_hardware": false,
+  "checks": {
+    "kext_host_tests": "passed",
+    "adapter_syntax_with_declaration_shims": "passed",
+    "clang_syntax_darwin_target_units": 20,
+    "shared_hal_asan_and_ubsan": "passed (leak detection disabled for simulated IOKit)",
+    "shared_hal_ids": 15,
+    "AR9287_shared": [
+      "168c:002d",
+      "168c:002e"
+    ],
+    "AR9287_cases": "legacy RX/TX, reset, WPA2, external SME with injected exchanges, aggregation, stop and sleep",
+    "regulatory_country_channel_power_intersections": 149877,
+    "general_dfs_passive_or_unavailable_pairs": 2745,
+    "dfs_HT20_simulated": {
+      "168c:0030": "ch 100, passive, wrong BSSID and HT40 rejected, WPA2, background scan rejected, CSA stop",
+      "168c:002a": "ch 100, passive, wrong BSSID and HT40 rejected, WPA2, background scan rejected, beacon expiry stop"
+    },
+    "diagnostic_script": "simulated route, HTTPS, RX/TX counters and driver state"
+  },
+  "pending": [
+    "Xcode build, signing and loading on macOS Intel",
+    "real WPA2, WPA3 and EAP sessions, DHCP and throughput",
+    "physical AR9287 PCI/PCIe, IRQ, RF power, calibration, rekey, sleep and resume",
+    "DFS laboratory RF checks including detection, evacuation and non-occupancy"
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "version": "0.1.28",
+  "driver_build": 129,
+  "module_version": "0.1.28",
+  "base_version": "0.1.27",
+  "configuration": "Release",
+  "target": "x86_64",
+  "sdk": "26.2",
+  "xcode": "26.3",
+  "signed": false,
+  "executable_sha256": "6cd0f650f9fd91087ad49dd2c7d255baf311cbc4c14556072fcdcd5897e205c6",
+  "build": "passed with warnings (SDK, EEPROM conversion, libkmod deployment target)",
+  "analysis": {
+    "xcode_flagged_commands": 4,
+    "plist_reports": 55,
+    "diagnostics": 0
+  },
+  "validate_kext": "passed",
+  "host": "passed",
+  "adapter_syntax": "passed",
+  "regulatory": "Regulatory projection: pinned hashes, 183 countries and EEPROM maps verified",
+  "collector": "24 h simulated",
+  "comparison": "Comparison: medians, missing/empty denominators, duplicate files and channel/version checks passed",
+  "family_ubsan": "passed, -fsanitize=undefined -fno-sanitize-recover=all",
+  "asan": "not validated: SIGILL at startup also observed in standalone ASan hello-world",
+  "on_device": "not tested",
+  "simulated": [
+    "release28 late ADDBA rejected, peer DELBA cooldown, transient and permanent refusals passed",
+    "release28 cache ceiling with hint=24, absent on next observation=24 (half-dBm)",
+    "release28 roaming candidate at 22100 ms=2, at 30102 ms=2",
+    "release28 MCS0=0/32 MCS7=7/32 round=0 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=7/32 round=1 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=7/32 round=2 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=0 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=1 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=2 primary=MCS7 used=4",
+    "release28 cap after 2100 ms without eligible feedback = 16",
+    "Radio 0.1.28: MCS 0, first/repeat delivery, airtime, load, DynACK and DFS gaps passed",
+    "Release28 telemetry: round and TID aggregation passed",
+    "Linux HT40 differential: 810 RF and 260 power/OLPC cases passed",
+    "release28 native roaming: opt-in, three distinct samples, retune and port hold passed",
+    "release28 RX-TID1=0 independent TX expiry and deferred DELBA passed",
+    "release28 RX-TID1=1 independent TX expiry and deferred DELBA passed",
+    "release28 id=002e mixed grouped=893 bytes",
+    "release28 id=0032 mixed grouped=893 bytes",
+    "release28 DMA=direct feedback=noACK cap=16 reductions=1",
+    "release28 DMA=direct feedback=empty cap=16 reductions=1",
+    "release28 DMA=bounce feedback=noACK cap=16 reductions=1",
+    "release28 DMA=bounce feedback=empty cap=16 reductions=1",
+    "DynACK: opted-in HT station and RX telemetry on legacy and EDMA passed",
+    "Block Ack: 140 cases on 14 HT IDs, direct/indirect DMA passed",
+    "AR2427 and AR9485: TIM-based power save, PM transitions and U-APSD service timeout passed"
+  ],
+  "hal_checks": {
+    "fields": [
+      "pci_id",
+      "revision",
+      "mode",
+      "result"
+    ],
+    "mode": {
+      "0": "2.4GHz",
+      "1": "dual-band",
+      "2": "5GHz-only"
+    },
+    "results": [
+      [
+        "0023",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002b",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002c",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0032",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "1",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0036",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0037",
+        "1",
+        "0",
+        "PASS"
+      ]
+    ]
+  }
+}

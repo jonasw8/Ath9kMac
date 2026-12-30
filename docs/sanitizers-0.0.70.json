@@ -1,0 +1,100 @@
+{
+  "version": "0.0.70",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-sanitize-recover=all",
+    "-fno-omit-frame-pointer",
+    "-fno-pie",
+    "-no-pie"
+  ],
+  "leaks": "incomplete mock refcounts: not checked",
+  "tests": [
+    {
+      "test": "test_pmf",
+      "result": "passed",
+      "seconds": 0.46,
+      "output": "PMF: NIST CMAC, independent CCMP/BIP vectors, MIC tampering, management replay domain and same-key reinstall passed\n"
+    },
+    {
+      "test": "test_hw_ccmp",
+      "result": "passed",
+      "seconds": 0.82,
+      "output": "Hardware CCMP: Linux key-RAM paired ordering, every install write failure, key erasure, PN/IV split and AES descriptor fields passed\n"
+    },
+    {
+      "test": "test_ht40_linux",
+      "result": "passed",
+      "seconds": 1.91,
+      "output": "Linux HT40 differential: 810 RF and 260 power/OLPC cases passed\n"
+    },
+    {
+      "test": "test_macos_regulatory",
+      "result": "passed",
+      "seconds": 17.85,
+      "output": "Actual regulatory adapter: default/FCC, CN EEPROM + BR channel13/ETSI, unsupported country/channel rejected before BME and live revalidation passed\n"
+    },
+    {
+      "test": "test_macos_ht_completion",
+      "result": "passed",
+      "seconds": 18.06,
+      "output": "Actual HT completion: 60 direct/indirect wrong/no-BA TID cases, same-PN retry/BAR bounds, tail snapshot, final-series verified reset, reset-budget/PCU quarantine and fresh IQ gate passed\n"
+    },
+    {
+      "test": "test_macos_ba_multitid",
+      "result": "passed",
+      "seconds": 17.36,
+      "output": "BA adapter: VO ADDBA while BE continues, TID6 aggregation/completion on QCU3 and preserved CCMP PN in both DMA models passed\n"
+    },
+    {
+      "test": "test_radio_discovery",
+      "result": "passed",
+      "seconds": 0.29,
+      "output": "Radio discovery: raw SSID, RSN/CCMP policy, bounded IE/CSA/TIM, adjacent-channel rejection, fresh/regulatory roaming selection and cache bounds passed\n"
+    },
+    {
+      "test": "test_ar9002_phy_calibrator",
+      "result": "passed",
+      "seconds": 0.22,
+      "output": ""
+    },
+    {
+      "test": "test_ar9287_linux_rf_power",
+      "result": "passed",
+      "seconds": 1.75,
+      "output": "Linux reference: 329 RF/FIFO cases and 260 power/OLPC/temperature cases matched.\n"
+    },
+    {
+      "test": "test_macos_advanced",
+      "result": "passed",
+      "seconds": 19.18,
+      "output": "Advanced SME: owner/token fencing, key reinstall PN, M4/IGTK controlled port, overflow revocation and background reset/return preserving security passed\n",
+      "final_review": "includes home-channel EAPOL/key-install interruption of background scan and native/ABI2 bounds"
+    },
+    {
+      "test": "test_macos_control",
+      "result": "passed",
+      "seconds": 22.77,
+      "output": "Control adapter: CTL prefix rejection at channel12 skips unpreparable channels and permits channel1; CPU-only coverage, rejected requests, late pure-plan failure with fresh idle proof and 5 unsafe proofs; physical channel-6 stop regression, 13 known-quirk transitions without mapping reuse before proof, cancel/forget/disconnect idle, restored WPA profile with new IQ/handshake, 10 unsafe stops quarantined, first-error/IQ status and queued-INI cancellation, 13-channel passive scan/reset, no TX while scanning, WPA2 PMK in volatile memory, IQ/authorization gates, cancel/disconnect, CSA quiet/invalid targets, same-SSID controlled roam, scan interrupted by sleep, local/foreground/task authorization and exact ABI bounds passed\n"
+    },
+    {
+      "test": "test_macos_station_power",
+      "result": "passed",
+      "seconds": 18.31,
+      "output": "Station PS adapter: AP-ACK entry, real AR9287 doze/wake, TIM/data exit before payload, PN preservation, D3 ordering and retained mappings on wake failure passed in both DMA models\n"
+    },
+    {
+      "test": "test_macos_device_pm",
+      "result": "passed",
+      "seconds": 18.0,
+      "output": "Device PM: root/PCI notification orders, no MMIO in D3, single fresh reset/INI/IQ generation and retained DMA mappings passed\n"
+    },
+    {
+      "test": "test_ht40_policy_calibration",
+      "result": "passed",
+      "seconds": 0.85,
+      "output": "HT40: country/EEPROM secondary intersection, 6 CTL domains, EEPROM disable, ADC-DC coefficients/timeout/abort and width descriptor passed\n"
+    }
+  ]
+}

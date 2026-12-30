@@ -1,0 +1,63 @@
+{
+  "version": "0.0.72",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-sanitize-recover=all",
+    "-fno-omit-frame-pointer",
+    "-fno-pie",
+    "-no-pie"
+  ],
+  "mock_leaks": "not checked: incomplete IOKit refcounts",
+  "tests": [
+    {
+      "test": "test_macos_rx_snapshot",
+      "result": "passed",
+      "seconds": 26.61,
+      "output": "RX snapshots: direct/indirect transient DONE regression, bounded retries, late peek/null tail, InProgress ownership, successor discard with CCMP PN, persistent/short/poison faults and stuck RX quarantine passed\n"
+    },
+    {
+      "test": "test_macos_rx_lookahead",
+      "result": "passed",
+      "seconds": 26.43,
+      "output": "Actual RX lookahead: coherent/bounced DMA, lost DONE and wrap, late-DONE race, continuation discard/CCMP PN isolation, independent hold/prefetch proof and five null/link/poison/read/rate guards passed\n"
+    },
+    {
+      "test": "test_macos_rx_transactions",
+      "result": "passed",
+      "seconds": 26.19,
+      "output": "RX transactions: DONE-first ownership, late producer completion, coherent/indirect backing, entire MORE-chain rejection and frontend rejection/flush passed\n"
+    },
+    {
+      "test": "test_macos_streaming_rx",
+      "result": "passed",
+      "seconds": 31.65,
+      "output": "Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed\n"
+    },
+    {
+      "test": "test_macos_rx_budget",
+      "result": "passed",
+      "seconds": 26.59,
+      "output": "Actual RX budget: coherent/bounced DMA, IRQ 32 / continuation 128 / watchdog accounting, 2-ms cooperative slices, retained pending work and zero normal bank stops/resets passed\n"
+    },
+    {
+      "test": "test_macos_runtime_recovery",
+      "result": "passed",
+      "seconds": 27.59,
+      "output": "Actual runtime recovery: TX timeout entry/quiet-abort success/nine unsafe cases, 30-second NF load/measurement/IQ-wait deadlines with traffic and boundary completion/four unsafe cases, RX nonprogress with EOL or RXDESC vs quiet RF, fresh IQ/key gates, same mappings and sleep during deferred restart passed\n"
+    },
+    {
+      "test": "test_macos_dma_recovery",
+      "result": "passed",
+      "seconds": 25.67,
+      "output": "Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed\n"
+    },
+    {
+      "test": "test_macos_control_tx_recovery",
+      "result": "passed",
+      "seconds": 27.91,
+      "output": "Controlled TX recovery: exact Q0 pending=1 and joint RX 0x1c0, idle/retune proof, immutable mappings and 12 rejected/strict cases passed\n"
+    }
+  ]
+}

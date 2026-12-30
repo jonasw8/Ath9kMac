@@ -1,0 +1,19 @@
+Changes from pristine Ath9kMac-0.0.70.zip
+
+modified: Ath9kMac.xcodeproj/project.pbxproj
+modified: Ath9kMac/Core/Version.hpp
+modified: Ath9kMac/Info.plist
+modified: Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp
+modified: Ath9kMac/macOS/Ath9kPCIRecovery.cpp
+modified: CHANGELOG.md
+modified: LINUX_PARITY.md
+modified: README.md
+added: RELEASE_NOTES_0.0.71.md
+added: docs/TESTING_0.0.71.md
+added: docs/VALIDATION_0.0.71.md
+added: docs/sanitizers-0.0.71.json
+added: docs/validation-0.0.71.json
+modified: scripts/run-host-tests.sh
+modified: tests/test_macos_control.cpp
+added: tests/test_macos_control_tx_recovery.cpp
+added: docs/CHANGED_FILES_0.0.71.txt

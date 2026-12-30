@@ -1,0 +1,23 @@
+{
+  "commit": "9d66f26fefacebfeed15de31c1123451a17ff119",
+  "files": {
+    "hw.c": "a06751da96f70e608540b5b9c4566790ab7641d9b954dd7af18b33ab496dc1eb",
+    "mac.c": "58267e6ca24c00e4fe0b15bdbbbe9b708c0a8e5dc9a1865f3e94a64225df3b9f",
+    "mac.h": "10025cb48d6443f8c21a841326742562b6394a6df820c1499a5370f059ed9cd9",
+    "reg.h": "629a6df177d63b2a99202ab97a3641c488b5f1ac738f6f15612c7b4ebacebade",
+    "ar9002_mac.c": "dbc3e33788d7a3630489bde3467f7a8cd77fc1e89b34ef78271dfbad3ea0fcb1",
+    "ar9002_calib.c": "3629a1647d4577c81be321558ac1c29b2f5a8a72d2cd96388e0b63aa33a2d54b"
+  },
+  "initial_trigger": 8,
+  "unit_bytes": 64,
+  "maximum_trigger": 63,
+  "dma_bytes": 128,
+  "raw_underrun_flags": {
+    "fifo": 4,
+    "delimiter": 65536,
+    "data": 131072
+  },
+  "adaptation": "Once per completed descriptor or aggregate; increment once per eligible flag; defer MMIO until owned QCU idle; preserve level across reset.",
+  "physical_validation": "pending",
+  "native_xcode_link": "not run"
+}

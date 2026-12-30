@@ -1,0 +1,45 @@
+{
+  "version": "0.0.53",
+  "asan": "passed",
+  "ubsan": "passed",
+  "leaks": "not checked: incomplete IOKit mock refcounts",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-fno-pie"
+  ],
+  "tests": [
+    {
+      "test": "test_ar9002_tx_stop",
+      "result": "passed",
+      "output": "TX queue stop: physical TXE=0/pending=1 signature, Linux quiet masks/restore, bounded timeout, stale-ownership/poison guards and 53 injected transport faults passed"
+    },
+    {
+      "test": "test_macos_rx_overrun",
+      "result": "passed",
+      "output": "Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed"
+    },
+    {
+      "test": "test_macos_dma_recovery",
+      "result": "passed",
+      "output": "Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed"
+    },
+    {
+      "test": "test_macos_station_adapter",
+      "result": "passed",
+      "output": "Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed"
+    },
+    {
+      "test": "test_macos_wpa2_adapter",
+      "result": "passed",
+      "output": "Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed"
+    },
+    {
+      "test": "test_macos_continuous_rx_adapter",
+      "result": "passed",
+      "output": "Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed"
+    }
+  ]
+}

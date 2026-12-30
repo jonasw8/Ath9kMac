@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "filename": "ath9k-0.0.63.txt",
+      "sha256": "9a597abf3f4783878c6bc2147a2577464a788c905f8e15cfc873c758747b76ed",
+      "reported_speed": {
+        "download_mbps": 40,
+        "upload_mbps": 3
+      },
+      "selected_lifetime_metrics": {
+        "Ath9kPassiveRXElapsedMs": "315081",
+        "Ath9kStationPowerRequestedTwiceDb": "20",
+        "Ath9kStationAppliedPowerLimitTwiceDb": "14",
+        "Ath9kHTTXAggregates": "15723",
+        "Ath9kHTTXSubframes": "54431",
+        "Ath9kHTTXMissingBA": "558",
+        "Ath9kHTTXPartialBA": "1445",
+        "Ath9kTXStatusCompletions": "18849",
+        "Ath9kTXStatusRetryEstimate": "22824",
+        "Ath9kTXFIFOUnderrunCompletions": "0",
+        "Ath9kStationTXTimeouts": "0",
+        "Ath9kRXDMAResetAttempts": "0",
+        "Ath9kStationTXMaxBatchElapsedMs": "124",
+        "Ath9kStationTXQueueHighWater": "30"
+      }
+    },
+    {
+      "filename": "ath9k-0.0.63-20dbm.txt",
+      "sha256": "856654ded8d4ffb8df82e36d039962c482c3b7535a8de2dc728025bb56e3d2e1",
+      "reported_speed": {
+        "download_mbps": 29.03,
+        "upload_mbps": 3.16
+      },
+      "selected_lifetime_metrics": {
+        "Ath9kPassiveRXElapsedMs": "332165",
+        "Ath9kStationPowerRequestedTwiceDb": "40",
+        "Ath9kStationAppliedPowerLimitTwiceDb": "34",
+        "Ath9kHTTXAggregates": "14124",
+        "Ath9kHTTXSubframes": "59253",
+        "Ath9kHTTXMissingBA": "519",
+        "Ath9kHTTXPartialBA": "1578",
+        "Ath9kTXStatusCompletions": "18080",
+        "Ath9kTXStatusRetryEstimate": "22065",
+        "Ath9kTXFIFOUnderrunCompletions": "0",
+        "Ath9kStationTXTimeouts": "0",
+        "Ath9kRXDMAResetAttempts": "0",
+        "Ath9kStationTXMaxBatchElapsedMs": "83",
+        "Ath9kStationTXQueueHighWater": "30"
+      }
+    }
+  ],
+  "caveat": "Different session durations and traffic mix. Not matched per-test deltas; one reported speed test per setting does not establish RF causality. The historical logs do not classify which caller harvested TX completions."
+}

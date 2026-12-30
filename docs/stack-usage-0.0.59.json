@@ -1,0 +1,350 @@
+{
+  "version": "0.0.59",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "scope": "GCC/Linux with IOKit shims; per-function frames, not total call-chain or AppleClang/kernel stack",
+  "rx_reorder_storage": "Heap member in Ath9kPassiveRXResources; never constructed or copied as a stack temporary",
+  "reports": [
+    {
+      "unit": "Ath9kPCIIntegratedINI",
+      "mode": "Debug",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1216,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287RFSetup::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, Plan&)",
+          "bytes": 1152,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::pollCalibration(const Bus&, Report&)",
+          "bytes": 1120,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287RFSetup::prepareMAC(uint8_t, uint32_t, uint32_t, Ath9k::RegisterPlan&)",
+          "bytes": 1104,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287PowerControl::temperature(uint8_t, int8_t, uint32_t, Ath9k::RegisterPlan&, int32_t&)",
+          "bytes": 1088,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287RFSetup::prepareAsyncFIFO(uint8_t, Ath9k::RegisterPlan&)",
+          "bytes": 1072,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::run(const Bus&, const Preconditions&, const Ath9k::AR9287Calibration::Decoded&, Report&, Workspace&)",
+          "bytes": 864,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::runIntegratedINI(const Ath9k::SiliconRevision&)",
+          "bytes": 752,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "Ath9k::AR9002PHYCalibrator::AsyncResult Ath9k::AR9002PHYCalibrator::begin(const Bus&, const Preconditions&, AsyncSession&)",
+          "bytes": 448,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287BoardValues::Result Ath9k::AR9287BoardValues::prepare(const Ath9k::AR9287Calibration::Decoded&, Plan&)",
+          "bytes": 432,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIPassiveRX",
+      "mode": "Debug",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "AthSecurity::Supplicant<Crypto>::Result AthSecurity::Supplicant<Crypto>::receive(const uint8_t*, size_t) [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 2096,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::completeOperationalReset(uint32_t)",
+          "bytes": 2080,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::stationLinkUpdate()",
+          "bytes": 1840,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::configureStationTX()",
+          "bytes": 1344,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9002ANI::Result Ath9k::AR9002ANI::monitor(const Bus&, State&, uint64_t, unsigned int, int)",
+          "bytes": 1248,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1216,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::applyTemperatureCompensation()",
+          "bytes": 1152,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287PowerControl::temperature(uint8_t, int8_t, uint32_t, Ath9k::RegisterPlan&, int32_t&)",
+          "bytes": 1088,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::preparePassiveRX()",
+          "bytes": 960,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9k::LegacyRateControl::State::configure(const uint8_t*, unsigned int, uint8_t, bool)",
+          "bytes": 816,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kEthernetController",
+      "mode": "Debug",
+      "optimization": "-O0",
+      "largest_frames": [
+        {
+          "function": "static void Ath9kEthernetController::flush(void*)",
+          "bytes": 208,
+          "allocation": "static"
+        },
+        {
+          "function": "static void Ath9kEthernetController::publish(void*)",
+          "bytes": 144,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual void Ath9kEthernetController::stop(IOService*)",
+          "bytes": 128,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "virtual bool Ath9kEthernetController::start(IOService*)",
+          "bytes": 112,
+          "allocation": "static"
+        },
+        {
+          "function": "static bool Ath9kEthernetController::receive(void*, const uint8_t*, size_t)",
+          "bytes": 112,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual UInt32 Ath9kEthernetController::outputPacket(mbuf_t, void*)",
+          "bytes": 64,
+          "allocation": "static"
+        },
+        {
+          "function": "static IOReturn Ath9kEthernetController::drainInputAction(OSObject*, void*, void*, void*, void*)",
+          "bytes": 64,
+          "allocation": "static"
+        },
+        {
+          "function": "static void Ath9kEthernetController::link(void*, bool)",
+          "bytes": 64,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::createNetworkInterface()",
+          "bytes": 64,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual void Ath9kEthernetController::free()",
+          "bytes": 48,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIIntegratedINI",
+      "mode": "Size",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1168,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::pollCalibration(const Bus&, Report&)",
+          "bytes": 1136,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::runIntegratedINI(const Ath9k::SiliconRevision&)",
+          "bytes": 704,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::run(const Bus&, const Preconditions&, const Ath9k::AR9287Calibration::Decoded&, Report&, Workspace&)",
+          "bytes": 624,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287BoardValues::Result Ath9k::AR9287BoardValues::prepare(const Ath9k::AR9287Calibration::Decoded&, Plan&)",
+          "bytes": 416,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9002PHYCalibrator::AsyncResult Ath9k::AR9002PHYCalibrator::begin(const Bus&, const Preconditions&, AsyncSession&)",
+          "bytes": 400,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9k::AR9287RFSetup::commonSpurMasks(Ath9k::RegisterPlan&, int)",
+          "bytes": 336,
+          "allocation": "static"
+        },
+        {
+          "function": "static bool Ath9kPCIDevice::integratedWrite32(void*, uint32_t, uint32_t)",
+          "bytes": 288,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::publishIntegratedINIReport(const Ath9k::AR9287IntegratedINI::Report&)",
+          "bytes": 176,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "Ath9k::AR9002PHYCalibrator::AsyncResult Ath9k::AR9002PHYCalibrator::poll(const Bus&, AsyncSession&, bool)",
+          "bytes": 160,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kPCIPassiveRX",
+      "mode": "Size",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "bool Ath9kPCIDevice::configureStationTX()",
+          "bytes": 1328,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9002ANI::Result Ath9k::AR9002ANI::monitor(const Bus&, State&, uint64_t, unsigned int, int)",
+          "bytes": 1184,
+          "allocation": "static"
+        },
+        {
+          "function": "Ath9k::AR9287PowerControl::Result Ath9k::AR9287PowerControl::prepare(const Ath9k::AR9287Calibration::Decoded&, uint16_t, const Policy&, Plan&)",
+          "bytes": 1168,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::applyTemperatureCompensation()",
+          "bytes": 1152,
+          "allocation": "static"
+        },
+        {
+          "function": "AthSecurity::Supplicant<Crypto>::Result AthSecurity::Supplicant<Crypto>::receive(const uint8_t*, size_t) [with Crypto = Ath9kKernelCrypto]",
+          "bytes": 1088,
+          "allocation": "static"
+        },
+        {
+          "function": "void Ath9kPCIDevice::stationLinkUpdate()",
+          "bytes": 1024,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::completeOperationalReset(uint32_t)",
+          "bytes": 992,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::prepareStationTX()",
+          "bytes": 704,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::preparePassiveRX()",
+          "bytes": 656,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::serviceStationTX(uint64_t, bool)",
+          "bytes": 464,
+          "allocation": "static"
+        }
+      ]
+    },
+    {
+      "unit": "Ath9kEthernetController",
+      "mode": "Size",
+      "optimization": "-Os",
+      "largest_frames": [
+        {
+          "function": "static void Ath9kEthernetController::flush(void*)",
+          "bytes": 176,
+          "allocation": "static"
+        },
+        {
+          "function": "static void Ath9kEthernetController::publish(void*)",
+          "bytes": 128,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual bool Ath9kEthernetController::start(IOService*)",
+          "bytes": 112,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual void Ath9kEthernetController::stop(IOService*)",
+          "bytes": 112,
+          "allocation": "dynamic,bounded"
+        },
+        {
+          "function": "static bool Ath9kEthernetController::receive(void*, const uint8_t*, size_t)",
+          "bytes": 96,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual UInt32 Ath9kEthernetController::outputPacket(mbuf_t, void*)",
+          "bytes": 48,
+          "allocation": "static"
+        },
+        {
+          "function": "bool Ath9kPCIDevice::createNetworkInterface()",
+          "bytes": 48,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual IOOutputQueue* Ath9kEthernetController::createOutputQueue()",
+          "bytes": 32,
+          "allocation": "static"
+        },
+        {
+          "function": "void {anonymous}::publishAdapterIdentity(IOService*)",
+          "bytes": 32,
+          "allocation": "static"
+        },
+        {
+          "function": "virtual IOReturn Ath9kEthernetController::disable(IONetworkInterface*)",
+          "bytes": 32,
+          "allocation": "dynamic,bounded"
+        }
+      ]
+    }
+  ]
+}

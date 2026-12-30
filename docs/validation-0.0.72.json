@@ -1,0 +1,20 @@
+{
+  "version": "0.0.72",
+  "host_cpp_executables": 105,
+  "host_python_tests": 5,
+  "host_result": "passed",
+  "new_snapshot_cases": 30,
+  "adapter_shim_syntax_units": 14,
+  "adapter_shim_result": "passed",
+  "asan_ubsan_executables": 8,
+  "asan_ubsan_result": "passed",
+  "shell_syntax_files": 11,
+  "plist_python_syntax": "passed",
+  "production_project_source_list": "unchanged",
+  "configuration_delta": "version only",
+  "native_xcodebuild": "not run",
+  "real_sdk_headers": "not checked this revision",
+  "hardware_RF": "not run",
+  "baseline_reproduction": "snapshot accepted=0 failure=1 operation=descriptor-done-regressed word_reads=1 images=1 consumed=0",
+  "corrected_reproduction": "snapshot accepted=1 failure=0 operation=none word_reads=2 images=2 consumed=0"
+}

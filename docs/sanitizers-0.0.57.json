@@ -1,0 +1,80 @@
+{
+  "version": "0.0.57",
+  "asan": "passed",
+  "ubsan": "passed",
+  "leaks": "not checked: incomplete IOKit mock refcounts",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-fno-pie"
+  ],
+  "tests": [
+    {
+      "test": "test_legacy_rate_control",
+      "result": "passed",
+      "output": "Legacy rate control: peer-only 1-54 Mbps, 7-attempt bounded fallback, good-link promotion, interference fallback/recovery, CCK/OFDM-only BSS and invalid completion guards passed"
+    },
+    {
+      "test": "test_ar9002_multirate_linux",
+      "result": "passed",
+      "output": "Linux original ar9002_set_txdesc: 15840 complete four-rate images with null/linked tails and interrupt flags matched; final-series, malformed fallback/link, mapping alias and 4-GiB guards passed"
+    },
+    {
+      "test": "test_macos_multirate_adapter",
+      "result": "passed",
+      "output": "Actual multirate adapter: CCMP data promotes to 54 Mbps, falls back at 12 Mbps and recovers; final-series ACK/retries, FIFO isolation, typed queue errors, byte samples, stable RX and one-rate opt-out passed"
+    },
+    {
+      "test": "test_macos_wpa2_adapter",
+      "result": "passed",
+      "output": "Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed"
+    },
+    {
+      "test": "test_macos_streaming_rx",
+      "result": "passed",
+      "output": "Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed"
+    },
+    {
+      "test": "test_macos_continuous_rx_adapter",
+      "result": "passed",
+      "output": "Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed"
+    },
+    {
+      "test": "test_macos_station_adapter",
+      "result": "passed",
+      "output": "Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed"
+    },
+    {
+      "test": "test_macos_dma_recovery",
+      "result": "passed",
+      "output": "Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed"
+    },
+    {
+      "test": "test_macos_rx_overrun",
+      "result": "passed",
+      "output": "Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed"
+    },
+    {
+      "test": "test_macos_rx_lookahead",
+      "result": "passed",
+      "output": "Actual RX lookahead: coherent/bounced DMA, lost DONE and wrap, late-DONE race, continuation discard/CCMP PN isolation, independent hold/prefetch proof and five null/link/poison/read/rate guards passed"
+    },
+    {
+      "test": "test_macos_runtime_recovery",
+      "result": "passed",
+      "output": "Actual runtime recovery: TX timeout entry/quiet-abort success/nine unsafe cases, 30-second NF load/measurement/IQ-wait deadlines with traffic and boundary completion/four unsafe cases, RX nonprogress with EOL or RXDESC vs quiet RF, fresh IQ/key gates, same mappings and sleep during deferred restart passed"
+    },
+    {
+      "test": "test_macos_tx_pipeline",
+      "result": "passed",
+      "output": "Actual TX pipeline: coherent/bounced DMA, independent null-tail producer, 4 x 3031 CCMP frames, 31-to-3 launch comparison, per-slot fallback, reentrant output/no registry churn, retained last descriptor, progress timeout, EAPOL isolation, six transfer faults, partial-batch stop/reset and sleep from completion passed"
+    },
+    {
+      "test": "test_macos_rx_budget",
+      "result": "passed",
+      "output": "Actual RX budget: coherent/bounced DMA, IRQ 32 / continuation 128 / watchdog accounting, 2-ms cooperative slices, retained pending work and zero normal bank stops/resets passed"
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "version": "1.0.0b5",
+  "driver_build": 134,
+  "base_version": "1.0.0b4",
+  "configuration": "Release",
+  "target": "x86_64",
+  "sdk": "26.2",
+  "xcode": "26.3",
+  "signed": false,
+  "executable_sha256": "56bbbed785d3ed725448759d7f713963386b259cb62a4ec3b69f98627fc6e729",
+  "build": "passed with warnings (SDK headers, deprecated networking APIs, libkmod deployment target)",
+  "analysis": {
+    "plist_reports": 55,
+    "diagnostics": 0
+  },
+  "validate_kext": "passed",
+  "host": "passed",
+  "hal_compiler_warnings": 0,
+  "stability": "b5: per-TID BAR wait and aggregate fallback metrics passed",
+  "shared_headers_matched": 4,
+  "adapter_syntax": "passed",
+  "regulatory": "Regulatory projection: pinned hashes, 183 countries and EEPROM maps verified",
+  "collector": "24 h simulated",
+  "comparison": "Comparison: medians, missing/empty denominators, duplicate files and channel/version checks passed",
+  "cycles_monitor": "Cycles observer: test epochs, counter reset, DMA state and failure reporting passed",
+  "app_version": "0.1.34",
+  "app_tests": "Automatic FT: opt-in, selected ESS, mobility domain, security, DFS exclusion, duplicate and fallback passed",
+  "family_asan": "passed, Apple Clang 21.0.0 (Command Line Tools), address and undefined sanitizers, leak detection disabled for IOKit shims",
+  "family_ubsan": "passed, -fsanitize=undefined -fno-sanitize-recover=all",
+  "on_device": "not tested",
+  "simulated": [
+    "Cycles observer: test epochs, counter reset, DMA state and failure reporting passed",
+    "b5: trace bounds, device selection, DMA generation and privacy passed",
+    "release28 late ADDBA rejected, peer DELBA cooldown, transient and permanent refusals passed",
+    "release28 cache ceiling with hint=24, absent on next observation=24 (half-dBm)",
+    "release28 roaming candidate at 22100 ms=2, at 30102 ms=2",
+    "release28 MCS0=0/32 MCS7=7/32 round=0 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=7/32 round=1 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=7/32 round=2 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=0 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=1 primary=MCS7 used=4",
+    "release28 MCS0=0/32 MCS7=8/32 round=2 primary=MCS7 used=4",
+    "release28 cap after 2100 ms without eligible feedback = 16",
+    "RC1: HT group sizing, HT40 country limits, radar interleaving and U-APSD fallback passed",
+    "b3: window gauges and allocation failures, sparse BA and refill telemetry passed",
+    "b4: extended NSS hold delta and expiring MCI realtime mask passed",
+    "b5: per-TID BAR wait and aggregate fallback metrics passed",
+    "b5: passive BB watchdog, repeated event, active TX and OFDM failure passed",
+    "b5: Osprey 21 checkpoints x 4 modes, descriptor chains, DMA reads and Kiwi CLKREQ passed",
+    "b2: missing AR9002 calibration state rejected before MMIO",
+    "Coexistence: three-wire, MCI DMA gates, single-stream PAPRD exclusion and open-link WoW resume passed",
+    "release28 native roaming: opt-in, three distinct samples, retune and port hold passed",
+    "release28 RX-TID1=0 independent TX expiry and deferred DELBA passed",
+    "release28 RX-TID1=1 independent TX expiry and deferred DELBA passed",
+    "release28 id=002e mixed grouped=893 bytes",
+    "release28 id=0032 mixed grouped=893 bytes",
+    "release28 DMA=direct feedback=noACK cap=16 reductions=1",
+    "release28 DMA=direct feedback=empty cap=16 reductions=1",
+    "release28 DMA=bounce feedback=noACK cap=16 reductions=1",
+    "release28 DMA=bounce feedback=empty cap=16 reductions=1",
+    "DynACK: opted-in HT station and RX telemetry on legacy and EDMA passed",
+    "Block Ack: 140 cases on 14 HT IDs, direct/indirect DMA passed",
+    "AR2427 and AR9485: TIM-based power save, PM transitions and U-APSD service timeout passed",
+    "Cycles 002e: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed",
+    "Cycles 0032: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed",
+    "b2: HT probe fallback, airtime bound and per-TID retry limits passed",
+    "b2: AR9285/2427 ASPM policy and explicit BT wiring passed",
+    "b2: 16 non-HT 5 GHz AP limits and 30 WPA2 resume orderings passed",
+    "b2: AR9287 PCI/PCIe periodic IQ success, retry, retention, stuck trigger and bounded recovery passed",
+    "b3: AR9287 idle IQ waits for U-APSD completion and PM=0 ACK before refresh",
+    "b3: WPA2 AP return requires fresh handshake and stale ANI signal expires on legacy and EDMA",
+    "b3: burst loss per MCS, width and GI, software retry isolation, sparse and partial BA passed",
+    "b3: U-APSD single recovery and proactive roam fading/channel-change guard passed",
+    "b3: 002e 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed",
+    "b3: 0032 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed",
+    "b4: NSS, DFS, DMA spans, idle polling and cancelled timer passed",
+    "b5: parallel BAR on legacy/EDMA, sequence wrap, global gate and fallback airtime passed",
+    "b5: 64-event freeze, repeated clock samples and AR9287 chain exclusion passed"
+  ],
+  "hal_checks": {
+    "fields": [
+      "pci_id",
+      "revision",
+      "mode",
+      "result"
+    ],
+    "mode": {
+      "0": "2.4GHz",
+      "1": "dual-band",
+      "2": "5GHz-only"
+    },
+    "results": [
+      [
+        "0023",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0023",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0024",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "0",
+        "2",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0027",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0029",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "1",
+        "2",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "002a",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "002b",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002c",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002d",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "002e",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0030",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0032",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "0",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "1",
+        "PASS"
+      ],
+      [
+        "0033",
+        "4",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "2",
+        "2",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "0",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "1",
+        "PASS"
+      ],
+      [
+        "0034",
+        "3",
+        "2",
+        "PASS"
+      ],
+      [
+        "0036",
+        "0",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "1",
+        "0",
+        "PASS"
+      ],
+      [
+        "0036",
+        "2",
+        "0",
+        "PASS"
+      ],
+      [
+        "0037",
+        "1",
+        "0",
+        "PASS"
+      ]
+    ]
+  }
+}

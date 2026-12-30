@@ -1,0 +1,8 @@
+{
+  "regdb_commit": "40095bd16e53d5c5682fd6e7e3dbbbfaf0fe5410",
+  "source": "https://kernel.googlesource.com/pub/scm/linux/kernel/git/wens/wireless-regdb/+/40095bd16e53d5c5682fd6e7e3dbbbfaf0fe5410/db.txt?format=TEXT",
+  "source_sha256": "d0cbad77ec607cde10ba8ae6157a29ae24e66388f97b813b648333d953356eda",
+  "retrieved": "2026-11-13",
+  "exact_pinned_commit_bytes_verified": true,
+  "linux_commit": "9d66f26fefacebfeed15de31c1123451a17ff119"
+}

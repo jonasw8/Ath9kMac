@@ -1,0 +1,7 @@
+{
+  "version": "0.0.67",
+  "result": "passed",
+  "units": 11,
+  "command": "sh scripts/check-macos-adapter-syntax.sh",
+  "limitation": "Declaration shims, not Xcode/SDK/hardware"
+}

@@ -1,0 +1,2 @@
+Legacy DMA diagnostic allowlist, missing kext and RX invalid counter checks passed
+Synthetic macOS diagnostics: shared AR9287, DFS client, beacon loss and wrong-route rejection passed

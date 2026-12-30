@@ -1,0 +1,112 @@
+Native connection: saved options are intersected with the current adapter capabilities
+Userspace C transport: inband ABI, malformed/failed reply zeroing, BSSID validation, PBKDF2 parameters and raw PSK bounds passed
+Scan list passed (48 BSSIDs, mixed CCMP/TKIP, targeted scan, refresh, bounds and invalidation)
+Scan diagnostics: channel masks, legacy snapshots, empty input and private fields passed
+Prelogin: v1 migration, v2 manual/automatic power, profile validation, private pipe, worker termination and handoff passed
+Prelogin: mocked install, in-place upgrade, rollback, reconfigure and removal passed
+ATH9K-AUTH-ERROR 1 fffffffb
+ATH9K-AUTH-ERROR 2 e00002c1
+ATH9K-AUTH-ERROR 3 e00002d5
+ATH9K-AUTH-ERROR 4 00000000
+ATH9K-AUTH-ERROR 4 00000000
+ATH9K-AUTH-ERROR 3 fffffffc
+Advanced C transport: actual UserClient type, selector/layout, stale-event fences, failed reply zeroing and terminal close passed
+Authenticator diagnostics: bounded chunked input, exact IOKit stage/status, priority, malformed/oversized lines and no raw credential/path output passed
+Supplicant registration: actual upstream 2.12 layout, inline brace, idempotence and unknown/duplicate declaration rejection passed
+SME build patch: actual vendored source, repeat builds and unknown/partial/duplicate rejection passed
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 04
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 04
+ATH9K-AUTH-FRAME T 0003 0002 0000
+ATH9K-AUTH-FRAME T 0003 0002 0000
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-ELAPSED R 00000000
+ATH9K-AUTH-STATE 04
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 04
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-ELAPSED S 00000000
+ATH9K-AUTH-STATE 02
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-ELAPSED S 00000000
+ATH9K-AUTH-FRAME Q 0002 0001 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0000 0001 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0002 0001 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-ELAPSED R 00000000
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-STATE 10
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-ELAPSED S 00000000
+ATH9K-AUTH-STATE 02
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-ELAPSED S 00000000
+ATH9K-AUTH-STATE 01
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+ATH9K-AUTH-FRAME Q 0003 0001 007e
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-FRAME Q 0003 0002 0000
+ATH9K-AUTH-STATE 03
+ATH9K-AUTH-STATE 06
+SME/backend: board profiles, hardware modes and association HT elements agree
+SME/backend: preparation, CSA identity, reconnect channel and fallback, fresh scan results, cancellation and deauth passed
+ATH9K-AUTH-IDENTITY 1
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+ATH9K-AUTH-IDENTITY 2
+L2 identity: exact driver MAC copy/lifetime; invalid addresses, absent identity, unexpected socket/bridge paths and allocation failure rejected; no fake transmit success
+Automatic FT: opt-in, selected ESS, mobility domain, security, DFS exclusion, duplicate and fallback passed

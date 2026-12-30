@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Ath9kMac/Ath9kMac.c",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Core/ChipCatalog.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/80211/TinyAES/aes.c",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/FamilyOps.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kEthernetController.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIPower.cpp",
+    "diagnostics": []
+  }
+]

@@ -1,0 +1,284 @@
+{
+  "version": "0.0.68",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-sanitize-recover=all",
+    "-fno-omit-frame-pointer",
+    "-fno-pie",
+    "-no-pie"
+  ],
+  "compiler": "GCC/G++ 14.2",
+  "leaks": "not checked: incomplete IOKit mock refcounts",
+  "tests": [
+    {
+      "test": "test_radio_discovery",
+      "result": "passed",
+      "output": "Radio discovery: raw SSID, RSN/CCMP policy, bounded IE/CSA/TIM, adjacent-channel rejection, fresh/regulatory roaming selection and cache bounds passed\n",
+      "seconds": 0.36
+    },
+    {
+      "test": "test_ar9287_pcie_power",
+      "result": "passed",
+      "output": "AR9287 PCIe: Linux SerDes/CLKREQ serial sequence, D0/D3 WA and L1 masks, poisoned reads and every transaction fault passed\n",
+      "seconds": 0.31
+    },
+    {
+      "test": "test_macos_device_pm",
+      "result": "passed",
+      "output": "Device PM: root/PCI notification orders, no MMIO in D3, single fresh reset/INI/IQ generation and retained DMA mappings passed\n",
+      "seconds": 20.56
+    },
+    {
+      "test": "test_macos_control",
+      "result": "passed",
+      "output": "Control adapter: CTL prefix rejection at channel12 skips unpreparable channels and permits channel1; CPU-only coverage, rejected requests, late pure-plan failure with fresh idle proof and 5 unsafe proofs; physical channel-6 stop regression, 13 known-quirk transitions without mapping reuse before proof, cancel/forget/disconnect idle, restored WPA profile with new IQ/handshake, 10 unsafe stops quarantined, first-error/IQ status and queued-INI cancellation, 13-channel passive scan/reset, no TX while scanning, WPA2 PMK in volatile memory, IQ/authorization gates, cancel/disconnect, CSA quiet/invalid targets, same-SSID controlled roam, scan interrupted by sleep, local/foreground/task authorization and exact ABI bounds passed\n",
+      "seconds": 26.16
+    },
+    {
+      "test": "test_ar9002_tx_fifo",
+      "result": "passed",
+      "output": "AR9287 TX FIFO: Linux 512B default/4032B cap, all underrun flags, idle-only RMW, readback faults and learned reset restoration passed\n",
+      "seconds": 0.21
+    },
+    {
+      "test": "test_macos_tx_fifo",
+      "result": "passed",
+      "output": "Actual TX FIFO adapter: direct/indirect DMA, deferred adaptation, immutable successor, bounded register guard, once-per-aggregate counts and RF-feedback exclusion passed\n",
+      "seconds": 19.75
+    },
+    {
+      "test": "test_legacy_rate_control",
+      "result": "passed",
+      "output": "Legacy rate control: peer-only 1-54 Mbps, 7-attempt bounded fallback, good-link promotion, interference fallback/recovery, CCK/OFDM-only BSS and invalid completion guards passed\n",
+      "seconds": 0.59
+    },
+    {
+      "test": "test_ar9002_multirate_linux",
+      "result": "passed",
+      "output": "Linux original ar9002_set_txdesc: 47904 complete four-rate images with null/linked tails and interrupt flags matched; final-series, malformed fallback/link, mapping alias and 4-GiB guards passed\n",
+      "seconds": 0.61
+    },
+    {
+      "test": "test_macos_multirate_adapter",
+      "result": "passed",
+      "output": "Actual multirate adapter: CCMP data promotes to 54 Mbps, falls back at 12 Mbps and recovers; final-series ACK/retries, FIFO isolation, typed queue errors, byte samples, stable RX and one-rate opt-out passed\n",
+      "seconds": 20.45
+    },
+    {
+      "test": "test_macos_wpa2_adapter",
+      "result": "passed",
+      "output": "Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed\n",
+      "seconds": 19.92
+    },
+    {
+      "test": "test_macos_streaming_rx",
+      "result": "passed",
+      "output": "Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed\n",
+      "seconds": 24.78
+    },
+    {
+      "test": "test_macos_continuous_rx_adapter",
+      "result": "passed",
+      "output": "Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed\n",
+      "seconds": 21.12
+    },
+    {
+      "test": "test_macos_station_adapter",
+      "result": "passed",
+      "output": "Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed\n",
+      "seconds": 20.33
+    },
+    {
+      "test": "test_macos_dma_recovery",
+      "result": "passed",
+      "output": "Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed\n",
+      "seconds": 20.28
+    },
+    {
+      "test": "test_macos_rx_overrun",
+      "result": "passed",
+      "output": "Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed\n",
+      "seconds": 20.39
+    },
+    {
+      "test": "test_macos_rx_lookahead",
+      "result": "passed",
+      "output": "Actual RX lookahead: coherent/bounced DMA, lost DONE and wrap, late-DONE race, continuation discard/CCMP PN isolation, independent hold/prefetch proof and five null/link/poison/read/rate guards passed\n",
+      "seconds": 20.07
+    },
+    {
+      "test": "test_macos_runtime_recovery",
+      "result": "passed",
+      "output": "Actual runtime recovery: TX timeout entry/quiet-abort success/nine unsafe cases, 30-second NF load/measurement/IQ-wait deadlines with traffic and boundary completion/four unsafe cases, RX nonprogress with EOL or RXDESC vs quiet RF, fresh IQ/key gates, same mappings and sleep during deferred restart passed\n",
+      "seconds": 21.29
+    },
+    {
+      "test": "test_macos_tx_pipeline",
+      "result": "passed",
+      "output": "Actual TX pipeline: coherent/bounced DMA, independent null-tail producer, 4 x 3031 CCMP frames, 31-to-3 launch comparison, per-slot fallback, reentrant output/no registry churn, retained last descriptor, progress timeout, EAPOL isolation, six transfer faults, partial-batch stop/reset and sleep from completion passed\n",
+      "seconds": 28.08
+    },
+    {
+      "test": "test_macos_rx_budget",
+      "result": "passed",
+      "output": "Actual RX budget: coherent/bounced DMA, IRQ 32 / continuation 128 / watchdog accounting, 2-ms cooperative slices, retained pending work and zero normal bank stops/resets passed\n",
+      "seconds": 19.83
+    },
+    {
+      "test": "test_legacy_tx_policy",
+      "result": "passed",
+      "output": "Legacy TX policy: Linux full-rate duration equations, basic/mandatory ACK rates, short preamble, dynamic ERP, corrected attempt-weighted probability, time windows and stale-evidence ageing passed\n",
+      "seconds": 1.06
+    },
+    {
+      "test": "test_macos_rx_transactions",
+      "result": "passed",
+      "output": "RX transactions: DONE-first ownership, late producer completion, coherent/indirect backing, entire MORE-chain rejection and frontend rejection/flush passed\n",
+      "seconds": 19.85
+    },
+    {
+      "test": "test_macos_security_failures",
+      "result": "passed",
+      "output": "WPA2 operational failures: pairwise/M3/GTK stop and reply-queue faults close port, invoke PCI recovery/quarantine, wipe keys; clean GTK succeeds\n",
+      "seconds": 19.85
+    },
+    {
+      "test": "test_macos_rfkill_policy",
+      "result": "passed",
+      "output": "RF-kill: automatic ACK/CTS inhibited with QCU idle, down/up cannot bypass block, release restores fresh association policy\n",
+      "seconds": 19.87
+    },
+    {
+      "test": "test_macos_network_frontend",
+      "result": "passed",
+      "output": "Actual Ethernet frontend + RX adapter: public BSD input/errno and explicit deltas, Ethernet header/rcvif/BPF, allocation/copy/reference/detach/rejection faults, link/disable flush and exact mbuf/ifnet ownership passed\n",
+      "seconds": 20.5
+    },
+    {
+      "test": "test_macos_restore_failures",
+      "result": "passed",
+      "output": "Actual restore owner: 20 write + 18 read failure points, all five diagnostic groups, RTC shutdown, missing PCI decode and no-retry quarantine passed\n",
+      "seconds": 20.36
+    },
+    {
+      "test": "test_macos_legacy_tx_policy",
+      "result": "passed",
+      "output": "Actual TX adapter: primary/fallback duration, ACK NAV, dynamic ERP CTS protection, forced RTS, short CCK hardware rate and per-class/rate telemetry passed\n",
+      "seconds": 20.25
+    },
+    {
+      "test": "test_ht20_protocol",
+      "result": "passed",
+      "output": "HT20: Linux MCS timing, peer/WMM negotiation, explicit association response, QoS/EAPOL split, BA windows/retries/decline, MCS adaptation and bounded A-MPDU layout passed\n",
+      "seconds": 1.38,
+      "revalidated_after_window_change": true
+    },
+    {
+      "test": "test_ht_reorder",
+      "result": "passed",
+      "output": "RX reorder: 12-bit wrap, duplicates/old frames, holes/timeout/BAR/window advance, per-TID bounds and reset without releasing stale ciphertext passed\n",
+      "seconds": 0.51
+    },
+    {
+      "test": "test_macos_ht_runtime",
+      "result": "passed",
+      "output": "Actual HT runtime: coherent/indirect DMA, WMM/ADDBA, HT descriptors and QoS padding, partial BA/ciphertext-only retries, ordered CCMP PN and BA retained across pairwise rekey passed\n",
+      "seconds": 20.41,
+      "revalidated_after_window_change": true
+    },
+    {
+      "test": "test_macos_ht_failures",
+      "result": "passed",
+      "output": "Actual HT faults: status/image/retry DMA failures, poison rejection, missing BA never ACKed, bounded same-PN retries, BAR duration and negotiated-window gaps passed\n",
+      "seconds": 20.15
+    },
+    {
+      "test": "test_macos_ht_completion",
+      "result": "passed",
+      "output": "Actual HT completion: 60 direct/indirect wrong/no-BA TID cases, same-PN retry/BAR bounds, tail snapshot, final-series verified reset, reset-budget/PCU quarantine and fresh IQ gate passed\n",
+      "seconds": 21.3
+    },
+    {
+      "test": "test_macos_tx_timer",
+      "result": "passed",
+      "output": "Actual TX timer: quiet-RX/IRQ model shared=2260 ms fast=113 ms; direct/indirect immutable DONE+idle, non-postponed deadlines, source accounting, idle cancellation, disable/sleep/release, scheduling/create/attach faults passed\n",
+      "seconds": 20.6
+    },
+    {
+      "test": "test_regulatory_policy",
+      "result": "passed",
+      "output": "Regulatory policy: 95160 country/channel/power intersections, EEPROM country/pair/world, NO-IR, unsupported inputs and preserved ceiling passed\n",
+      "seconds": 0.66
+    },
+    {
+      "test": "test_macos_regulatory",
+      "result": "passed",
+      "output": "Actual regulatory adapter: default/FCC, CN EEPROM + BR channel13/ETSI, unsupported country/channel rejected before BME and live revalidation passed\n",
+      "seconds": 19.56
+    },
+    {
+      "test": "test_station_power_save",
+      "result": "passed",
+      "output": "Station PS: bounded TIM/DTIM/AID, TSF wrap/overflow/epoch, ACK-gated transitions and AR9287 timers/wake fault paths passed\n",
+      "seconds": 0.6
+    },
+    {
+      "test": "test_macos_station_power",
+      "result": "passed",
+      "output": "Station PS adapter: AP-ACK entry, real AR9287 doze/wake, TIM/data exit before payload, PN preservation, D3 ordering and retained mappings on wake failure passed in both DMA models\n",
+      "seconds": 19.95
+    },
+    {
+      "test": "test_macos_lifecycle_regressions",
+      "result": "passed",
+      "output": "Lifecycle regressions: both PM orders recover exact RX quirk without DMA reuse before proof; unsafe stops retain mappings; Forget/Disconnect revoke PMK immediately; old clients return terminal zeroed replies\n",
+      "seconds": 20.38
+    },
+    {
+      "test": "test_station_supervision",
+      "result": "passed",
+      "output": "Station supervision: directed AP probing, bounded retries, strict response/IE validation, liveness refresh and hard loss deadline passed\n",
+      "seconds": 0.87
+    },
+    {
+      "test": "test_macos_station_supervision",
+      "result": "passed",
+      "output": "Native adapter model: idle keepalive ACK accounting, no CCMP PN use or aggregation, AP probe and rekey port closure in both DMA models passed\n",
+      "seconds": 21.51
+    },
+    {
+      "test": "test_ar9287_ctl_domain",
+      "result": "passed",
+      "output": "CTL domain: passive zero ceiling and final TX share selected EEPROM group; unrelated invalid group cannot remove BR channel12; world, bad selected CTL and US/13 stay blocked\n",
+      "seconds": 0.51
+    },
+    {
+      "test": "test_wmm",
+      "result": "passed",
+      "output": "WMM: IPv4/IPv6 DSCP and VLAN PCP mapping, ACM downgrade, weighted starvation bound and all four EDCA records passed\n",
+      "seconds": 1.08
+    },
+    {
+      "test": "test_macos_wmm",
+      "result": "passed",
+      "output": "WMM runtime: legacy/HT four QCU/DCUs, EDCA/TXOP, weighted order and per-TID encrypted headers without PN reuse; every extra pending queue blocks stop/reuse\n",
+      "seconds": 20.85
+    },
+    {
+      "test": "test_ba_multitid",
+      "result": "passed",
+      "output": "BA multi-TID: sixteen independent TX agreements/tokens/timeouts/DELBA and 64-slot reverse-order RX across sequence wrap passed\n",
+      "seconds": 0.54,
+      "revalidated_after_window_change": true
+    },
+    {
+      "test": "test_macos_ba_multitid",
+      "result": "passed",
+      "output": "BA adapter: VO ADDBA while BE continues, TID6 aggregation/completion on QCU3 and preserved CCMP PN in both DMA models passed\n",
+      "seconds": 20.02,
+      "revalidated_after_window_change": true
+    }
+  ]
+}

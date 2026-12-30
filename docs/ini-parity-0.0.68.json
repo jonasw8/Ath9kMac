@@ -1,0 +1,66 @@
+[
+  {
+    "linux": "ar9287Common_9287_1_1",
+    "local": "kCommon",
+    "rows": 365,
+    "columns": [
+      0,
+      1
+    ],
+    "equal_in_order": true
+  },
+  {
+    "linux": "ar9287Modes_9287_1_1",
+    "local": "kModeRows",
+    "rows": 43,
+    "columns": [
+      0,
+      4,
+      3
+    ],
+    "equal_in_order": true
+  },
+  {
+    "linux": "ar9287Modes_rx_gain_9287_1_1",
+    "local": "kRXGain",
+    "rows": 258,
+    "columns": [
+      0,
+      4
+    ],
+    "equal_in_order": true,
+    "ht20_ht40_gain_columns_identical": true
+  },
+  {
+    "linux": "ar9287Modes_tx_gain_9287_1_1",
+    "local": "kTXGain",
+    "rows": 45,
+    "columns": [
+      0,
+      4
+    ],
+    "equal_in_order": true,
+    "ht20_ht40_gain_columns_identical": true
+  },
+  {
+    "linux": "ar9287Common_normal_cck_fir_coeff_9287_1_1",
+    "local": "kNormalCCKFIR",
+    "rows": 3,
+    "columns": [
+      0,
+      1,
+      1
+    ],
+    "equal_in_order": true
+  },
+  {
+    "linux": "ar9287Common_japan_2484_cck_fir_coeff_9287_1_1",
+    "local": "kJapan2484CCKFIR",
+    "rows": 3,
+    "columns": [
+      0,
+      1
+    ],
+    "equal_in_order": true
+  }
+]

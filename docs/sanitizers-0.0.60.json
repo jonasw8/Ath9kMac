@@ -1,0 +1,14 @@
+{
+  "version": "0.0.60",
+  "asan": "passed",
+  "ubsan": "passed",
+  "leaks": "not checked: incomplete mock IOKit refcounts",
+  "tests": [
+    {
+      "test": "test_macos_network_frontend",
+      "result": "passed",
+      "output": "Actual Ethernet frontend + RX adapter: public BSD input/errno and explicit deltas, Ethernet header/rcvif/BPF, allocation/copy/reference/detach/rejection faults, link/disable flush and exact mbuf/ifnet ownership passed"
+    }
+  ],
+  "host_bpf_symbol": "bpf_tap_in (unmangled C; ELF host test, not Mach-O)"
+}

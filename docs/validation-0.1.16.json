@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "environment": "Linux x86_64, simulated PCI and DMA",
+  "kext": "0.1.16",
+  "app": "0.1.32",
+  "reference": {
+    "linux": "d0f871bfb831705d9f55479f5b2b40f636ea7b16",
+    "verified_files_sha256": 127,
+    "pci_device_ids": 15,
+    "oem_tuples_and_flags": 136,
+    "shared_headers_identical": [
+      "Ath9kAdvancedABI.h",
+      "Ath9kChannels.h",
+      "Ath9kControlABI.h",
+      "Ath9kHTCapabilities.h"
+    ]
+  },
+  "checks": {
+    "kext_host_tests": "passed",
+    "kext_adapter_syntax_with_shims": "passed",
+    "clang_darwin_syntax_translation_units": 20,
+    "macos_sdk": false,
+    "shared_hal_asan_and_ubsan": "passed (leak detection disabled for simulated IOKit)",
+    "tx_window_64_two_aggregates_of_32_and_selective_retry": [
+      "168c:002b",
+      "168c:0032",
+      "168c:0036"
+    ],
+    "health": "MAC hang and inactive RX with DMA-stop verification, delayed sampling",
+    "regulatory_country_channel_power_cases": 149877,
+    "dfs_passive_or_unavailable_pairs": 2745,
+    "app_portable_tests": "passed",
+    "host_supplicant_build": "passed",
+    "parsed_network_profiles": 16,
+    "authenticator_passed": 38,
+    "expected_baseline_failures": 2
+  },
+  "pending": [
+    "Xcode and macOS SDK builds",
+    "Swift and Objective-C host tests on macOS",
+    "real Keychain, UI and hardware",
+    "RF and throughput measurements"
+  ]
+}

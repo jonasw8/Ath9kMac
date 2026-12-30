@@ -1,0 +1,24 @@
+{
+  "version": "0.1.22",
+  "target": "x86_64",
+  "xcode": "26.3",
+  "sdk": "26.2",
+  "configuration": "Release",
+  "signed": false,
+  "executable_sha256": "f148fd0dfeeb50322eed0081b07eb7dc37656ae7275cea0655c86da19cae9ba1",
+  "build": "passed",
+  "validate-kext": "passed",
+  "host": "passed",
+  "physical-checks-synthetic": "passed",
+  "family": "passed",
+  "family_ubsan": "passed",
+  "asan_ubsan": "not run for 0.1.22; local ASan runtime previously failed at startup",
+  "on_device": "not tested",
+  "simulated_checks": [
+    "AR9287: final NF refresh, verified stop, delayed retry with live RX, cancellation and chain masks passed",
+    "AR9287: deferred IQ, live target beacon, WPA2, protected RX/TX, late completion, verified stop, failed stop, invalid IQ and fresh reset passed",
+    "AR9287: scan, WPA2 HT20, 1194 simulated beacons and a new connection passed on PCI and PCIe",
+    "AR9287: RX before IQ, 5 NF samples, HT40 ADC DC, bounded retry and safe failure passed",
+    "AR9287: serialized A-MPDU, busy TXE, stall capture, WPA2 reauthentication, single MPDUs, bounded STBC fallback and manual reconnect passed"
+  ]
+}

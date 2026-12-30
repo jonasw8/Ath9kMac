@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "upstream": "wpa_supplicant 2.12",
+  "openssl": "3.5.9 static",
+  "test": "wpas_module_tests",
+  "socket_transport": "unavailable in this container; direct test entry point used"
+}

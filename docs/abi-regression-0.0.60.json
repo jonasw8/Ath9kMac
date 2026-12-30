@@ -1,0 +1,37 @@
+{
+  "baseline_version": "0.0.59",
+  "fixed_version": "0.0.60",
+  "baseline_symbol": "__Z10bpf_tap_inP7__ifnetjP6__mbufPvm",
+  "fixed_symbol": "_bpf_tap_in",
+  "baseline_abi_diagnostic": [
+    "BSD C ABI mismatch: bpf_tap_in: '__Z10bpf_tap_inP7__ifnetjP6__mbufPvm'; expected _bpf_tap_in. Check extern \"C\" guards on the C header."
+  ],
+  "fixed_bsd_c_imports": {
+    "mbuf_pkthdr_len": "_mbuf_pkthdr_len",
+    "mbuf_copydata": "_mbuf_copydata",
+    "mbuf_copyback": "_mbuf_copyback",
+    "ifnet_reference": "_ifnet_reference",
+    "mbuf_next": "_mbuf_next",
+    "mbuf_setlen": "_mbuf_setlen",
+    "mbuf_len": "_mbuf_len",
+    "mbuf_pkthdr_setlen": "_mbuf_pkthdr_setlen",
+    "mbuf_data": "_mbuf_data",
+    "mbuf_pkthdr_setrcvif": "_mbuf_pkthdr_setrcvif",
+    "ifnet_release": "_ifnet_release",
+    "bpf_tap_in": "_bpf_tap_in",
+    "mbuf_pkthdr_setheader": "_mbuf_pkthdr_setheader",
+    "mbuf_setdata": "_mbuf_setdata",
+    "mbuf_setnextpkt": "_mbuf_setnextpkt",
+    "ifnet_input": "_ifnet_input",
+    "ifnet_stat": "_ifnet_stat",
+    "ifnet_index": "_ifnet_index"
+  },
+  "real_header_units": 14,
+  "scope": "libclang x86_64 Darwin name generation and public SDK; no native Mach-O link or kmutil test",
+  "public_xnu_exports": {
+    "source": "https://github.com/apple-oss-distributions/xnu/blob/main/config/BSDKernel.exports",
+    "snapshot_sha256": "4902d52f00fe79e6cbeb3bb499e3eab6979f40274e74bb3bc328b609d9863540",
+    "bpf_tap_in_present": true,
+    "note": "Public main snapshot, not proof of the exact Sequoia kernel binary"
+  }
+}

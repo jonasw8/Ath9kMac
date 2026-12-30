@@ -1,0 +1,116 @@
+{
+  "versao": "1.0.0b8",
+  "build": 137,
+  "app": "0.1.36",
+  "base": "1.0.0b7",
+  "referencia_linux": "v6.19-rc8-185-g2687c848e578",
+  "pci_ids": [
+    "0023",
+    "0024",
+    "0027",
+    "0029",
+    "002a",
+    "002b",
+    "002c",
+    "002d",
+    "002e",
+    "0030",
+    "0032",
+    "0033",
+    "0034",
+    "0036",
+    "0037"
+  ],
+  "combinacoes_revisao_banda": 64,
+  "perfis_banda_rede": 46,
+  "casos_adaptador_b7": 594,
+  "sequencias_rx": 96,
+  "casos_adaptador_b8": 732,
+  "eventos_aceitos": 456,
+  "reassociacoes_recusadas": 456,
+  "comparacoes_ht": 14592,
+  "dados": {
+    "radio.csv": {
+      "linhas": 732,
+      "sha256": "376112cd6aec7c669866144a956d9eca8643a8f09ece5124e4f8697798d5537f"
+    },
+    "HT.csv": {
+      "linhas": 14592,
+      "sha256": "1cb69fc9602ef2b6f6a447dbca10a00d1dcb1f28fc766d71db0d5c9a0d1d2b74"
+    },
+    "eventos.csv": {
+      "linhas": 456,
+      "sha256": "da58786e1b716424a22b4d8868baef457979bcc0d024760a08faa30b57d3079d"
+    }
+  },
+  "observacoes": [
+    "IOKit, relógio, DMA, rádio e registros simulados. Tráfego IP posterior sintético no teste de eventos.",
+    "Os 46 casos com DTPC zero exigem TX inibido. Não há descritor observado nesses casos.",
+    "A matriz CSV de rádio é a saída do executável de teste com --b8.",
+    "ASan e UBSan nas famílias. LeakSanitizer desativado para a execução simulada.",
+    "Compilação nativa e desempenho físico pendentes."
+  ],
+  "data": "2026-12-29",
+  "host": "Linux x86_64",
+  "python": "3.12.16",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "xcode": false,
+  "macos": false,
+  "hardware_fisico": false,
+  "testes": [
+    {
+      "comando": "ulimit -s 32768 && sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/host.log",
+      "sha256": "fe062587bc7aed989bd24fcbb3c91ebae01de76052aa6a3040e41c99e3df2205"
+    },
+    {
+      "comando": "sh scripts/check-macos-adapter-syntax.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/sintaxe.log",
+      "sha256": "1269950efee71d626597505c4f7b207adc99de8d0cf909f99235646ca3742621"
+    },
+    {
+      "comando": "sh scripts/check-revisions.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/revisoes.log",
+      "sha256": "e9cb455e7f34b20dbd17a5499ba705ac2f7dc42d890b0017fd484596443706e8"
+    },
+    {
+      "comando": "ulimit -s 32768 && ASAN_OPTIONS=detect_leaks=0 UBSAN_OPTIONS=halt_on_error=1 sh scripts/run-family-tests.sh --sanitize",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/asan-ubsan.log",
+      "sha256": "8748b562b31a583a3fe226acc4bfc2b9e451593733271f8f103fa3327b306c1b"
+    },
+    {
+      "comando": "python3 tests/test_physical_checks.py",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/simulacao-monitor.log",
+      "sha256": "17fc4af135f1c0bbf786a572fce09505b58cc857c091d888efdd71153f71eadb"
+    },
+    {
+      "comando": "python3 scripts/compare-linux-ht.py RAIZ_LINUX DIRETORIO_DE_SAIDA",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/comparacao-ht.log",
+      "sha256": "62dc9f6ad46936ed8438dcb002b996ecad130b0fd7972dffe7cb4836f84a5990"
+    },
+    {
+      "comando": "python3 tests/test_eventos_adapter.py radio.csv eventos.csv",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/eventos.log",
+      "sha256": "258bab6f01e50125abe04706000f24b3f5608d6ab0def5996b628c66aa2f7516"
+    },
+    {
+      "comando": "sh ensaios/regioes.sh (do pacote de evidências da auditoria b7)",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/regioes.log",
+      "sha256": "487e9c9cdfdcd5f0a5a529c3ea68397a0fbafa089f8d2813744648ddfa605532"
+    },
+    {
+      "comando": "sh scripts/build-pair.sh --check",
+      "saida": 0,
+      "log": "validacao-1.0.0b8/par.log",
+      "sha256": "36dcbffd7ae9a3a27efbf1309288eb7362d5b9fa88c686a2744e300fb98dd16b"
+    }
+  ]
+}

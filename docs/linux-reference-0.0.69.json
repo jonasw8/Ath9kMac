@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/torvalds/linux",
+  "commit": "aacb7797504183a90d66b19b1efb555cfe9b3eec",
+  "files": [
+    {
+      "path": "net/mac80211/tx.c",
+      "sha256": "c116395c86d3037ba8c4c7b85ade19be9690b16d2db06b56dcc8539371c0c6ff"
+    },
+    {
+      "path": "net/mac80211/agg-tx.c",
+      "sha256": "d386ccb104ac983d003ad7027d84c1bf09a88b86508c95f6139aad4580100bae"
+    },
+    {
+      "path": "net/mac80211/agg-rx.c",
+      "sha256": "a917bbf7747d0c0ac2dfcbe7aedb8b2b77dfcd3cdbed28d410f77f6178a6f9c0"
+    },
+    {
+      "path": "net/mac80211/ht.c",
+      "sha256": "4ac29a38e3ab19d592d62535ce4804f5b764f194e650b09755f50a632f42ad9b"
+    },
+    {
+      "path": "net/mac80211/scan.c",
+      "sha256": "eb92462efecbac0d5bc78b4e64c08c8c04bd9ee1dd32acfef862c05ef3a8d7c6"
+    }
+  ],
+  "note": "Source comparison, not native hardware parity proof."
+}

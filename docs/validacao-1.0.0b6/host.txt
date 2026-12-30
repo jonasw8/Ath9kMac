@@ -1,0 +1,376 @@
+Cycles observer: test epochs, counter reset, DMA state and failure reporting passed
+b5: trace bounds, device selection, DMA generation and privacy passed
+Comparison: medians, missing/empty denominators, duplicate files and channel/version checks passed
+b6: single-variable comparisons, group and window consistency, status errors and legacy data passed
+Legacy DMA diagnostic allowlist, missing kext and RX invalid counter checks passed
+Synthetic macOS diagnostics: shared AR9287, DFS client, beacon loss and wrong-route rejection passed
+release28 late ADDBA rejected, peer DELBA cooldown, transient and permanent refusals passed
+release28 cache ceiling with hint=24, absent on next observation=24 (half-dBm)
+release28 roaming candidate at 22100 ms=2, at 30102 ms=2
+release28 MCS0=0/32 MCS7=7/32 round=0 primary=MCS7 used=4
+release28 MCS0=0/32 MCS7=7/32 round=1 primary=MCS7 used=4
+release28 MCS0=0/32 MCS7=7/32 round=2 primary=MCS7 used=4
+release28 MCS0=0/32 MCS7=8/32 round=0 primary=MCS7 used=4
+release28 MCS0=0/32 MCS7=8/32 round=1 primary=MCS7 used=4
+release28 MCS0=0/32 MCS7=8/32 round=2 primary=MCS7 used=4
+release28 cap after 2100 ms without eligible feedback = 16
+RC1: HT group sizing, HT40 country limits, radar interleaving and U-APSD fallback passed
+Radio 0.1.28: MCS 0, first/repeat delivery, airtime, load, DynACK and DFS gaps passed
+Adaptive HT: AR9287 MCS prior, retry ranking, NSS and per-TID batch recovery passed
+HT + ADDBA + DynACK OK
+Ath9kMac: PCI families, legacy/AR9300 board identity and EDMA descriptor status tests passed
+Ath9kMac: bounds-checked MMIO and SREV decoder tests passed
+Ath9kMac: AR9002 RTC/PLL read-only preflight tests passed
+Ath9kMac: AR9002 experimental RTC power-on tests passed
+Ath9kMac: AR9002 experimental warm MAC reset tests passed
+Ath9kMac: AR9287 2.4 GHz experimental PLL/derived-clock tests passed
+Ath9kMac: AR9287 PHY mode table and read-only probe tests passed
+Ath9kMac: AR9287 complete common/RX/TX/CCK INI tables and preflight tests passed
+Ath9kMac: AR9287 guarded single-register PHY select write/restore tests passed
+Ath9kMac: AR9287 guarded ADDAC selector transition/restore tests passed
+Ath9kMac: AR9287 guarded three-/six-/nine-register HT20 mode write/restore tests passed
+Ath9kMac: AR9287 guarded 2x2 RX/CAL/TX chainmask write/restore tests passed
+Ath9kMac: AR9287 714-row 2G/HT20 INI plan and host-only rollback tests passed
+Ath9kMac: AR9287 read-only channel and synthesizer plan tests passed
+Ath9kMac: AR9287 EEPROM RF/board-data readiness audit tests passed
+Ath9kMac: AR9287 20-stage/714-row write-free PHY bringup preview tests passed
+Ath9kMac: gated 714-row INI/2x2/synth transaction and recovery tests passed
+Ath9kMac: bounds-checked passive beacon parser tests passed
+Ath9kMac: AR9287 EEPROM parser and controller-status tests passed
+Ath9kMac: Linux reset/PHY/RF/RX parity gates passed
+Ath9kMac: Linux AR9287 override_ini/channel_regs portable values passed
+Ath9kMac: fail-closed hardware lifecycle and AR9002 legacy RX descriptor/ring safety tests passed
+Ath9kMac: AR9287 EEPROM digital board-value planner (read-only) tests passed
+Ath9kMac: AR9002 legacy descriptor/status/beacon decoder tests passed
+Ath9kMac: AR9287 OLC digital/analog-step planning tests passed
+Ath9kMac: RX pre/post-power poison-pattern and MMIO validity tests passed
+Ath9kMac: AR9287 AGC/PA/NF/IQ calibration planning and timeout gates passed
+Ath9kMac: physical RX DMA/IRQ/stop prerequisite gates passed
+Ath9kMac: test_ar9287_operational_stages passed
+Ath9kMac: test_ar9002_agc_executor passed
+Ath9kMac: test_ar9287_board_executor passed
+Ath9kMac: AR9287 analog EEPROM/RF2G3/OLC host-only model passed
+Ath9kMac: one-shot INI/PHY/AGC/NF/IQ mock and PHY-off safety tests passed
+Ath9kMac: AR9002 AGC/NF-start/IQ-calibration model, timeout and data guards passed
+Ath9kMac: asynchronous NF bootstrap / IQ pending, success, timeout and cancel tests passed
+Linux reference: 329 RF/FIFO cases and 260 power/OLPC/temperature cases matched.
+AR9287 RX engine: 104 startup and 104 restart failure points, polling resume and stop guards passed
+Actual macOS RX adapter model: IRQ order/storm fallback, paced IQ, 1024 beacons, error/rate diagnostics, MSI BME and safe teardown passed
+Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed
+HT20 mask=00ff SGI=0 threshold=3 best=3->3 probes=480 MCS0=2 MCS1=40 MCS2=40 MCS4=99 MCS5=100 MCS6=100 MCS7=99
+HT20 mask=00ff SGI=1 threshold=3 best=3->3 probes=480 MCS0=4 MCS1=22 MCS2=40 MCS3=20 MCS4=99 MCS5=98 MCS6=99 MCS7=98
+HT20 mask=00ff SGI=1 threshold=5 best=5->5 probes=480 MCS0=4 MCS1=4 MCS2=4 MCS3=4 MCS4=54 MCS5=26 MCS6=192 MCS7=192
+HT20 mask=ffff SGI=1 threshold=7 best=7->7 probes=480 MCS0=2 MCS1=4 MCS2=5 MCS3=1 MCS4=14 MCS5=16 MCS6=15 MCS7=7 MCS8=7 MCS9=8 MCS10=14 MCS11=14 MCS12=92 MCS13=93 MCS14=94 MCS15=94
+WPA2-CCMP, tuned=6 DS=1 HTop=0 visible=1 missingChannel=0 adjacent=0
+WPA2-CCMP, tuned=6 DS=0 HTop=0 visible=1 missingChannel=1 adjacent=0
+SAE, H2E-only selector=0 visible=1 acceptedByStation=1 rateCount=4
+SAE, H2E-only selector=1 visible=1 acceptedByStation=0 rateCount=0
+SAE, H2E-only selector=0 visible=1 acceptedByStation=1 rateCount=4
+SAE, H2E-only selector=1 visible=1 acceptedByStation=1 rateCount=4
+Channel change IE=37 parsed=1 target=11 quiet=1 count=2
+Channel change IE=60 parsed=1 target=11 quiet=1 count=2
+WMM VO ACM=1 VI ACM=0 BE/BK ACM=0 initialTid=6 selectedTid=5 encodedBytes=84
+WMM VO ACM=1 VI ACM=0 BE/BK ACM=1 initialTid=6 selectedTid=5 encodedBytes=84
+Ath9kMac: test_parity_014 passed
+AR9287 indirect=0 notify-width=20 MHz, handled=1 AR_2040_0=0 AR_GI0=1
+AR9287 indirect=1 notify-width=20 MHz, handled=1 AR_2040_0=0 AR_GI0=1
+Ath9kMac: test_macos_peer_width passed
+Station parity: MCS23 IIR, aggregate bounds, airtime, U-APSD and passive RF metadata passed
+Ath9kMac: test_station_parity passed
+TX A-MSDU: bounded two-pass builder, body-relative padding, same receiver/TID, encrypted/nested rejection and RX parser roundtrip passed
+Ath9kMac: test_tx_amsdu passed
+TX A-MSDU runtime: three MSDUs/one protected MPDU, one PN at wire time, no A-MSDU-in-A-MPDU, preserved SSN order and second queued packet in both DMA models passed
+Ath9kMac: test_macos_tx_amsdu passed
+SMPS and BA timers: static/dynamic/reserved capabilities, negotiated TU inactivity, refresh, per-TID expiry/DELBA and bounded renegotiation passed
+Ath9kMac: test_smps_ba_timers passed
+SMPS runtime: AP action validation, 1SS/2SS table transitions, RTS for dynamic 2SS and verified stop before restriction without PN reset passed
+Ath9kMac: test_macos_smps passed
+BA runtime timers: independent TX/RX TU expiry, DELBA direction, old reorder ciphertext discarded, unchanged CCMP PN and activity refreshed before ACK in both DMA models passed
+Ath9kMac: test_macos_ba_timers passed
+Native RX frontend: batch and immediate framing/BPF, partial handoff, isolated reentry, BSD sample validity and exact mbuf ownership passed
+Ath9kMac: test_macos_native_frontend passed
+Active scan: raw directed/wildcard SSID, bounded probe cadence, explicit authorization and Probe Response cache validation passed
+Ath9kMac: test_active_scan passed
+AR9287 menu discovery: delayed IQ/response, mixed RSN listing, no-IR, silent and timeout coverage passed
+Active scan runtime: IQ/RF-kill/NO-IR gates, actual Probe TX descriptor, response cache and cancel with retained DMA ownership passed
+Ath9kMac: test_macos_active_scan passed
+Station PS: bounded TIM/DTIM/AID, TSF wrap/overflow/epoch, ACK-gated transitions and AR9287 timers/wake fault paths passed
+Ath9kMac: test_station_power_save passed
+Station PS adapter: AP-ACK entry, real AR9287 doze/wake, TIM/data exit before payload, PN preservation, D3 ordering and retained mappings on wake failure passed in both DMA models
+Ath9kMac: test_macos_station_power passed
+Lifecycle regressions: both PM orders recover exact RX quirk without DMA reuse before proof; unsafe stops retain mappings; Forget/Disconnect revoke PMK immediately; old clients return terminal zeroed replies
+Ath9kMac: test_macos_lifecycle_regressions passed
+Station supervision: directed AP probing, bounded retries, strict response/IE validation, liveness refresh and hard loss deadline passed
+Ath9kMac: test_station_supervision passed
+Station supervision: idle keepalive, directed probes before legacy/HT20 backlog, separate ACK and response, and pre-teardown loss snapshot passed
+Ath9kMac: test_macos_station_supervision passed
+CTL domain: passive zero ceiling and final TX share selected EEPROM group; unrelated invalid group cannot remove BR channel12; world, bad selected CTL and US/13 stay blocked
+Ath9kMac: test_ar9287_ctl_domain passed
+WMM: IPv4/IPv6 DSCP and VLAN PCP mapping, ACM downgrade, weighted starvation bound and all four EDCA records passed
+Ath9kMac: test_wmm passed
+WMM runtime: legacy/HT four QCU/DCUs, EDCA/TXOP, weighted order and per-TID encrypted headers without PN reuse; every extra pending queue blocks stop/reuse
+Ath9kMac: test_macos_wmm passed
+BA multi-TID: sixteen independent TX agreements/tokens/timeouts/DELBA and 64-slot reverse-order RX across sequence wrap passed
+Ath9kMac: test_ba_multitid passed
+BA adapter: VO ADDBA while BE continues, TID6 aggregation/completion on QCU3 and preserved CCMP PN in both DMA models passed
+Ath9kMac: test_macos_ba_multitid passed
+Radio discovery: raw SSID, RSN/CCMP policy, bounded IE/CSA/TIM, adjacent-channel rejection, fresh/regulatory roaming selection and cache bounds passed
+Ath9kMac: test_radio_discovery passed
+AR9287 PCIe: Linux SerDes/CLKREQ serial sequence, D0/D3 WA and L1 masks, poisoned reads and every transaction fault passed
+Ath9kMac: test_ar9287_pcie_power passed
+Device PM: root/PCI notification orders, no MMIO in D3, single fresh reset/INI/IQ generation and retained DMA mappings passed
+Ath9kMac: test_macos_device_pm passed
+Initial native IQ: retry completes past the old association deadline, TX gated until valid IQ, exhausted/cancelled retries stop safely
+Control adapter: CTL prefix rejection at channel12 skips unpreparable channels and permits channel1; CPU-only coverage, rejected requests, late pure-plan failure with fresh idle proof and 5 unsafe proofs; physical channel-6 stop regression, 13 known-quirk transitions without mapping reuse before proof, cancel/forget/disconnect idle, restored WPA profile with new IQ/handshake, 10 unsafe stops quarantined, first-error/IQ status and queued-INI cancellation, 13-channel passive scan/reset, no TX while scanning, WPA2 PMK in volatile memory, IQ/authorization gates, cancel/disconnect, CSA quiet/invalid targets, same-SSID controlled roam, scan interrupted by sleep, local/foreground/task authorization and exact ABI bounds passed
+Ath9kMac: test_macos_control passed
+AR9287 TX FIFO: Linux 512B default/4032B cap, all underrun flags, idle-only RMW, readback faults and learned reset restoration passed
+Ath9kMac: test_ar9002_tx_fifo passed
+Actual TX FIFO adapter: direct/indirect DMA, deferred adaptation, immutable successor, bounded register guard, once-per-aggregate counts and RF-feedback exclusion passed
+Ath9kMac: test_macos_tx_fifo passed
+DFS policy: 2745 passive or unavailable country/channel pairs passed
+Regulatory policy: 149877 country/channel/power intersections, EEPROM country/pair/world, NO-IR, unsupported inputs and preserved ceiling passed
+Ath9kMac: test_regulatory_policy passed
+Actual regulatory adapter: default/FCC, CN EEPROM + BR channel13/ETSI, unsupported country/channel rejected before BME and live revalidation passed
+Ath9kMac: test_macos_regulatory passed
+Station: auth/association/retry/link loss, exact Ethernet roundtrip, duplicate/security/length guards; TX legacy descriptor ABI passed
+Ath9kMac: test_station passed
+RX: fragment identity/timeout/consecutive PN and complete A-MSDU validation, malformed tail and LLC reinterpretation guards passed
+Ath9kMac: test_rx_data passed
+Linux original ar9002_set_txdesc: 2880 complete descriptor images matched
+Ath9kMac: test_ar9002_tx_linux passed
+Linux original ar9002_set_txdesc: 47904 complete four-rate images with null/linked tails and interrupt flags matched; final-series, malformed fallback/link, mapping alias and 4-GiB guards passed
+Ath9kMac: test_ar9002_multirate_linux passed
+Legacy rate control: peer-only 1-54 Mbps, 7-attempt bounded fallback, good-link promotion, interference fallback/recovery, CCK/OFDM-only BSS and invalid completion guards passed
+Ath9kMac: test_legacy_rate_control passed
+TX queue stop: physical TXE=0/pending=1 signature, Linux quiet masks/restore, bounded timeout, stale-ownership/poison guards and 53 injected transport faults passed
+Ath9kMac: test_ar9002_tx_stop passed
+ANI: 90 Linux level combinations, firstep/spur/weak controls, old-family thresholds, listen time and freeze cleanup passed
+Ath9kMac: test_ar9002_ani passed
+Periodic NF: nonblocking load survives 1 ms/250 ms/30 s delays; no maxCCA=-50 until NF clears, late completion/start-no-update, duplicate start, poison/write/time guards passed
+Ath9kMac: test_ar9002_periodic_nf passed
+CCMP: IEEE 802.11i full MPDU and RFC3610 independent vectors, data sizes, tamper, replay, failed-MIC PN, key reinstall and PN exhaustion passed
+Ath9kMac: test_ccmp passed
+Ath9kMac: test_wpa2 passed
+Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed
+Ath9kMac: test_macos_station_adapter passed
+Actual WPA2 adapter: native RX key commit after DMA stop, restore and cleanup, port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed
+Ath9kMac: test_macos_wpa2_adapter passed
+Actual multirate adapter: CCMP data promotes to 54 Mbps, falls back at 12 Mbps and recovers; final-series ACK/retries, FIFO isolation, typed queue errors, byte samples, stable RX and one-rate opt-out passed
+Ath9kMac: test_macos_multirate_adapter passed
+Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed
+Ath9kMac: test_macos_dma_recovery passed
+Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed
+Ath9kMac: test_macos_rx_overrun passed
+Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed
+Ath9kMac: test_macos_streaming_rx passed
+Actual RX lookahead: coherent/bounced DMA, lost DONE and wrap, late-DONE race, continuation discard/CCMP PN isolation, independent hold/prefetch proof and five null/link/poison/read/rate guards passed
+Ath9kMac: test_macos_rx_lookahead passed
+Actual runtime recovery: TX timeout entry/quiet-abort success/nine unsafe cases, 30-second NF load/measurement/IQ-wait deadlines with traffic and boundary completion/four unsafe cases, RX nonprogress with EOL or RXDESC vs quiet RF, fresh IQ/key gates, same mappings and sleep during deferred restart passed
+Ath9kMac: test_macos_runtime_recovery passed
+Actual TX pipeline: coherent/bounced DMA, independent null-tail producer, 1/16/32-slot CCMP bursts and launch comparison, per-slot fallback, reentrant output/no registry churn, retained last descriptor, progress timeout, EAPOL isolation, six transfer faults, partial-batch stop/reset and sleep from completion passed
+Ath9kMac: test_macos_tx_pipeline passed
+Actual RX budget: coherent/bounced DMA, IRQ 32 / continuation 128 / watchdog accounting, 2-ms cooperative slices, retained pending work and zero normal bank stops/resets passed
+Ath9kMac: test_macos_rx_budget passed
+Legacy TX policy: Linux full-rate duration equations, basic/mandatory ACK rates, short preamble, dynamic ERP, corrected attempt-weighted probability, time windows and stale-evidence ageing passed
+Ath9kMac: test_legacy_tx_policy passed
+RX transactions: DONE-first ownership, late producer completion, coherent/indirect backing, entire MORE-chain rejection and frontend rejection/flush passed
+Ath9kMac: test_macos_rx_transactions passed
+WPA2 operational failures: pairwise/M3/GTK stop and reply-queue faults close port, invoke PCI recovery/quarantine, wipe keys; clean GTK succeeds
+Ath9kMac: test_macos_security_failures passed
+RF-kill: automatic ACK/CTS inhibited with QCU idle, down/up cannot bypass block, release restores fresh association policy
+Ath9kMac: test_macos_rfkill_policy passed
+Actual Ethernet frontend: BSD handoff and mbuf ownership, link/disable RX flush and deferred TX queue stop on reentrant link drop passed
+Ath9kMac: test_macos_network_frontend passed
+Actual restore owner: 20 write + 18 read failure points, all five diagnostic groups, RTC shutdown, missing PCI decode and no-retry quarantine passed
+Ath9kMac: test_macos_restore_failures passed
+Actual TX adapter: primary/fallback duration, ACK NAV, dynamic ERP CTS protection, forced RTS, short CCK hardware rate and per-class/rate telemetry passed
+Ath9kMac: test_macos_legacy_tx_policy passed
+HT20: MCS timing, WMM, mandatory HT membership, association, QoS/EAPOL, BA windows/retries and bounded A-MPDU passed
+Ath9kMac: test_ht20_protocol passed
+RX reorder: 256 full-size HT windows passed
+RX reorder: 12-bit wrap, duplicates/old frames, holes/timeout/BAR/window advance, per-TID bounds and reset without releasing stale ciphertext passed
+Ath9kMac: test_ht_reorder passed
+Actual HT runtime: EAPOL/QoS aggregate boundaries, coherent/indirect DMA, WMM/ADDBA, partial BA retries, ordered CCMP PN and BA retained across rekey passed
+Ath9kMac: test_macos_ht_runtime passed
+Actual HT faults: status/image/retry DMA failures, poison rejection, missing BA never ACKed, bounded same-PN retries, BAR duration and negotiated-window gaps passed
+Ath9kMac: test_macos_ht_failures passed
+Actual HT completion: 60 direct/indirect wrong/no-BA TID cases, same-PN retry/BAR bounds, tail snapshot, final-series verified reset, reset-budget/PCU quarantine and fresh IQ gate passed
+Ath9kMac: test_macos_ht_completion passed
+Actual TX timer: quiet-RX/IRQ model shared=2280 ms fast=114 ms; completion, timer lifecycle, TX failure reporting, verified RX 0x1c0 reset and unsafe-stop quarantine passed
+Ath9kMac: test_macos_tx_timer passed
+Station configuration: PMK published vector, security mode, conflict flags and input bounds passed
+Info.plist: 15 unique PCI IDs in 4 families, diagnostic mode off, isolated board profiles passed
+Interface parser: native BSD Name, legacy spelling, exact enX and absent-name cases passed
+Kext validation: C KPI imports accepted; exact kmutil mangling, ifnet/mbuf mangling and missing imports rejected
+Build wrapper: isolated dedicated profile, incremental Debug/Release, existing files, stale product, compiler error and status passed
+b6: simulated Release archive, extraction verification, stale version and previous output protection passed
+TX performance deltas: measured interval, aggregation/BA/underrun units, gauge exclusion, missing endpoints, reset/reconnect rejection, credential whitelist and CLI passed
+Shared HAL performance and session invariants passed
+IORegistry text fallback passed
+Stability: allowlist, per-MCS and station epochs, failures and regression checks passed
+Stability: queue deltas and sampling gaps passed
+Stability: 24 h virtual clock passed
+Stability: AR9287 baseline and per-cause drop accounting passed
+Radio collector: separate MCS counters, BA failures and gauges passed
+Release28 telemetry: round and TID aggregation passed
+b3: window gauges and allocation failures, sparse BA and refill telemetry passed
+b4: extended NSS hold delta and expiring MCI realtime mask passed
+b5: per-TID BAR wait and aggregate fallback metrics passed
+b6: per-sample policy changes and IQ faults rejected
+RX accounting: Link-only parser, exact instance/index, no secrets, deltas and epoch/counter reset rejection passed
+F9: delayed publication, idle window, unrelated traffic, reset and accounting allowlist passed
+Regulatory projection: pinned hashes, 183 countries and EEPROM maps verified
+HT profiles, EEPROM gates, aggregate limits, native AR9287 mixed RSN and MIC countermeasures passed
+BSD RX: stalled native and direct handoffs, delayed/partial updates, identity and error guards passed
+External scan and SAE: ordered BSS/ScanDone, ownership fencing, IQ retry beyond 60 s, no TX before valid IQ and BSS, Commit/Confirm progression, bounded IQ exhaustion and background preservation passed
+RX snapshots: direct/indirect transient DONE regression, bounded retries, late peek/null tail, InProgress ownership, successor discard with CCMP PN, persistent/short/poison faults and stuck RX quarantine passed
+Controlled TX recovery: exact Q0 pending=1 and joint RX 0x1c0, idle/retune proof, immutable mappings and 12 rejected/strict cases passed
+PMF: NIST CMAC, independent CCMP/BIP vectors, MIC tampering, management replay domain and same-key reinstall passed
+Hardware CCMP: Linux key-RAM paired ordering, every install write failure, key erasure, PN/IV split and AES descriptor fields passed
+Linux HT40 differential: 810 RF and 260 power/OLPC cases passed
+HT40: country/EEPROM secondary intersection, 6 CTL domains, EEPROM disable, ADC-DC coefficients/timeout/abort and width descriptor passed
+Advanced SME: owner/token fencing, key reinstall PN, M4/IGTK controlled port, overflow revocation and background reset/return preserving security passed
+A1: changed PTK invalidates fragments; independently authenticated old/new fragments cannot be reassembled
+A2: Auth Ready waits for target BSS rates and HT capabilities and then associates with HT
+A3: runtime stop revokes the external association and emits exactly one Disconnected event
+A4: retry-only Confirm after Backoff is rejected atomically without creating an association
+A5: advanced profile carries the requested power ceiling through the regulatory planner
+A7: explicit cached-SAE Open System mode preserves SAE AKM and mandatory PMF
+Hardware RX adapter: verified stop/drain/install/ring transaction; PTK/GTK slots, authenticated status, MIC rejection, epoch/replay, reinstall PN and erasure in both DMA models passed
+AR9287 sparse channels: one bounded revisit, new vs cached BSS, PM ACKs, cancel and deadline passed
+AR9287 background stop: native/external away and home recovery, 12 passive visits with verified resets, preserved link and five quarantine cases passed
+Background channel transactions: passive HT20 RF-bus fast visits without reset; directed active calibrated visits; home IQ/PTK/PN/BA restoration and bounded 20/40 coexistence parsing/report passed
+External security: association comeback, FT/PTK/IGTK gates, rekey M4 fence and PMF deauthentication passed
+Startup and unwind, 15 station/read-only matches, isolated PCI/PCIe profiles, BME guard and map/restore passed
+b5: passive BB watchdog, repeated event, active TX and OFDM failure passed
+b5: Osprey 21 checkpoints x 4 modes, descriptor chains, DMA reads and Kiwi CLKREQ passed
+b2: missing AR9002 calibration state rejected before MMIO
+Coexistence: three-wire, MCI DMA gates, single-stream PAPRD exclusion and open-link WoW resume passed
+PCI 168c:0023 SREV d.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0024 SREV c.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0027 SREV 40.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0029 SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002a SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002b SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002c SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0030 SREV 1c0.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0032 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0033 SREV 1c0.4, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0034 SREV 280.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0036 SREV 2c0.2, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0037 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002d SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002e SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0033 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+AR9565 board data: EEPROM preference, invalid EEPROM fallback to OTP and 2 GHz width limits passed
+AR9565 RX IQ: usable sample, signed saturation and preservation of previous coefficients passed
+PCI 168c:0036 SREV 2c0.0, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0036 SREV 2c0.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+AR9485 polling: INI MSI bit retained, fatal cause preserved, real mask errors rejected
+PCI 168c:002b IRQ: transient reads, real timeout, BME-off reset and lost BAR guards passed
+PCI 168c:0032 IRQ: transient reads, real timeout, BME-off reset and lost BAR guards passed
+Multi-family guards: invalid SREV, truncated OTP, EEPROM checksum/PDADC, RXD stall and MMIO fault passed
+DFS managed client 168c:0030: passive discovery, peer lock, WPA2 and quiet stop passed
+DFS managed client 168c:002a: passive discovery, peer lock, WPA2 and quiet stop passed
+PCI 0032 SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 002b SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 0036 SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 0032 TX descriptor rate=0x80 AR_2040_0=0 AR_GI0=1
+PCI 0032 notify-width=20 MHz, link width=40 MHz, TX= 7222 kbit/s
+Queue estimate: limits, retries, TID, sequence wrap, legacy and EDMA passed
+release28 native roaming: opt-in, three distinct samples, retune and port hold passed
+release28 RX-TID1=0 independent TX expiry and deferred DELBA passed
+release28 RX-TID1=1 independent TX expiry and deferred DELBA passed
+release28 id=002e mixed grouped=893 bytes
+release28 id=0032 mixed grouped=893 bytes
+release28 DMA=direct feedback=noACK cap=16 reductions=1
+release28 DMA=direct feedback=empty cap=16 reductions=1
+release28 DMA=bounce feedback=noACK cap=16 reductions=1
+release28 DMA=bounce feedback=empty cap=16 reductions=1
+Radio power: matching BR AP retune, neighbour isolation, no automatic increase on AR9287/AR9485 passed
+AR9287 adaptive BA: two 24/32 BAs, two clean retry batches, one QCU chain, direct/bounced DMA passed
+DFS: 600 s passive observation, generation, interruption and radar guards passed
+DynACK: opted-in HT station and RX telemetry on legacy and EDMA passed
+WPA2 retries: ADDBA extensions, PN, MIC, BAR and DELBA passed on AR9287/AR9280/AR9462
+84 retry selections and 28 split RX / oversize checks passed
+Block Ack: 140 cases on 14 HT IDs, direct/indirect DMA passed
+MCI: 17 slots including ring wrap on AR9462 and AR9565 with direct/indirect DMA passed
+ASPM: matching, asymmetric, missing bridge, AR9285 coexistence and changed wake policy passed
+Interrupts: independent GTT/CST and MAC liveness check passed
+AR9287: timer cancellation on sleep and network disable, delayed DMA recovery with WPA2 passed
+AR9287 PCI/PCIe: legacy RX/TX unstable DONE, busy QCU, ring wrap, WPA2 M4, direct/indirect DMA and fail-closed status tests passed
+AR9287: final NF refresh, verified stop, delayed retry with live RX, cancellation and chain masks passed
+AR9287: deferred IQ, live target beacon, WPA2, protected RX/TX, late completion, verified stop, failed stop, invalid IQ and fresh reset passed
+AR9287: scan, WPA2 HT20, 1194 simulated beacons and a new connection passed on PCI and PCIe
+AR9287: RX before IQ, 5 NF samples, HT40 ADC DC, bounded retry and safe failure passed
+Legacy adaptive TX: six IDs, direct/indirect DMA, linked tails, invalid snapshot, WPA2, bounded recovery and healthy pairs passed
+Legacy: four active QCUs, out-of-order completion, aggregate tail BA and selective retry passed
+MAC hang and silent RX recovered after verified DMA stop, late checks ignored
+AR9287: serialized A-MPDU, busy TXE, stall capture, WPA2 reauthentication, single MPDUs, bounded STBC fallback and manual reconnect passed
+64-frame TX BA window: two 32-MPDU aggregates, separate BA feedback and selective retry passed
+AR2427 and AR9485: TIM-based power save, PM transitions and U-APSD service timeout passed
+PCI 168c:0023 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0024 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0027 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0029 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:002a 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0030 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0033 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0034 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+AR9285: external authentication, PMF and port authorization passed
+Multi-family macOS adapter: legacy and EDMA scan including final RX completions, Probe TX, HT20/MCS TX, open/WPA2 A-MPDU reorder, BAR/DELBA, authorization, power and DMA quarantine passed
+AR9485: mixed RSN discovery, CCMP unicast, TKIP GTK receive/rekey, MIC reports and timed countermeasures passed
+AR9485: protected HT20 TX and bounded fast polling during TX and RX passed
+AR9485: deferred NF load during traffic, verified reset and fresh WPA2 after persistent timeout passed
+AR9485 and AR9565: polling policy, PCI MSI guard, verified reset and WPA2 reassociation passed
+AR9485: EDMA overlap, cross-AC completions, ring wrap, underrun isolation and TX-stall recovery passed
+AR9485: HT40/SGI, CSA session continuity, ANI and split EDMA RX passed
+AR9485: RX time budget, queue bypass, shared INTx and watchdog fallback passed
+AR9485: CCMP RX key-ring replacement, verified completion, replay and software fallback passed
+AR9485: EDMA TX A-MPDU with partial Block Ack/MPDU retry and optional TX CCMP passed
+AR9485: mismatched TX BA TID ignored, retries bounded with original CCMP PN, BAR advance and DELBA fallback passed
+AR9485: negotiated power-save notices, passive off-channel scan, home restore and preserved WPA2 passed
+AR9485: reassociation holds the BSD link with the controlled port closed until authorized
+AR9485: external SAE, M4 ACK + IGTK, protected ADDBA/DELBA and deauthentication across PTK rekey passed
+AR9485: FT with a current association and installed PTK/IGTK, queued TX A-MSDU and fast channel change/fallback passed
+AR9565: default attach, INTx and fast polling, HT40 fallback, WPA3/PMF, CCMP offload and background scan passed
+Cycles 002e: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed
+Cycles 0032: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed
+b2: HT probe fallback, airtime bound and per-TID retry limits passed
+b2: AR9285/2427 ASPM policy and explicit BT wiring passed
+b2: 16 non-HT 5 GHz AP limits and 30 WPA2 resume orderings passed
+b2: AR9287 PCI/PCIe periodic IQ success, retry, retention, stuck trigger and bounded recovery passed
+b3: AR9287 idle IQ waits for U-APSD completion and PM=0 ACK before refresh
+b3: WPA2 AP return requires fresh handshake and stale ANI signal expires on legacy and EDMA
+b3: burst loss per MCS, width and GI, software retry isolation, sparse and partial BA passed
+b3: U-APSD single recovery and proactive roam fading/channel-change guard passed
+b3: 002e 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed
+b3: 0032 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed
+b4: NSS, DFS, DMA spans, idle polling and cancelled timer passed
+b5: parallel BAR on legacy/EDMA, sequence wrap, global gate and fallback airtime passed
+b5: 64-event freeze, repeated clock samples and AR9287 chain exclusion passed
+b6: background return, replacement BSSID, external reauthentication and stale generation passed
+b6: ACK and first TX gates, retry bounds, countdown, split triplets, denial, HT20 and fresh association passed
+b6: 0023 join, early RX, zero cap, power and CSA passed
+b6: 0024 join, early RX, zero cap, power and CSA passed
+b6: 0027 join, early RX, zero cap, power and CSA passed
+b6: 0029 join, early RX, zero cap, power and CSA passed
+b6: 002a join, early RX, zero cap, power and CSA passed
+b6: 002b join, early RX, zero cap, power and CSA passed
+b6: 002c join, early RX, zero cap, power and CSA passed
+b6: 002d join, early RX, zero cap, power and CSA passed
+b6: 002e join, early RX, zero cap, power and CSA passed
+b6: 0030 join, early RX, zero cap, power and CSA passed
+b6: 0032 join, early RX, zero cap, power and CSA passed
+b6: 0033 join, early RX, zero cap, power and CSA passed
+b6: 0034 join, early RX, zero cap, power and CSA passed
+b6: 0036 join, early RX, zero cap, power and CSA passed
+b6: 0037 join, early RX, zero cap, power and CSA passed
+b6: 138 channel/power combinations, 60 join cases and 45 pre-IQ cases passed

@@ -1,0 +1,8 @@
+{
+  "version": "0.0.69",
+  "result": "passed",
+  "source_units": 12,
+  "flags": "-Wall -Wextra -Werror -pedantic -fno-exceptions -fno-rtti -fsyntax-only",
+  "output": "macOS adapter syntax check passed (declaration shims, not the SDK).\n",
+  "scope": "declaration shims, not SDK or native link"
+}

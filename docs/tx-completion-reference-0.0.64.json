@@ -1,0 +1,16 @@
+{
+  "linux_commit": "9d66f26fefacebfeed15de31c1123451a17ff119",
+  "xmit_c_sha256": "72de560d44c97c6ceb7231e4c9b36f6fc0e23ba0a1a9ce9f609bc7a3519900fa",
+  "reference": "ath_tx_tasklet / ath_tx_processq: interrupt-driven TX completion; this project still uses immutable batches and a separate fallback poll.",
+  "default_tx_poll_ms": 1,
+  "disabled_value": 0,
+  "maximum_configured_ms": 20,
+  "model": {
+    "frames": 200,
+    "shared_watchdog_ms": 2260,
+    "demand_tx_timer_ms": 113,
+    "hardware": "simulated 1-ms completion steps, no RX/IRQ",
+    "radio_throughput_prediction": false
+  },
+  "physical_speed_test": "not run for 0.0.64"
+}

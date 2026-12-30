@@ -1,0 +1,2118 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"objects" = {
+		"016A00000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyRadio.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000002" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyRX.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000009" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyDiagnostics.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyTX.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyConnection.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000005" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyPower.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000006" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyBackground.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000007" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kFamilyExternal.inl";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A00000000000000000008" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/FamilyRadioHealth.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIFamilies.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000002" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000001";
+		};
+		"076000000000000000000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/LinuxCompat.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000004" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000003";
+		};
+		"076000000000000000000005" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/StationHAL.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000006" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000005";
+		};
+		"076000000000000000000007" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ani.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000008" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000007";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000009" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar5008_phy.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000000A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000009";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000000B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_calib.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000000C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000000B";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000000D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_hw.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000000E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000000D";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000000F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_mac.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000010" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000000F";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000011" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_phy.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000012" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000011";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000013" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_calib.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000014" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000013";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000015" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_eeprom.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000016" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000015";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000017" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_hw.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000018" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000017";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000019" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mac.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000001A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000019";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000001B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_phy.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000001C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000001B";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000001D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_rtt.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000001E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000001D";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"112000000000000000000008" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_aic.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"112000000000000000000009" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "112000000000000000000008";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"112000000000000000000006" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/btcoex.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"112000000000000000000007" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "112000000000000000000006";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"112000000000000000000004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_wow.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"112000000000000000000005" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "112000000000000000000004";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"112000000000000000000002" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mci.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"112000000000000000000003" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "112000000000000000000002";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"112000000000000000000000" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_paprd.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"112000000000000000000001" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "112000000000000000000000";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000001F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/calib.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000020" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000001F";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000021" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000022" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000021";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000023" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_4k.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000024" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000023";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000025" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_9287.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000026" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000025";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000027" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_def.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000028" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000027";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"076000000000000000000029" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/hw.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000002A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "076000000000000000000029";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000002B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/mac.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000002C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "07600000000000000000002B";
+			"settings" = { "COMPILER_FLAGS" = "-fno-strict-aliasing -Wno-address-of-packed-member"; };
+		};
+		"07600000000000000000002D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/LinuxCompat.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"016A0000000000000000000A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/OspreyProfile.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000002F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/StationHAL.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000031" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000033" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ani.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000035" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar5008_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000037" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9001_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000039" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000003B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_phy.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000003D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_2p2_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000003F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_buffalo_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000041" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_eeprom.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000043" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mac.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000045" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mci.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000047" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_phy.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000049" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_rtt.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000004B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9330_1p1_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000004D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9330_1p2_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000004F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9340_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000051" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9462_2p0_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000053" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9462_2p1_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000055" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9485_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000057" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar953x_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000059" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar955x_1p0_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000005B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9565_1p0_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000005D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9565_1p1_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000005F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar956x_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000061" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9580_1p0_initvals.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000063" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/btcoex.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000065" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/calib.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000067" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/dynack.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000069" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000006B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/hw-ops.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000006D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/hw.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"07600000000000000000006F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/mac.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000071" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/phy.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000073" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/reg.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000075" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/ath9k/reg_mci.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000077" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/reg.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"076000000000000000000079" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/LinuxHAL/regd.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"075000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIProbe.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"075000000000000000000002" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "075000000000000000000001";
+		};
+		"048000000000000000000004" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "048000000000000000000003";
+			"settings" = {
+				"COMPILER_FLAGS" = "-DCBC=0 -DCTR=0";
+			};
+		};
+		"048000000000000000000002" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "048000000000000000000001";
+		};
+		"AB38DB8F58D411284CC1D394" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8176FD010139EE1E739868D4";
+		};
+		"1828A70FD10DB908BC99965F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9DA00D53D66D9C3830D80A04";
+		};
+		"85A380DF51491A8F1272FCDB" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FD18E59C4D910C709B69A18D";
+		};
+		"FB3EEE893F2C1AED731B0587" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "4748D34998B91202CBCA4C20";
+		};
+		"1B68B2E41204C5C588DE390A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0FD5B3EC2A8E623BAC96EFDF";
+		};
+		"4F6423606C24C36FFD728500" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E1914A3EFA3443D37FFA85B3";
+		};
+		"BCBA60F3340CF18F75C5390B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "921D4B5196D73BC1E603AB8C";
+		};
+		"6E489D7EAD1E3D0A4977D9FD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "084EA5554F95A30E09E55333";
+		};
+		"32E8985839A9B9E13E1FBE8B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "77474BB98A44078B9D715777";
+		};
+		"6C61E2C04AD022DC5828AAB3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "056F9946992ACDFC4612E66B";
+		};
+		"1EE4A7A21D43CF3DD9D10BFA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "44268584897B344D7C466081";
+		};
+		"043000000000000000000002" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "043000000000000000000001";
+		};
+		"4D8DC4AA6DBA138B51DB32B3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F42E7DBCB8E979D93BB58BE9";
+		};
+		"C3B86DAD9298B42C5EAEE780" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C2258660C9ECE3EF1D0DC1C8";
+		};
+		"41E75DDE6FE2672797FD6044" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "10384336C93A425528374C90";
+		};
+		"F53D4920ED6A83406C776590" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "AD88DE4111154FCC3FADE72A";
+		};
+		"C8DE7463D674D8AC7A526486" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6AD1FEB21F75052ECF7AE4EA";
+		};
+		"1612C3575ECBF4B540D9B5A4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E144A3775617EBA38768C837";
+		};
+		"26EB5AC781FC17F8703138D9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A8267F3FA482CDFCF622B649";
+		};
+		"70D5B08CE95959B11BE1EA84" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FFA0435A9272D0CCE89EE857";
+		};
+		"D0365D2C4ED50694B0281F0C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "99A06B69C07F5FE5633FE755";
+		};
+		"5CED4594F4FF82AB70B37F2C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1B88E651E5C55F72FF4B30F5";
+		};
+		"CE474234E5B9EEF68C381E6F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/TX/AR9002TX.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2D6D7C3BE03EA8A12F7DF8CC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/Families/AR9002/AR9002ANI.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"B6F5A5F4C1BADFF780CF39AA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kSecuritySession.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2115F915E93744C436DBEE07" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kNetworkSink.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3EF44BB4A711F2C8D0F7DF9D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kEthernetController.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2DD02B6DF181F2E13A3BB69D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text";
+			"path" = "Ath9kMac/Hardware/80211/TinyAES/unlicense.txt";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A27B347B0756B47D1AAECB27" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/TinyAES/aes.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"020877BBEF2A7F0ED936AEFD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/WPA2Supplicant.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2B675C6983E2BF87D3885143" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/WPA2Security.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C55D8AA7686F130EFB638513" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/Crypto.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"8F06EE36F7BBBBDB6CC7C0EE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/CCMP.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"95BF11033043708AA622C1F5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/TKIPGroupRX.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F5379210B4DDB43A55F2E132" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/RXData.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"055000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/LegacyRateControl.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"0C9F76BEA1FD20C5971B5F96" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/Station.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"048000000000000000000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac/Hardware/80211/TinyAES/aes.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"048000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kEthernetController.cpp";
+			"sourceTree" = "<group>";
+		};
+		"8176FD010139EE1E739868D4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kMac.c";
+			"sourceTree" = "<group>";
+		};
+		"9DA00D53D66D9C3830D80A04" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "ChipCatalog.cpp";
+			"sourceTree" = "<group>";
+		};
+		"5F4993F632E77CD49A8C79DC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "ChipCatalog.hpp";
+			"sourceTree" = "<group>";
+		};
+		"55FE04957CA868D8A6A7BBE8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "BeaconParser.hpp";
+			"sourceTree" = "<group>";
+		};
+		"65BED277421BE34C51CBD53D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kHAL.hpp";
+			"sourceTree" = "<group>";
+		};
+		"D2D84D9C063725F0DC309512" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "HardwareLifecycle.hpp";
+			"sourceTree" = "<group>";
+		};
+		"D76F02C4DDE0BC772DE3E598" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "INIRegisterTable.hpp";
+			"sourceTree" = "<group>";
+		};
+		"EC9BA3E8F0B00A04BA002540" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "ReadOnlyMMIO.hpp";
+			"sourceTree" = "<group>";
+		};
+		"E47330E0EFE9E19385C89075" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "SiliconRevision.hpp";
+			"sourceTree" = "<group>";
+		};
+		"04599C928ECE7C745AE3B83A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287Calibration.hpp";
+			"sourceTree" = "<group>";
+		};
+		"8939871115A134D3F4B6CADC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287EEPROM.hpp";
+			"sourceTree" = "<group>";
+		};
+		"B71126031E469E55916AD50D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287NVRAM.hpp";
+			"sourceTree" = "<group>";
+		};
+		"FD18E59C4D910C709B69A18D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "AR5008Ops.cpp";
+			"sourceTree" = "<group>";
+		};
+		"D7026A4EC63156193776936C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002AGCExecutor.hpp";
+			"sourceTree" = "<group>";
+		};
+		"5D4FF7F2845E23CD1D367A8B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002CalibrationPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"1635FA788B83F6F1C1F1CAD6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002NoiseFloor.hpp";
+			"sourceTree" = "<group>";
+		};
+		"4748D34998B91202CBCA4C20" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "AR9002Ops.cpp";
+			"sourceTree" = "<group>";
+		};
+		"98500EE3185412E413349039" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002PHYCalibrator.hpp";
+			"sourceTree" = "<group>";
+		};
+		"D81FCACD8D1AD7C233ADB90F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002PLL.hpp";
+			"sourceTree" = "<group>";
+		};
+		"12B61CEE307B13F776B408F8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002PowerOn.hpp";
+			"sourceTree" = "<group>";
+		};
+		"96AEC8D1B780EC8AC41D334B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002Reset.hpp";
+			"sourceTree" = "<group>";
+		};
+		"894D2BC43F9B0335E9340FEE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002WarmReset.hpp";
+			"sourceTree" = "<group>";
+		};
+		"2096D7D4D8957B86DCC34030" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287ADDAC.hpp";
+			"sourceTree" = "<group>";
+		};
+		"BC20E6F9404E7B2DE171DB78" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287AnalogPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"D528EAF0B51279E903069952" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287BoardExecutor.hpp";
+			"sourceTree" = "<group>";
+		};
+		"E38FF8F954FB20C1758D08FC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287BoardValues.hpp";
+			"sourceTree" = "<group>";
+		};
+		"24134E490FB1F31E278C6494" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287BringupPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"EDF947C1E9B587B8F2B8DF19" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287ChainmaskTest.hpp";
+			"sourceTree" = "<group>";
+		};
+		"74D9FDB1891EBFEBC04B73EF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287ChannelPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"A6266CC6E1DFBDE31505251B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287FullBringup.hpp";
+			"sourceTree" = "<group>";
+		};
+		"D6A961248B3D067CFD13C340" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287INIBulkPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"C72BF456364D9045CD9973B0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287INIModeWrite.hpp";
+			"sourceTree" = "<group>";
+		};
+		"A971A98E035E2B861344CD9B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287INIPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"93A9F090DC3DE37E91AFD042" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287INITables.hpp";
+			"sourceTree" = "<group>";
+		};
+		"5746630750BFF9E8B80F9202" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287IntegratedINI.hpp";
+			"sourceTree" = "<group>";
+		};
+		"1511F0CCC5D7B99BC65D3DBD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287LinuxParity.hpp";
+			"sourceTree" = "<group>";
+		};
+		"869857CA05AE29A2925BC557" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287LinuxRegisters.hpp";
+			"sourceTree" = "<group>";
+		};
+		"9A17C1C433F00FDE927A604A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287OLCPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"3A85635194DCD604C1BE19FE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287OperationalStages.hpp";
+			"sourceTree" = "<group>";
+		};
+		"8FDF906E526DA4F15E1E952A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287PHYPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"A1149CDFFCC70AC295376BFB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287PHYWrite.hpp";
+			"sourceTree" = "<group>";
+		};
+		"2590D6280B6D54D92F90CFFC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287RFPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"0FD5B3EC2A8E623BAC96EFDF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "AR9003Ops.cpp";
+			"sourceTree" = "<group>";
+		};
+		"E1914A3EFA3443D37FFA85B3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "AR9004Ops.cpp";
+			"sourceTree" = "<group>";
+		};
+		"921D4B5196D73BC1E603AB8C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "FamilyOps.cpp";
+			"sourceTree" = "<group>";
+		};
+		"29625218DB37D1D795AEA6FA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "FamilyOps.hpp";
+			"sourceTree" = "<group>";
+		};
+		"32CDFD25A4DF31E4E7BE7E0D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002LegacyRX.hpp";
+			"sourceTree" = "<group>";
+		};
+		"452B3D46CF2389D74894E7F8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002PassiveRXGate.hpp";
+			"sourceTree" = "<group>";
+		};
+		"99B145B5F76E02A70188B985" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002RXPreflight.hpp";
+			"sourceTree" = "<group>";
+		};
+		"A921700B73D6937026A5F346" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002RXStatus.hpp";
+			"sourceTree" = "<group>";
+		};
+		"489041E2B9E856B7A07A4D34" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"62A1BA0BCF01BFA03C757F4D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kKernelMMIO.hpp";
+			"sourceTree" = "<group>";
+		};
+		"084EA5554F95A30E09E55333" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kPCIDevice.cpp";
+			"sourceTree" = "<group>";
+		};
+		"5E911C302EC8D29F2853F16A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kPCIDevice.hpp";
+			"sourceTree" = "<group>";
+		};
+		"77474BB98A44078B9D715777" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kPCIEEPROM.cpp";
+			"sourceTree" = "<group>";
+		};
+		"056F9946992ACDFC4612E66B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kPCIIntegratedINI.cpp";
+			"sourceTree" = "<group>";
+		};
+		"44268584897B344D7C466081" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kPCIPower.cpp";
+			"sourceTree" = "<group>";
+		};
+		"DD2E87053097F51D00A7DF1D" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = "0";
+			"path" = "Ath9kMac.kext";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"ACBA13E48693A84B042E3809" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "RegisterPlan.hpp";
+			"sourceTree" = "<group>";
+		};
+		"A6C0CFAE834FC134DC5FC097" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287RFSetup.hpp";
+			"sourceTree" = "<group>";
+		};
+		"624E9D3F7BA29E6680D0A442" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9287PowerControl.hpp";
+			"sourceTree" = "<group>";
+		};
+		"043000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kPCIPassiveRX.cpp";
+			"sourceTree" = "<group>";
+		};
+		"043000000000000000000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kPassiveRXResources.hpp";
+			"sourceTree" = "<group>";
+		};
+		"043000000000000000000004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "AR9002RXEngine.hpp";
+			"sourceTree" = "<group>";
+		};
+		"058000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Core/Version.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"058000000000000000000002" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/LegacyTXPolicy.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"059000000000000000000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/HT20.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"02500000000000000000D1AC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/DynAck.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"059000000000000000000002" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/HTRateControl.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"059000000000000000000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/RXReorder.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"059000000000000000000004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/BlockAck.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"059000000000000000000005" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/TX/AMPDU.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F42E7DBCB8E979D93BB58BE9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCITX.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C2258660C9ECE3EF1D0DC1C8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIStation.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"10384336C93A425528374C90" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIRecovery.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AD88DE4111154FCC3FADE72A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3B486E14AF139C3C78D90A06" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kRuntime.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A02332CE11B4995B221C7C51" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/Regulatory/RegulatoryPolicy.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2C835347CBA5AFDA7196E601" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/Regulatory/RegulatoryTables.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7EBBAAC322B6597C931C5631" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/Families/AR9002/AR9287Regulatory.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6AD1FEB21F75052ECF7AE4EA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIDevicePower.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E144A3775617EBA38768C837" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIControl.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A8267F3FA482CDFCF622B649" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kUserClient.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9B1B80B2EC672E51AAC0ED3B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kUserClient.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9247488849A3570233194933" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/macOS/Ath9kControlState.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AFFED915CC8AD03CD3160FD7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Shared/Ath9kControlABI.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"3840D8D6EFCBD610E4136205" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/RadioDiscovery.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"FFA0435A9272D0CCE89EE857" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIBringup.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"99A06B69C07F5FE5633FE755" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1B88E651E5C55F72FF4B30F5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIStationPower.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6E4E07AF23345BA93C21D6FF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/WMM.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"D0063D0E16CDBF43F4D975D1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/PowerSave.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"74DF78CEE4F8910F9F5CF097" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/Families/AR9002/AR9287StationPower.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"F66C0585B8990FA0F1C34509" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/ActiveScan.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"883CAF96895B00CA5EBE6A16" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.h";
+			"path" = "Ath9kMac/Hardware/80211/TXAMSDU.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DD2E87023097F51D00A7DF1D" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"15777836155C6B90BC50E6B6" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"3840D8D6EFCBD610E4136205",
+				"AFFED915CC8AD03CD3160FD7",
+				"9247488849A3570233194933",
+				"9B1B80B2EC672E51AAC0ED3B",
+				"A8267F3FA482CDFCF622B649",
+				"E144A3775617EBA38768C837",
+				"1B88E651E5C55F72FF4B30F5",
+				"99A06B69C07F5FE5633FE755",
+				"FFA0435A9272D0CCE89EE857",
+				"6AD1FEB21F75052ECF7AE4EA",
+				"9DA00D53D66D9C3830D80A04",
+				"5F4993F632E77CD49A8C79DC",
+				"058000000000000000000001",
+			);
+			"path" = "Core";
+			"sourceTree" = "<group>";
+		};
+		"370D766DDFF85AC9F0F180DD" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"D0063D0E16CDBF43F4D975D1",
+				"6E4E07AF23345BA93C21D6FF",
+				"55FE04957CA868D8A6A7BBE8",
+				"0C9F76BEA1FD20C5971B5F96",
+				"059000000000000000000004",
+				"883CAF96895B00CA5EBE6A16",
+				"F66C0585B8990FA0F1C34509",
+				"055000000000000000000001",
+				"059000000000000000000002",
+				"02500000000000000000D1AC",
+				"058000000000000000000002",
+				"059000000000000000000001",
+				"F5379210B4DDB43A55F2E132",
+				"059000000000000000000003",
+				"8F06EE36F7BBBBDB6CC7C0EE",
+				"95BF11033043708AA622C1F5",
+				"C55D8AA7686F130EFB638513",
+				"2B675C6983E2BF87D3885143",
+				"020877BBEF2A7F0ED936AEFD",
+				"A27B347B0756B47D1AAECB27",
+				"2DD02B6DF181F2E13A3BB69D",
+				"048000000000000000000003",
+			);
+			"path" = "80211";
+			"sourceTree" = "<group>";
+		};
+		"D5E5EDF7CA54412615C6D964" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"ACBA13E48693A84B042E3809",
+				"D2D84D9C063725F0DC309512",
+				"D76F02C4DDE0BC772DE3E598",
+				"EC9BA3E8F0B00A04BA002540",
+				"E47330E0EFE9E19385C89075",
+			);
+			"path" = "Common";
+			"sourceTree" = "<group>";
+		};
+		"F66347340DEC54DF35AEB382" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"04599C928ECE7C745AE3B83A",
+				"8939871115A134D3F4B6CADC",
+				"B71126031E469E55916AD50D",
+			);
+			"path" = "EEPROM";
+			"sourceTree" = "<group>";
+		};
+		"208BE1528BF80FFF537F9F0D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"FD18E59C4D910C709B69A18D",
+			);
+			"path" = "AR5008";
+			"sourceTree" = "<group>";
+		};
+		"C9DB28ADA8E689E257969C29" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"74DF78CEE4F8910F9F5CF097",
+				"624E9D3F7BA29E6680D0A442",
+				"A6C0CFAE834FC134DC5FC097",
+				"D7026A4EC63156193776936C",
+				"5D4FF7F2845E23CD1D367A8B",
+				"1635FA788B83F6F1C1F1CAD6",
+				"4748D34998B91202CBCA4C20",
+				"98500EE3185412E413349039",
+				"D81FCACD8D1AD7C233ADB90F",
+				"12B61CEE307B13F776B408F8",
+				"96AEC8D1B780EC8AC41D334B",
+				"894D2BC43F9B0335E9340FEE",
+				"2096D7D4D8957B86DCC34030",
+				"BC20E6F9404E7B2DE171DB78",
+				"D528EAF0B51279E903069952",
+				"E38FF8F954FB20C1758D08FC",
+				"24134E490FB1F31E278C6494",
+				"EDF947C1E9B587B8F2B8DF19",
+				"74D9FDB1891EBFEBC04B73EF",
+				"A6266CC6E1DFBDE31505251B",
+				"D6A961248B3D067CFD13C340",
+				"C72BF456364D9045CD9973B0",
+				"A971A98E035E2B861344CD9B",
+				"93A9F090DC3DE37E91AFD042",
+				"5746630750BFF9E8B80F9202",
+				"1511F0CCC5D7B99BC65D3DBD",
+				"869857CA05AE29A2925BC557",
+				"9A17C1C433F00FDE927A604A",
+				"3A85635194DCD604C1BE19FE",
+				"8FDF906E526DA4F15E1E952A",
+				"A1149CDFFCC70AC295376BFB",
+				"2590D6280B6D54D92F90CFFC",
+				"2D6D7C3BE03EA8A12F7DF8CC",
+			);
+			"path" = "AR9002";
+			"sourceTree" = "<group>";
+		};
+		"D6FE3B7FA504D7C68D45F21D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"0FD5B3EC2A8E623BAC96EFDF",
+			);
+			"path" = "AR9003";
+			"sourceTree" = "<group>";
+		};
+		"7CB98E7D45D95EC031ADACB9" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"E1914A3EFA3443D37FFA85B3",
+			);
+			"path" = "AR9004";
+			"sourceTree" = "<group>";
+		};
+		"0B82CB8BB9030EFD751CC34D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"208BE1528BF80FFF537F9F0D",
+				"C9DB28ADA8E689E257969C29",
+				"D6FE3B7FA504D7C68D45F21D",
+				"7CB98E7D45D95EC031ADACB9",
+			);
+			"path" = "Families";
+			"sourceTree" = "<group>";
+		};
+		"3E83F63600432F94DD99F99F" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"043000000000000000000004",
+				"32CDFD25A4DF31E4E7BE7E0D",
+				"452B3D46CF2389D74894E7F8",
+				"99B145B5F76E02A70188B985",
+				"A921700B73D6937026A5F346",
+			);
+			"path" = "RX";
+			"sourceTree" = "<group>";
+		};
+		"31CB147437A6DC0297193F2A" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"A02332CE11B4995B221C7C51",
+				"2C835347CBA5AFDA7196E601",
+				"7EBBAAC322B6597C931C5631",
+				"370D766DDFF85AC9F0F180DD",
+				"D5E5EDF7CA54412615C6D964",
+				"F66347340DEC54DF35AEB382",
+				"0B82CB8BB9030EFD751CC34D",
+				"3E83F63600432F94DD99F99F",
+				"65BED277421BE34C51CBD53D",
+				"921D4B5196D73BC1E603AB8C",
+				"29625218DB37D1D795AEA6FA",
+				"CE474234E5B9EEF68C381E6F",
+				"059000000000000000000005",
+			);
+			"path" = "Hardware";
+			"sourceTree" = "<group>";
+		};
+		"BF4FA007BB62A806F66E4064" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"F42E7DBCB8E979D93BB58BE9",
+				"C2258660C9ECE3EF1D0DC1C8",
+				"10384336C93A425528374C90",
+				"AD88DE4111154FCC3FADE72A",
+				"3B486E14AF139C3C78D90A06",
+				"043000000000000000000003",
+				"048000000000000000000001",
+				"043000000000000000000001",
+				"62A1BA0BCF01BFA03C757F4D",
+				"084EA5554F95A30E09E55333",
+				"5E911C302EC8D29F2853F16A",
+				"77474BB98A44078B9D715777",
+				"056F9946992ACDFC4612E66B",
+				"44268584897B344D7C466081",
+				"3EF44BB4A711F2C8D0F7DF9D",
+				"2115F915E93744C436DBEE07",
+				"B6F5A5F4C1BADFF780CF39AA",
+			);
+			"path" = "macOS";
+			"sourceTree" = "<group>";
+		};
+		"DD2E87073097F51D00A7DF1D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"15777836155C6B90BC50E6B6",
+				"31CB147437A6DC0297193F2A",
+				"BF4FA007BB62A806F66E4064",
+				"8176FD010139EE1E739868D4",
+				"489041E2B9E856B7A07A4D34",
+			);
+			"path" = "Ath9kMac";
+			"sourceTree" = "<group>";
+		};
+		"DD2E86FB3097F51D00A7DF1D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"075000000000000000000001",
+				"076000000000000000000001",
+				"016A00000000000000000001",
+				"016A00000000000000000002",
+				"016A00000000000000000009",
+				"016A00000000000000000003",
+				"016A00000000000000000004",
+				"016A00000000000000000005",
+				"016A00000000000000000006",
+				"016A00000000000000000007",
+				"016A00000000000000000008",
+				"076000000000000000000003",
+				"076000000000000000000005",
+				"076000000000000000000007",
+				"076000000000000000000009",
+				"07600000000000000000000B",
+				"07600000000000000000000D",
+				"07600000000000000000000F",
+				"076000000000000000000011",
+				"076000000000000000000013",
+				"076000000000000000000015",
+				"076000000000000000000017",
+				"076000000000000000000019",
+				"07600000000000000000001B",
+				"07600000000000000000001D",
+				"112000000000000000000008",
+				"112000000000000000000006",
+				"112000000000000000000004",
+				"112000000000000000000002",
+				"112000000000000000000000",
+				"07600000000000000000001F",
+				"076000000000000000000021",
+				"076000000000000000000023",
+				"076000000000000000000025",
+				"076000000000000000000027",
+				"076000000000000000000029",
+				"07600000000000000000002B",
+				"07600000000000000000002D",
+				"016A0000000000000000000A",
+				"07600000000000000000002F",
+				"076000000000000000000031",
+				"076000000000000000000033",
+				"076000000000000000000035",
+				"076000000000000000000037",
+				"076000000000000000000039",
+				"07600000000000000000003B",
+				"07600000000000000000003D",
+				"07600000000000000000003F",
+				"076000000000000000000041",
+				"076000000000000000000043",
+				"076000000000000000000045",
+				"076000000000000000000047",
+				"076000000000000000000049",
+				"07600000000000000000004B",
+				"07600000000000000000004D",
+				"07600000000000000000004F",
+				"076000000000000000000051",
+				"076000000000000000000053",
+				"076000000000000000000055",
+				"076000000000000000000057",
+				"076000000000000000000059",
+				"07600000000000000000005B",
+				"07600000000000000000005D",
+				"07600000000000000000005F",
+				"076000000000000000000061",
+				"076000000000000000000063",
+				"076000000000000000000065",
+				"076000000000000000000067",
+				"076000000000000000000069",
+				"07600000000000000000006B",
+				"07600000000000000000006D",
+				"07600000000000000000006F",
+				"076000000000000000000071",
+				"076000000000000000000073",
+				"076000000000000000000075",
+				"076000000000000000000077",
+				"076000000000000000000079",
+				"DD2E87073097F51D00A7DF1D",
+				"DD2E87063097F51D00A7DF1D",
+				"4693AD1AB554D2EF8D3B2CA7",
+			);
+			"sourceTree" = "<group>";
+		};
+		"DD2E87063097F51D00A7DF1D" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"DD2E87053097F51D00A7DF1D",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"DD2E87003097F51D00A7DF1D" = {
+			"isa" = "PBXHeadersBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DD2E87043097F51D00A7DF1D" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "DD2E870C3097F51D00A7DF1D";
+			"buildPhases" = (
+				"DD2E87003097F51D00A7DF1D",
+				"DD2E87013097F51D00A7DF1D",
+				"DD2E87023097F51D00A7DF1D",
+				"DD2E87033097F51D00A7DF1D",
+				"646E920A441E3F9FDAC8F5DE",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"name" = "Ath9kMac";
+			"packageProductDependencies" = (
+			);
+			"productName" = "Ath9kMac";
+			"productReference" = "DD2E87053097F51D00A7DF1D";
+			"productType" = "com.apple.product-type.kernel-extension";
+		};
+		"DD2E86FC3097F51D00A7DF1D" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastUpgradeCheck" = "2630";
+				"TargetAttributes" = {
+					"DD2E87043097F51D00A7DF1D" = {
+						"CreatedOnToolsVersion" = "26.3";
+					};
+				};
+			};
+			"buildConfigurationList" = "DD2E86FF3097F51D00A7DF1D";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"en",
+				"Base",
+			);
+			"mainGroup" = "DD2E86FB3097F51D00A7DF1D";
+			"minimizedProjectReferenceProxies" = "1";
+			"productRefGroup" = "DD2E87063097F51D00A7DF1D";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"DD2E87043097F51D00A7DF1D",
+			);
+		};
+		"DD2E87033097F51D00A7DF1D" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"646E920A441E3F9FDAC8F5DE" = {
+			"isa" = "PBXShellScriptBuildPhase";
+			"alwaysOutOfDate" = "1";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"inputPaths" = (
+				"$(SRCROOT)/scripts/validate-kext.sh",
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+			);
+			"name" = "Validate Kext Executable";
+			"outputPaths" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+			"shellPath" = "/bin/sh";
+			"shellScript" = "/bin/sh \"$SRCROOT/scripts/validate-kext.sh\" \"$TARGET_BUILD_DIR/$FULL_PRODUCT_NAME\"\n";
+		};
+		"DD2E87013097F51D00A7DF1D" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"075000000000000000000002",
+				"076000000000000000000002",
+				"076000000000000000000004",
+				"076000000000000000000006",
+				"076000000000000000000008",
+				"07600000000000000000000A",
+				"07600000000000000000000C",
+				"07600000000000000000000E",
+				"076000000000000000000010",
+				"076000000000000000000012",
+				"076000000000000000000014",
+				"076000000000000000000016",
+				"076000000000000000000018",
+				"07600000000000000000001A",
+				"07600000000000000000001C",
+				"07600000000000000000001E",
+				"112000000000000000000009",
+				"112000000000000000000007",
+				"112000000000000000000005",
+				"112000000000000000000003",
+				"112000000000000000000001",
+				"076000000000000000000020",
+				"076000000000000000000022",
+				"076000000000000000000024",
+				"076000000000000000000026",
+				"076000000000000000000028",
+				"07600000000000000000002A",
+				"07600000000000000000002C",
+				"5CED4594F4FF82AB70B37F2C",
+				"D0365D2C4ED50694B0281F0C",
+				"70D5B08CE95959B11BE1EA84",
+				"26EB5AC781FC17F8703138D9",
+				"1612C3575ECBF4B540D9B5A4",
+				"C8DE7463D674D8AC7A526486",
+				"4D8DC4AA6DBA138B51DB32B3",
+				"C3B86DAD9298B42C5EAEE780",
+				"41E75DDE6FE2672797FD6044",
+				"F53D4920ED6A83406C776590",
+				"048000000000000000000004",
+				"048000000000000000000002",
+				"043000000000000000000002",
+				"AB38DB8F58D411284CC1D394",
+				"1828A70FD10DB908BC99965F",
+				"85A380DF51491A8F1272FCDB",
+				"FB3EEE893F2C1AED731B0587",
+				"1B68B2E41204C5C588DE390A",
+				"4F6423606C24C36FFD728500",
+				"BCBA60F3340CF18F75C5390B",
+				"6E489D7EAD1E3D0A4977D9FD",
+				"32E8985839A9B9E13E1FBE8B",
+				"6C61E2C04AD022DC5828AAB3",
+				"1EE4A7A21D43CF3DD9D10BFA",
+				"9E606A314B94406DB4CAAE3F",
+				"C834DC2CBA68FACABD5F5E9B",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DD2E870D3097F51D00A7DF1D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "NO";
+				"ARCHS" = "x86_64";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++17";
+				"OTHER_CPLUSPLUSFLAGS" = (
+					"$(inherited)",
+					"-fno-sized-deallocation",
+				);
+				"CODE_SIGNING_ALLOWED" = "NO";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CURRENT_PROJECT_VERSION" = "138";
+				"GCC_ENABLE_CPP_EXCEPTIONS" = "NO";
+				"GCC_ENABLE_CPP_RTTI" = "NO";
+				"EXECUTABLE_NAME" = "$(PRODUCT_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Ath9kMac/Info.plist";
+				"INFOPLIST_KEY_NSHumanReadableCopyright" = "";
+				"MACOSX_DEPLOYMENT_TARGET" = "11.5";
+				"MARKETING_VERSION" = "1.0.0";
+				"MODULE_NAME" = "br.com.jonasw8.driver.ath9kmac";
+				"MODULE_START" = "Ath9kMac_start";
+				"MODULE_STOP" = "Ath9kMac_stop";
+				"MODULE_VERSION" = "1.0.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "br.com.jonasw8.driver.ath9kmac";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"ONLY_ACTIVE_ARCH" = "NO";
+				"RUN_CLANG_STATIC_ANALYZER" = "YES";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"WRAPPER_EXTENSION" = "kext";
+			};
+			"name" = "Debug";
+		};
+		"DD2E870E3097F51D00A7DF1D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "NO";
+				"ARCHS" = "x86_64";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++17";
+				"OTHER_CPLUSPLUSFLAGS" = (
+					"$(inherited)",
+					"-fno-sized-deallocation",
+				);
+				"CODE_SIGNING_ALLOWED" = "NO";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CURRENT_PROJECT_VERSION" = "138";
+				"GCC_ENABLE_CPP_EXCEPTIONS" = "NO";
+				"GCC_ENABLE_CPP_RTTI" = "NO";
+				"EXECUTABLE_NAME" = "$(PRODUCT_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"INFOPLIST_FILE" = "Ath9kMac/Info.plist";
+				"INFOPLIST_KEY_NSHumanReadableCopyright" = "";
+				"MACOSX_DEPLOYMENT_TARGET" = "11.5";
+				"MARKETING_VERSION" = "1.0.0";
+				"MODULE_NAME" = "br.com.jonasw8.driver.ath9kmac";
+				"MODULE_START" = "Ath9kMac_start";
+				"MODULE_STOP" = "Ath9kMac_stop";
+				"MODULE_VERSION" = "1.0.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "br.com.jonasw8.driver.ath9kmac";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"ONLY_ACTIVE_ARCH" = "NO";
+				"RUN_CLANG_STATIC_ANALYZER" = "YES";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"WRAPPER_EXTENSION" = "kext";
+			};
+			"name" = "Release";
+		};
+		"DD2E870F3097F51D00A7DF1D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS" = "YES";
+				"CLANG_ANALYZER_NONNULL" = "YES";
+				"CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION" = "YES_AGGRESSIVE";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++20";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CLANG_ENABLE_OBJC_WEAK" = "YES";
+				"CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING" = "YES";
+				"CLANG_WARN_BOOL_CONVERSION" = "YES";
+				"CLANG_WARN_COMMA" = "YES";
+				"CLANG_WARN_CONSTANT_CONVERSION" = "YES";
+				"CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS" = "YES";
+				"CLANG_WARN_DIRECT_OBJC_ISA_USAGE" = "YES_ERROR";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"CLANG_WARN_EMPTY_BODY" = "YES";
+				"CLANG_WARN_ENUM_CONVERSION" = "YES";
+				"CLANG_WARN_INFINITE_RECURSION" = "YES";
+				"CLANG_WARN_INT_CONVERSION" = "YES";
+				"CLANG_WARN_NON_LITERAL_NULL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF" = "YES";
+				"CLANG_WARN_OBJC_LITERAL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_ROOT_CLASS" = "YES_ERROR";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_RANGE_LOOP_ANALYSIS" = "YES";
+				"CLANG_WARN_STRICT_PROTOTYPES" = "YES";
+				"CLANG_WARN_SUSPICIOUS_MOVE" = "YES";
+				"CLANG_WARN_UNGUARDED_AVAILABILITY" = "YES_AGGRESSIVE";
+				"CLANG_WARN_UNREACHABLE_CODE" = "YES";
+				"CLANG_WARN__DUPLICATE_METHOD_MATCH" = "YES";
+				"COPY_PHASE_STRIP" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"ENABLE_TESTABILITY" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"GCC_DYNAMIC_NO_PIC" = "NO";
+				"GCC_NO_COMMON_BLOCKS" = "YES";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"GCC_PREPROCESSOR_DEFINITIONS" = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				"GCC_WARN_64_TO_32_BIT_CONVERSION" = "YES";
+				"GCC_WARN_ABOUT_RETURN_TYPE" = "YES_ERROR";
+				"GCC_WARN_UNDECLARED_SELECTOR" = "YES";
+				"GCC_WARN_UNINITIALIZED_AUTOS" = "YES_AGGRESSIVE";
+				"GCC_WARN_UNUSED_FUNCTION" = "YES";
+				"GCC_WARN_UNUSED_VARIABLE" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.7";
+				"MTL_ENABLE_DEBUG_INFO" = "INCLUDE_SOURCE";
+				"MTL_FAST_MATH" = "YES";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"SDKROOT" = "macosx";
+			};
+			"name" = "Debug";
+		};
+		"DD2E87103097F51D00A7DF1D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS" = "YES";
+				"CLANG_ANALYZER_NONNULL" = "YES";
+				"CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION" = "YES_AGGRESSIVE";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++20";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CLANG_ENABLE_OBJC_WEAK" = "YES";
+				"CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING" = "YES";
+				"CLANG_WARN_BOOL_CONVERSION" = "YES";
+				"CLANG_WARN_COMMA" = "YES";
+				"CLANG_WARN_CONSTANT_CONVERSION" = "YES";
+				"CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS" = "YES";
+				"CLANG_WARN_DIRECT_OBJC_ISA_USAGE" = "YES_ERROR";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"CLANG_WARN_EMPTY_BODY" = "YES";
+				"CLANG_WARN_ENUM_CONVERSION" = "YES";
+				"CLANG_WARN_INFINITE_RECURSION" = "YES";
+				"CLANG_WARN_INT_CONVERSION" = "YES";
+				"CLANG_WARN_NON_LITERAL_NULL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF" = "YES";
+				"CLANG_WARN_OBJC_LITERAL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_ROOT_CLASS" = "YES_ERROR";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_RANGE_LOOP_ANALYSIS" = "YES";
+				"CLANG_WARN_STRICT_PROTOTYPES" = "YES";
+				"CLANG_WARN_SUSPICIOUS_MOVE" = "YES";
+				"CLANG_WARN_UNGUARDED_AVAILABILITY" = "YES_AGGRESSIVE";
+				"CLANG_WARN_UNREACHABLE_CODE" = "YES";
+				"CLANG_WARN__DUPLICATE_METHOD_MATCH" = "YES";
+				"COPY_PHASE_STRIP" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"ENABLE_NS_ASSERTIONS" = "NO";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"GCC_NO_COMMON_BLOCKS" = "YES";
+				"GCC_WARN_64_TO_32_BIT_CONVERSION" = "YES";
+				"GCC_WARN_ABOUT_RETURN_TYPE" = "YES_ERROR";
+				"GCC_WARN_UNDECLARED_SELECTOR" = "YES";
+				"GCC_WARN_UNINITIALIZED_AUTOS" = "YES_AGGRESSIVE";
+				"GCC_WARN_UNUSED_FUNCTION" = "YES";
+				"GCC_WARN_UNUSED_VARIABLE" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.7";
+				"MTL_ENABLE_DEBUG_INFO" = "NO";
+				"MTL_FAST_MATH" = "YES";
+				"SDKROOT" = "macosx";
+			};
+			"name" = "Release";
+		};
+		"DD2E86FF3097F51D00A7DF1D" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"DD2E870F3097F51D00A7DF1D",
+				"DD2E87103097F51D00A7DF1D",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"DD2E870C3097F51D00A7DF1D" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"DD2E870D3097F51D00A7DF1D",
+				"DD2E870E3097F51D00A7DF1D",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"4693AD1AB554D2EF8D3B2CA7" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"90AA7699193D7CE73B18454F",
+				"EAB5427DD4131D6452313ACE",
+				"161E0FFA89A0A1495F7533F4",
+				"CD1F072F35085846F3341C00",
+				"67A1CDB7DBE8828969508FF5",
+				"9D6C9A5F2A14132F5290E3E5",
+				"E49F89FF171C8463A8E51953",
+				"AF649A249807962170204716",
+				"A23A20613C50A1BBAFD16BCC",
+			);
+			"name" = "Advanced radio and authentication";
+			"sourceTree" = "<group>";
+		};
+		"90AA7699193D7CE73B18454F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIAdvanced.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9E606A314B94406DB4CAAE3F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "90AA7699193D7CE73B18454F";
+		};
+		"EAB5427DD4131D6452313ACE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.cpp.cpp";
+			"path" = "Ath9kMac/macOS/Ath9kPCIBackground.cpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"C834DC2CBA68FACABD5F5E9B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EAB5427DD4131D6452313ACE";
+		};
+		"161E0FFA89A0A1495F7533F4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/macOS/Ath9kAdvancedState.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"CD1F072F35085846F3341C00" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/macOS/Ath9kBackgroundState.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"67A1CDB7DBE8828969508FF5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/80211/ChannelSpec.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"9D6C9A5F2A14132F5290E3E5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/80211/PMF.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"E49F89FF171C8463A8E51953" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/TX/AR9287KeyCache.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"AF649A249807962170204716" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kMac/Hardware/Families/AR9002/AR9287ADCDC.hpp";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"A23A20613C50A1BBAFD16BCC" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Shared/Ath9kAdvancedABI.h";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+	};
+	"rootObject" = "DD2E86FC3097F51D00A7DF1D";
+}

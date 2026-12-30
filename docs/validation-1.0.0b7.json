@@ -1,0 +1,85 @@
+{
+  "versao": "1.0.0b7",
+  "build": 136,
+  "app": "0.1.35",
+  "base": "1.0.0b6",
+  "referencia_linux": "v6.19-rc8-185-g2687c848e578",
+  "pci_ids": [
+    "0023",
+    "0024",
+    "0027",
+    "0029",
+    "002a",
+    "002b",
+    "002c",
+    "002d",
+    "002e",
+    "0030",
+    "0032",
+    "0033",
+    "0034",
+    "0036",
+    "0037"
+  ],
+  "combinacoes_revisao_banda": 64,
+  "perfis_banda_rede": 46,
+  "casos_adaptador": {
+    "potencia": 184,
+    "prazos": 138,
+    "troca_e_pausa": 184,
+    "largura": 88,
+    "total": 594
+  },
+  "sequencias_rx": 96,
+  "observacoes": [
+    "IOKit, relógio, DMA, rádio e registros simulados.",
+    "O teste de eventos entrou no roteiro após o início da suíte completa e foi executado em separado.",
+    "LeakSanitizer indisponível. ASan e UBSan concluíram a suíte de famílias com a detecção de vazamentos desativada.",
+    "A referência Linux é a da auditoria da b6. A comparação de desempenho físico está pendente."
+  ],
+  "data": "2026-12-29",
+  "host": "Linux x86_64",
+  "python": "3.12.16",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "xcode": false,
+  "macos": false,
+  "hardware_fisico": false,
+  "testes": [
+    {
+      "comando": "sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/host.log",
+      "sha256": "435d7176148db1b45d2f5cfb636cdc8c372878fc9a4bcf1e1566296497fb8ac5"
+    },
+    {
+      "comando": "python3 tests/test_eventos.py",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/eventos.log",
+      "sha256": "07e4af256852f0699ece0d0f48754883a0d2b1124f27973f59ed6245a898df9a"
+    },
+    {
+      "comando": "sh scripts/check-macos-adapter-syntax.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/sintaxe.log",
+      "sha256": "1269950efee71d626597505c4f7b207adc99de8d0cf909f99235646ca3742621"
+    },
+    {
+      "comando": "sh scripts/check-revisions.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/revisoes.log",
+      "sha256": "e9cb455e7f34b20dbd17a5499ba705ac2f7dc42d890b0017fd484596443706e8"
+    },
+    {
+      "comando": "ulimit -s 32768 && ASAN_OPTIONS=detect_leaks=0 UBSAN_OPTIONS=halt_on_error=1 sh scripts/run-family-tests.sh --sanitize",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/asan-ubsan.log",
+      "sha256": "e138f25371c74b7fe9bf07da1f023250ca4ef9d825e60b78280b2c06baa61a4e"
+    },
+    {
+      "comando": "sh scripts/build-pair.sh --check",
+      "saida": 0,
+      "log": "validacao-1.0.0b7/par.log",
+      "sha256": "007676ca81b4c0db381367ce832a2c6bbbb8f749a1f51f3ed7d6c01d6210a5ab"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+name: Release Ath9kMac
+
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+  workflow_dispatch:
+    inputs:
+      publish_tag:
+        description: 'Tag existente para publicar (ex. v1.0.0). Deixe em branco para apenas compilar.'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ath9kmac-release-${{ inputs.publish_tag || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: ${{ github.event_name == 'push' && github.ref_name || inputs.publish_tag || '' }}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Compilar e validar a kext Intel
+    if: github.event_name == 'workflow_dispatch' || (github.ref_type == 'tag' && github.event.deleted == false)
+    runs-on: macos-26-intel
+    timeout-minutes: 30
+    outputs:
+      artifact: ${{ steps.package.outputs.artifact }}
+      digest: ${{ steps.package.outputs.digest }}
+      commit: ${{ steps.package.outputs.commit }}
+    steps:
+      - name: Validar o formato da tag
+        if: env.RELEASE_TAG != ''
+        run: |
+          if [[ ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo '::error::Use uma tag no formato v1.0.0.'
+            exit 1
+          fi
+
+      - name: Obter os fontes da revisão escolhida
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_tag != '' && format('refs/tags/{0}', inputs.publish_tag) || '' }}
+          persist-credentials: false
+
+      - name: Compilar em Release e conferir o ZIP
+        id: package
+        run: |
+          set -euo pipefail
+          commit=$(git rev-parse HEAD)
+          if [[ ! -f Ath9kMac.xcodeproj/project.pbxproj && -f Ath9kMac/Ath9kMac.xcodeproj/project.pbxproj ]]; then
+            cd Ath9kMac
+          fi
+          for file in Ath9kMac.xcodeproj/project.pbxproj Ath9kMac/Info.plist Ath9kMac/Core/Version.hpp \
+                      Shared/Ath9kControlABI.h scripts/build-macos.sh scripts/validate-kext.sh scripts/package-macos.sh; do
+            if [[ ! -f "$file" ]]; then
+              echo "::error::Falta o arquivo $file no projeto da kext."
+              exit 1
+            fi
+          done
+
+          version=$(python3 - <<'PY'
+          import os, plistlib, re
+          from pathlib import Path
+          info = plistlib.loads(Path("Ath9kMac/Info.plist").read_bytes())
+          version = info.get("CFBundleVersion", "")
+          if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version) or info.get("CFBundleShortVersionString") != version:
+              raise SystemExit("Confira as duas versões no Info.plist. Use o formato 1.0.0.")
+          tag = os.environ["RELEASE_TAG"]
+          if tag and tag != "v" + version:
+              raise SystemExit(f"A tag {tag} diverge do projeto. A versão esperada é v{version}.")
+          header = Path("Ath9kMac/Core/Version.hpp").read_text()
+          if re.findall(r'kDriverVersion\s*\[\]\s*=\s*"([^"]+)"', header) != [version]:
+              raise SystemExit("A versão de Version.hpp difere da versão do Info.plist.")
+          for profile in info.get("IOKitPersonalities", {}).get("AR9002", {}).values():
+              if isinstance(profile, dict) and any(profile.get(key) for key in ("Ath9kStationPSK", "Ath9kStationSSID", "Ath9kStationBSSID")):
+                  raise SystemExit("Remova os dados de rede locais do Info.plist antes de distribuir a kext.")
+          print(version)
+          PY
+          )
+
+          xcodebuild -version
+          xcrun --sdk macosx --show-sdk-version
+          sh scripts/package-macos.sh
+          asset="Ath9kMac-$version-kext.zip"
+          test -s "build/$asset"
+          python3 - "build/$asset" "$version" <<'PY'
+          import plistlib, sys, zipfile
+          from pathlib import PurePosixPath
+          archive, version = sys.argv[1:]
+          root = "Ath9kMac.kext/Contents/"
+          with zipfile.ZipFile(archive) as z:
+              names = z.namelist()
+              if len(names) != len(set(names)) or any(not n.startswith("Ath9kMac.kext/") or ".." in PurePosixPath(n).parts for n in names):
+                  raise SystemExit("O ZIP deve conter apenas o pacote Ath9kMac.kext.")
+              info = plistlib.loads(z.read(root + "Info.plist"))
+              expected = {"CFBundleIdentifier": "br.com.jonasw8.driver.ath9kmac",
+                          "CFBundleExecutable": "Ath9kMac", "CFBundlePackageType": "KEXT",
+                          "CFBundleVersion": version, "CFBundleShortVersionString": version}
+              for key, value in expected.items():
+                  if info.get(key) != value:
+                      raise SystemExit("Valor inesperado na kext compilada em " + key)
+              if z.getinfo(root + "MacOS/Ath9kMac").file_size == 0:
+                  raise SystemExit("O executável da kext está vazio.")
+          PY
+
+          cp "build/$asset" "$RUNNER_TEMP/$asset"
+          digest=$(shasum -a 256 "$RUNNER_TEMP/$asset" | awk '{print $1}')
+          {
+            echo "artifact=ath9kmac-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+            echo "path=$RUNNER_TEMP/$asset"
+            echo "digest=$digest"
+            echo "commit=$commit"
+          } >> "$GITHUB_OUTPUT"
+          printf '### %s\n\nSHA-256 `%s`\n' "$asset" "$digest" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar somente o ZIP validado
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.package.outputs.artifact }}
+          path: ${{ steps.package.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+
+  publish:
+    name: Publicar no GitHub Releases
+    needs: build
+    if: (github.event_name == 'push' && github.ref_type == 'tag' && github.event.deleted == false) || (github.event_name == 'workflow_dispatch' && inputs.publish_tag != '')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Obter o ZIP da compilação
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.build.outputs.artifact }}
+          path: dist
+
+      - name: Verificar o pacote e publicar a tag
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          GH_PROMPT_DISABLED: '1'
+          BUILT_COMMIT: ${{ needs.build.outputs.commit }}
+          EXPECTED_SHA256: ${{ needs.build.outputs.digest }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version=${RELEASE_TAG#v}
+          asset="Ath9kMac-$version-kext.zip"
+          test -s "$asset"
+          [[ "$EXPECTED_SHA256" =~ ^[0-9a-f]{64}$ ]]
+          printf '%s  %s\n' "$EXPECTED_SHA256" "$asset" | sha256sum --strict --check -
+          current=$(gh api "repos/$GH_REPO/commits/$RELEASE_TAG" --jq '.sha')
+          if [[ "$current" != "$BUILT_COMMIT" ]]; then
+            echo '::error::A tag mudou desde a compilação. Publicação cancelada.'
+            exit 1
+          fi
+          gh release create "$RELEASE_TAG" "$asset" --repo "$GH_REPO" \
+            --verify-tag --title "Ath9kMac $version" --latest

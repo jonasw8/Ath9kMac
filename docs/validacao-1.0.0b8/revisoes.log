@@ -1,0 +1,128 @@
+PCI 168c:0023 SREV d.0, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0023 0 0 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 0 1 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 0 2 PASS
+PCI 168c:0023 SREV d.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0023 1 0 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 1 1 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 1 2 PASS
+PCI 168c:0023 SREV d.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0023 2 0 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 2 1 PASS
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0023 2 2 PASS
+PCI 168c:0024 SREV c.0, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0024 0 0 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 0 1 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 0 2 PASS
+PCI 168c:0024 SREV c.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0024 1 0 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 1 1 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 1 2 PASS
+PCI 168c:0024 SREV c.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0024 2 0 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 2 1 PASS
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0024 2 2 PASS
+PCI 168c:0027 SREV 40.0, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0027 0 0 PASS
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0027 0 1 PASS
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0027 0 2 PASS
+PCI 168c:0027 SREV 40.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0027 1 0 PASS
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0027 1 1 PASS
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0027 1 2 PASS
+PCI 168c:0029 SREV 80.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0029 1 0 PASS
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0029 1 1 PASS
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0029 1 2 PASS
+PCI 168c:0029 SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+0029 2 0 PASS
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0029 2 1 PASS
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0029 2 2 PASS
+PCI 168c:002a SREV 80.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002a 1 0 PASS
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+002a 1 1 PASS
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+002a 1 2 PASS
+PCI 168c:002a SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002a 2 0 PASS
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+002a 2 1 PASS
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+002a 2 2 PASS
+PCI 168c:002b SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002b 2 0 PASS
+PCI 168c:002c SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002c 2 0 PASS
+PCI 168c:002d SREV 180.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002d 1 0 PASS
+PCI 168c:002d SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002d 2 0 PASS
+PCI 168c:002d SREV 180.3, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002d 3 0 PASS
+PCI 168c:002e SREV 180.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002e 1 0 PASS
+PCI 168c:002e SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002e 2 0 PASS
+PCI 168c:002e SREV 180.3, legacy attach/reset/RX/TX/stop/sleep/passive passed
+002e 3 0 PASS
+PCI 168c:0030 SREV 1c0.2, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0030 2 0 PASS
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0030 2 1 PASS
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0030 2 2 PASS
+PCI 168c:0030 SREV 1c0.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0030 3 0 PASS
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0030 3 1 PASS
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0030 3 2 PASS
+PCI 168c:0032 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0032 1 0 PASS
+PCI 168c:0033 SREV 1c0.4, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0033 4 0 PASS
+PCI 168c:0033 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0033 4 1 PASS
+PCI 168c:0033 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0033 4 2 PASS
+PCI 168c:0034 SREV 280.2, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0034 2 0 PASS
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0034 2 1 PASS
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0034 2 2 PASS
+PCI 168c:0034 SREV 280.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0034 3 0 PASS
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0034 3 1 PASS
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+0034 3 2 PASS
+PCI 168c:0036 SREV 2c0.0, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0036 0 0 PASS
+PCI 168c:0036 SREV 2c0.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0036 1 0 PASS
+PCI 168c:0036 SREV 2c0.2, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0036 2 0 PASS
+PCI 168c:0037 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+0037 1 0 PASS

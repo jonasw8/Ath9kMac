@@ -1,0 +1,173 @@
+{
+  "versao": "1.0.0",
+  "build": 138,
+  "app": "0.1.36",
+  "base": "1.0.0b8",
+  "referencia_linux": "v6.19-rc8-185-g2687c848e578",
+  "pci_ids": [
+    "168c:0023",
+    "168c:0024",
+    "168c:0027",
+    "168c:0029",
+    "168c:002a",
+    "168c:002b",
+    "168c:002c",
+    "168c:002d",
+    "168c:002e",
+    "168c:0030",
+    "168c:0032",
+    "168c:0033",
+    "168c:0034",
+    "168c:0036",
+    "168c:0037"
+  ],
+  "combinacoes_revisao_banda": 64,
+  "subsistemas_OEM": 136,
+  "cabecalhos_ini": 17,
+  "valores_ini": 51477,
+  "casos_novos": 207,
+  "ids_matriz_nova": 13,
+  "divergencias_com_a_b8": {
+    "perfil_ht_sem_ht": 39,
+    "sgi40_sem_ht40_adicional": 68
+  },
+  "divergencias_restantes_na_matriz": 0,
+  "casos_adaptador_b7": 594,
+  "sequencias_rx": 96,
+  "casos_adaptador_b8": 732,
+  "casos_ar9287_pci": 32,
+  "casos_ar9287_pcie": 32,
+  "eventos_aceitos": 456,
+  "reassociacoes_recusadas": 456,
+  "comparacoes_ht": 14592,
+  "dados": {
+    "radio.csv": {
+      "linhas": 732,
+      "sha256": "376112cd6aec7c669866144a956d9eca8643a8f09ece5124e4f8697798d5537f"
+    },
+    "HT.csv": {
+      "linhas": 14592,
+      "sha256": "0547bc7243a8831123aa81a51f3ecba09c4ea9a04b4231698db10787f1e510ff"
+    },
+    "eventos.csv": {
+      "linhas": 456,
+      "sha256": "da58786e1b716424a22b4d8868baef457979bcc0d024760a08faa30b57d3079d"
+    },
+    "bandas.csv": {
+      "linhas": 207,
+      "sha256": "6f3324a28e8019347adcff191589b4b7e66c7a058989140230d03106a87f5ac7"
+    },
+    "bandas-b8.csv": {
+      "linhas": 207,
+      "sha256": "e84de250bb69a5465b93d2d8db2f8df521647280f207d26b0239e944cf009f83"
+    },
+    "ini.csv": {
+      "linhas": 17,
+      "sha256": "6aca6890dcc889100ec1b68a39c047258753d5525b8b790ba2bd4eab3917697d"
+    },
+    "placas.csv": {
+      "linhas": 15,
+      "sha256": "857ebb3c60d70167160dc53da488abafdf29f1a16891e798918f3768f08b6a1d"
+    },
+    "oem.csv": {
+      "linhas": 136,
+      "sha256": "a8656d7550460d962d96e8aeb2fbfb0f291736d261fd44209e6c4bdd4fe2c75c"
+    }
+  },
+  "observacoes": [
+    "Rádio, registros, DMA, IOKit e relógio simulados. Tráfego IP pós-evento sintético. Não houve execução da kext no macOS.",
+    "O log completo do host é da primeira rodada da 1.0.0. Após ajustar os dois campos do catálogo, repetimos os testes do host até a etapa final e executamos essa etapa separadamente. Os resultados coincidiram. O log familias corresponde à execução final separada.",
+    "A matriz bandas-b8.csv usa a estação original da b8 com as novas entradas de teste. Os bits incorretos foram registrados para comparação. Na 1.0.0, o modo --stable exige que os bits coincidam com o perfil da placa.",
+    "As matrizes de rádio e eventos abrangem os dois IDs da AR9287 pelo HAL compartilhado. As matrizes de bandas isolam os outros 13 IDs.",
+    "As opções OEM explícitas foram conferidas como dados. A validação em bancada de cada subsistema permanece pendente.",
+    "ASan e UBSan nas famílias, com detecção de vazamentos desligada para a simulação.",
+    "Compilação nativa, carga, reversão, repouso real, desempenho e medições de RF pendentes na 1.0.0."
+  ],
+  "data": "2026-12-30",
+  "host": "Linux x86_64",
+  "python": "3.12.16",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "xcode": false,
+  "macos": false,
+  "hardware_fisico": false,
+  "testes": [
+    {
+      "comando": "ulimit -s 32768 && sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0/host.log",
+      "sha256": "72a1fb1b12a41418877e6191392395483d645691ef885c5313a0c88081f06298"
+    },
+    {
+      "comando": "ulimit -s 32768 && sh scripts/run-family-tests.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0/familias.log",
+      "sha256": "6811a05ed7cf6e57e25114c868dbbc1aa42f71e6356fac1c084acc7d8cb08700"
+    },
+    {
+      "comando": "sh scripts/check-macos-adapter-syntax.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0/sintaxe.log",
+      "sha256": "1269950efee71d626597505c4f7b207adc99de8d0cf909f99235646ca3742621"
+    },
+    {
+      "comando": "sh scripts/check-revisions.sh",
+      "saida": 0,
+      "log": "validacao-1.0.0/revisoes.log",
+      "sha256": "e9cb455e7f34b20dbd17a5499ba705ac2f7dc42d890b0017fd484596443706e8"
+    },
+    {
+      "comando": "ulimit -s 32768 && ASAN_OPTIONS=detect_leaks=0 UBSAN_OPTIONS=halt_on_error=1 sh scripts/run-family-tests.sh --sanitize",
+      "saida": 0,
+      "log": "validacao-1.0.0/asan-ubsan.log",
+      "sha256": "6811a05ed7cf6e57e25114c868dbbc1aa42f71e6356fac1c084acc7d8cb08700"
+    },
+    {
+      "comando": "python3 tests/test_physical_checks.py",
+      "saida": 0,
+      "log": "validacao-1.0.0/simulacao-monitor.log",
+      "sha256": "17fc4af135f1c0bbf786a572fce09505b58cc857c091d888efdd71153f71eadb"
+    },
+    {
+      "comando": "python3 scripts/compare-linux-ht.py RAIZ_LINUX SAIDA",
+      "saida": 0,
+      "log": "validacao-1.0.0/comparacao-ht.log",
+      "sha256": "ca7a38856e5f9f596e0958278b93f4bdccc796883bb6cce6a2be032ab06bfd3b"
+    },
+    {
+      "comando": "python3 scripts/compare-linux-boards.py RAIZ_LINUX SAIDA",
+      "saida": 0,
+      "log": "validacao-1.0.0/comparacao-placas.log",
+      "sha256": "314e41c3ec430ca49d59ea5a9c2e60f75b1364ec627ba7a0e279e6d881c8f224"
+    },
+    {
+      "comando": "python3 tests/test_eventos_adapter.py radio.csv eventos.csv",
+      "saida": 0,
+      "log": "validacao-1.0.0/eventos.log",
+      "sha256": "258bab6f01e50125abe04706000f24b3f5608d6ab0def5996b628c66aa2f7516"
+    },
+    {
+      "comando": "sh ensaios/regioes.sh (do pacote da auditoria b7)",
+      "saida": 0,
+      "log": "validacao-1.0.0/regioes.log",
+      "sha256": "487e9c9cdfdcd5f0a5a529c3ea68397a0fbafa089f8d2813744648ddfa605532"
+    },
+    {
+      "comando": "sh scripts/build-pair.sh --check",
+      "saida": 0,
+      "log": "validacao-1.0.0/par.log",
+      "sha256": "da5beb67b0e7dc9b43432e0827917c3ef5770d272bab56d2d949274125918ab0"
+    },
+    {
+      "comando": "sh scripts/run-host-tests.sh (na raiz do Ath9k Connectivity 0.1.36)",
+      "saida": 0,
+      "log": "validacao-1.0.0/aplicativo.log",
+      "sha256": "8e50688053e0e9381a05505258dfe6fcc3e2b29285f1b4f9e31f95e327228e02"
+    },
+    {
+      "comando": "Comparação independente dos arquivos bandas-b8.csv e bandas.csv e da igualdade de radio.csv, eventos.csv e opções do Info.plist com a b8",
+      "saida": 0,
+      "log": "validacao-1.0.0/regressao.log",
+      "sha256": "09646643b525a68d4ab4006e6ec07898d880f8f2df6a7d4e3ef384a781b0d827"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": "0.1.23",
+  "driver_build": 123,
+  "target": "x86_64",
+  "xcode": "26.3",
+  "sdk": "26.2",
+  "configuration": "Release",
+  "signed": false,
+  "executable_sha256": "6732a1f0d9dca935da2cd9d319c0f7ccf8a256305126d3a13c92b2f8ced68e76",
+  "build": "passed",
+  "validate-kext": "passed",
+  "host": "passed",
+  "physical-checks-synthetic": "passed",
+  "family": "passed",
+  "family_ubsan": "passed",
+  "on_device": "not tested",
+  "adaptive_legacy": {
+    "ids": [
+      "0023",
+      "0024",
+      "0027",
+      "0029",
+      "002a",
+      "002b"
+    ],
+    "dma": [
+      "direct",
+      "indirect"
+    ],
+    "cases_per_id_per_dma": [
+      "healthy full window",
+      "last tail DONE only",
+      "single stall followed by linked stall and cooldown limit",
+      "invalid second status",
+      "first completed but second missing"
+    ],
+    "passed": 60
+  },
+  "baseline_comparisons": {
+    "reference": "0.1.22",
+    "matching": 58,
+    "scenarios": "64-frame window with selective retry on 14 HT IDs and repeated single frame stalls with WPA2 on 15 IDs, direct and indirect DMA"
+  },
+  "simulated_checks": [
+    "Legacy DMA diagnostic allowlist, missing kext and RX invalid counter checks passed",
+    "AR9287: final NF refresh, verified stop, delayed retry with live RX, cancellation and chain masks passed",
+    "AR9287: deferred IQ, live target beacon, WPA2, protected RX/TX, late completion, verified stop, failed stop, invalid IQ and fresh reset passed",
+    "AR9287: scan, WPA2 HT20, 1194 simulated beacons and a new connection passed on PCI and PCIe",
+    "AR9287: RX before IQ, 5 NF samples, HT40 ADC DC, bounded retry and safe failure passed",
+    "Legacy adaptive TX: six IDs, direct/indirect DMA, linked tails, invalid snapshot, WPA2, bounded recovery and healthy pairs passed",
+    "AR9287: serialized A-MPDU, busy TXE, stall capture, WPA2 reauthentication, single MPDUs, bounded STBC fallback and manual reconnect passed",
+    "64-frame TX BA window: two 32-MPDU aggregates, separate BA feedback and selective retry passed"
+  ]
+}

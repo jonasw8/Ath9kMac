@@ -1,0 +1,72 @@
+Ath9kMac: chip catalog and family dispatch tests passed
+Ath9kMac: bounds-checked MMIO and SREV decoder tests passed
+Ath9kMac: AR9002 RTC/PLL read-only preflight tests passed
+Ath9kMac: AR9002 experimental RTC power-on tests passed
+Ath9kMac: AR9002 experimental warm MAC reset tests passed
+Ath9kMac: AR9287 2.4 GHz experimental PLL/derived-clock tests passed
+Ath9kMac: AR9287 PHY mode table and read-only probe tests passed
+Ath9kMac: AR9287 complete common/RX/TX/CCK INI tables and preflight tests passed
+Ath9kMac: AR9287 guarded single-register PHY select write/restore tests passed
+Ath9kMac: AR9287 guarded ADDAC selector transition/restore tests passed
+Ath9kMac: AR9287 guarded three-/six-/nine-register HT20 mode write/restore tests passed
+Ath9kMac: AR9287 guarded 2x2 RX/CAL/TX chainmask write/restore tests passed
+Ath9kMac: AR9287 714-row 2G/HT20 INI plan and host-only rollback tests passed
+Ath9kMac: AR9287 read-only channel and synthesizer plan tests passed
+Ath9kMac: AR9287 EEPROM RF/board-data readiness audit tests passed
+Ath9kMac: AR9287 20-stage/714-row write-free PHY bringup preview tests passed
+Ath9kMac: gated 714-row INI/2x2/synth transaction and recovery tests passed
+Ath9kMac: bounds-checked passive beacon parser tests passed
+Ath9kMac: AR9287 EEPROM parser and controller-status tests passed
+Ath9kMac: Linux reset/PHY/RF/RX parity gates passed
+Ath9kMac: Linux AR9287 override_ini/channel_regs portable values passed
+Ath9kMac: fail-closed hardware lifecycle and AR9002 legacy RX descriptor/ring safety tests passed
+Ath9kMac: AR9287 EEPROM digital board-value planner (read-only) tests passed
+Ath9kMac: AR9002 legacy descriptor/status/beacon decoder tests passed
+Ath9kMac: AR9287 OLC digital/analog-step planning tests passed
+Ath9kMac: RX pre/post-power poison-pattern and MMIO validity tests passed
+Ath9kMac: AR9287 AGC/PA/NF/IQ calibration planning and timeout gates passed
+Ath9kMac: physical RX DMA/IRQ/stop prerequisite gates passed
+Ath9kMac: test_ar9287_operational_stages passed
+Ath9kMac: test_ar9002_agc_executor passed
+Ath9kMac: test_ar9287_board_executor passed
+Ath9kMac: AR9287 analog EEPROM/RF2G3/OLC host-only model passed
+Ath9kMac: one-shot INI/PHY/AGC/NF/IQ mock and PHY-off safety tests passed
+Ath9kMac: AR9002 AGC/NF-start/IQ-calibration model, timeout and data guards passed
+Ath9kMac: asynchronous NF bootstrap / IQ pending, success, timeout and cancel tests passed
+Linux reference: 329 RF/FIFO cases and 260 power/OLPC/temperature cases matched.
+AR9287 RX engine: 104 startup and 104 restart failure points, polling resume and stop guards passed
+Actual macOS RX adapter model: IRQ order/storm fallback, paced IQ, 1024 beacons, error/rate diagnostics, MSI BME and safe teardown passed
+Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed
+Station: auth/association/retry/link loss, exact Ethernet roundtrip, duplicate/security/length guards; TX legacy descriptor ABI passed
+Ath9kMac: test_station passed
+RX: fragment identity/timeout/consecutive PN and complete A-MSDU validation, malformed tail and LLC reinterpretation guards passed
+Ath9kMac: test_rx_data passed
+Linux original ar9002_set_txdesc: 2880 complete descriptor images matched
+Ath9kMac: test_ar9002_tx_linux passed
+Linux original ar9002_set_txdesc: 3960 complete four-rate descriptor images and all final-series indices matched; malformed fallback rejected
+Ath9kMac: test_ar9002_multirate_linux passed
+Legacy rate control: peer-only 1-54 Mbps, 7-attempt bounded fallback, good-link promotion, interference fallback/recovery, CCK/OFDM-only BSS and invalid completion guards passed
+Ath9kMac: test_legacy_rate_control passed
+TX queue stop: physical TXE=0/pending=1 signature, Linux quiet masks/restore, bounded timeout, stale-ownership/poison guards and 53 injected transport faults passed
+Ath9kMac: test_ar9002_tx_stop passed
+ANI: 90 Linux level combinations, firstep/spur/weak controls, old-family thresholds, listen time and freeze cleanup passed
+Ath9kMac: test_ar9002_ani passed
+Periodic NF: nonblocking load survives 1 ms/250 ms/30 s delays; no maxCCA=-50 until NF clears, late completion/start-no-update, duplicate start, poison/write/time guards passed
+Ath9kMac: test_ar9002_periodic_nf passed
+CCMP: IEEE 802.11i full MPDU and RFC3610 independent vectors, data sizes, tamper, replay, failed-MIC PN, key reinstall and PN exhaustion passed
+Ath9kMac: test_ccmp passed
+Ath9kMac: test_wpa2 passed
+Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed
+Ath9kMac: test_macos_station_adapter passed
+Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed
+Ath9kMac: test_macos_wpa2_adapter passed
+Actual multirate adapter: CCMP data promotes to 54 Mbps, falls back at 12 Mbps and recovers; final-series ACK/retries, FIFO isolation, typed queue errors, byte samples, stable RX and one-rate opt-out passed
+Ath9kMac: test_macos_multirate_adapter passed
+Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed
+Ath9kMac: test_macos_dma_recovery passed
+Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed
+Ath9kMac: test_macos_rx_overrun passed
+Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed
+Ath9kMac: test_macos_streaming_rx passed
+Station configuration: PMK published vector, security mode, conflict flags and input bounds passed
+Interface parser: native BSD Name, legacy spelling, exact enX and absent-name cases passed

@@ -1,0 +1,11 @@
+{
+  "units": [
+    "Ath9kPCIPassiveRX",
+    "Ath9kPCIDiagnostics",
+    "Ath9kPCITX",
+    "Ath9kPCIStation",
+    "Ath9kPCIRecovery"
+  ],
+  "result": "passed",
+  "scope": "GCC ELF relocatable link; verifies independent translation units and ODR, not Xcode Mach-O or kernel exports"
+}

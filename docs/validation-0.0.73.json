@@ -1,0 +1,21 @@
+{
+  "version": "0.0.73",
+  "build": 73,
+  "compatible_app": "Connectivity 0.1.6 unchanged",
+  "cpp_host_executables": 106,
+  "python_tests": 5,
+  "host_result": "passed",
+  "final_external_scan_regression": "passed",
+  "sanitizers": {
+    "executables": 6,
+    "result": "passed",
+    "leaks": "not checked with incomplete IOKit model"
+  },
+  "adapter_syntax_shim_units": 14,
+  "syntax_result": "passed",
+  "shared_abi": "unchanged",
+  "project_source_list": "unchanged",
+  "shell_python_plist_syntax": "passed",
+  "baseline_0_0_72_scan": "External scan completion: serial=1 idle=0 event=0 ScanDone=0 retained=0",
+  "native_SDK_Xcode_kmutil_RF": "not tested"
+}

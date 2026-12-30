@@ -1,0 +1,41 @@
+{
+  "source_units": [
+    "Ath9kMac/macOS/Ath9kPCIStationPower.cpp",
+    "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+    "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+    "Ath9kMac/macOS/Ath9kUserClient.cpp",
+    "Ath9kMac/macOS/Ath9kPCIControl.cpp",
+    "Ath9kMac/macOS/Ath9kPCIDevicePower.cpp",
+    "Ath9kMac/macOS/Ath9kPCITX.cpp",
+    "Ath9kMac/macOS/Ath9kPCIStation.cpp",
+    "Ath9kMac/macOS/Ath9kPCIRecovery.cpp",
+    "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp",
+    "Ath9kMac/Hardware/80211/TinyAES/aes.c",
+    "Ath9kMac/macOS/Ath9kEthernetController.cpp",
+    "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp",
+    "Ath9kMac/Ath9kMac.c",
+    "Ath9kMac/Core/ChipCatalog.cpp",
+    "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp",
+    "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp",
+    "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp",
+    "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp",
+    "Ath9kMac/Hardware/FamilyOps.cpp",
+    "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp",
+    "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp",
+    "Ath9kMac/macOS/Ath9kPCIPower.cpp",
+    "Ath9kMac/macOS/Ath9kPCIAdvanced.cpp",
+    "Ath9kMac/macOS/Ath9kPCIBackground.cpp"
+  ],
+  "source_count": 26,
+  "target_configurations": [
+    "Debug",
+    "Release"
+  ],
+  "version": "0.0.70",
+  "current_project_version": 70,
+  "blank_credentials": true,
+  "experiments_disabled": true,
+  "shell_scripts_parsed": 11,
+  "python_files_parsed": 10
+}

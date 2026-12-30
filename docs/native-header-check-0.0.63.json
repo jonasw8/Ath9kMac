@@ -1,0 +1,94 @@
+[
+  {
+    "file": "Ath9kMac/Ath9kMac.c",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Core/ChipCatalog.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/80211/TinyAES/aes.c",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/Hardware/FamilyOps.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kEthernetController.cpp",
+    "diagnostics": [],
+    "bsd_c_imports": {
+      "mbuf_pkthdr_len": "_mbuf_pkthdr_len",
+      "mbuf_copydata": "_mbuf_copydata",
+      "mbuf_copyback": "_mbuf_copyback",
+      "ifnet_reference": "_ifnet_reference",
+      "mbuf_next": "_mbuf_next",
+      "mbuf_setlen": "_mbuf_setlen",
+      "mbuf_len": "_mbuf_len",
+      "mbuf_pkthdr_setlen": "_mbuf_pkthdr_setlen",
+      "mbuf_data": "_mbuf_data",
+      "mbuf_pkthdr_setrcvif": "_mbuf_pkthdr_setrcvif",
+      "ifnet_release": "_ifnet_release",
+      "bpf_tap_in": "_bpf_tap_in",
+      "mbuf_pkthdr_setheader": "_mbuf_pkthdr_setheader",
+      "mbuf_setdata": "_mbuf_setdata",
+      "mbuf_setnextpkt": "_mbuf_setnextpkt",
+      "ifnet_input": "_ifnet_input",
+      "ifnet_stat": "_ifnet_stat",
+      "ifnet_index": "_ifnet_index"
+    }
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIPower.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIRecovery.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCIStation.cpp",
+    "diagnostics": []
+  },
+  {
+    "file": "Ath9kMac/macOS/Ath9kPCITX.cpp",
+    "diagnostics": []
+  }
+]

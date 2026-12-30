@@ -1,0 +1,36 @@
+{
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "environment": "Linux + declaration shims; NOT AppleClang or native kernel",
+  "flags": {
+    "debug": "-O0 -fno-exceptions -fno-rtti -fstack-usage",
+    "release": "-Os -fno-exceptions -fno-rtti -fstack-usage"
+  },
+  "measurement": "per-function compiler estimate; not total call-chain usage",
+  "workspace": "heap allocated via IOMalloc before hardware write lease",
+  "records": [
+    {
+      "mode": "debug",
+      "function": "Ath9kMac/macOS/../Hardware/Families/AR9002/AR9287IntegratedINI.hpp:265:15:Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::run(const Bus&, const Preconditions&, const Ath9k::AR9287Calibration::Decoded&, Report&, Workspace&)",
+      "bytes": 864,
+      "kind": "static"
+    },
+    {
+      "mode": "debug",
+      "function": "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp:121:6:void Ath9kPCIDevice::runIntegratedINI(const Ath9k::SiliconRevision&)",
+      "bytes": 752,
+      "kind": "dynamic,bounded"
+    },
+    {
+      "mode": "release",
+      "function": "Ath9kMac/macOS/../Hardware/Families/AR9002/AR9287IntegratedINI.hpp:265:15:Ath9k::AR9287IntegratedINI::Result Ath9k::AR9287IntegratedINI::run(const Bus&, const Preconditions&, const Ath9k::AR9287Calibration::Decoded&, Report&, Workspace&)",
+      "bytes": 624,
+      "kind": "static"
+    },
+    {
+      "mode": "release",
+      "function": "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp:121:6:void Ath9kPCIDevice::runIntegratedINI(const Ath9k::SiliconRevision&)",
+      "bytes": 704,
+      "kind": "static"
+    }
+  ]
+}

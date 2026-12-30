@@ -1,0 +1,11 @@
+{
+  "commit": "9d66f26fefacebfeed15de31c1123451a17ff119",
+  "files": {
+    "xmit.c": "72de560d44c97c6ceb7231e4c9b36f6fc0e23ba0a1a9ce9f609bc7a3519900fa",
+    "ar9002_mac.c": "dbc3e33788d7a3630489bde3467f7a8cd77fc1e89b34ef78271dfbad3ea0fcb1",
+    "mac.h": "10025cb48d6443f8c21a841326742562b6394a6df820c1499a5370f059ed9cd9"
+  },
+  "policy": "Only a Block ACK authorizes interpreting its TID. A BA for a different TID cannot acknowledge local subframes. Preserve DMA completion/idle proof and bounded same-ciphertext retries.",
+  "local_profile": "AR9287, TX data TID0 only",
+  "physical_validation": "0.0.63 pending"
+}

@@ -1,0 +1,55 @@
+{
+  "version": "0.0.54",
+  "asan": "passed",
+  "ubsan": "passed",
+  "leaks": "not checked: incomplete IOKit mock refcounts",
+  "flags": [
+    "-O1",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-fno-pie"
+  ],
+  "tests": [
+    {
+      "test": "test_ar9002_periodic_nf",
+      "result": "passed",
+      "output": "Periodic NF: nonblocking load survives 1 ms/250 ms/30 s delays; no maxCCA=-50 until NF clears, late completion/start-no-update, duplicate start, poison/write/time guards passed"
+    },
+    {
+      "test": "test_macos_streaming_rx",
+      "result": "passed",
+      "output": "Actual streaming RX: coherent and bounced DMA, independent null-tail producer/prefetch ownership, 2 x ten-minute simulations/58,800 CCMP Ethernet frames, delayed live NF with pending TX, zero bank stops/resets/link drops, 8 DMA fault quarantines and 6 pre-write lease guards passed"
+    },
+    {
+      "test": "test_macos_continuous_rx_adapter",
+      "result": "passed",
+      "output": "Continuous actual-adapter model: 10-minute traffic simulation plus 20-minute IQ boundary, 24 bank reuses, 2 IQ completions, periodic NF, retry, fallback and injected stop/rearm failures passed"
+    },
+    {
+      "test": "test_macos_passive_rx_adapter",
+      "result": "passed",
+      "output": "Actual macOS RX adapter model: IRQ order/storm fallback, paced IQ, 1024 beacons, error/rate diagnostics, MSI BME and safe teardown passed"
+    },
+    {
+      "test": "test_macos_station_adapter",
+      "result": "passed",
+      "output": "Actual macOS station adapter: dual DMA mapping, IQ/power TX gates, auth/assoc, link, Ethernet queue, coordinated NF pause, down/up and cleanup passed"
+    },
+    {
+      "test": "test_macos_wpa2_adapter",
+      "result": "passed",
+      "output": "Actual WPA2 adapter: port held until M4 ACK, M2/M4 race, cached M3 retry, encrypted data, plaintext/replay rejection, nonce counters and key wiping passed"
+    },
+    {
+      "test": "test_macos_dma_recovery",
+      "result": "passed",
+      "output": "Actual DMA recovery: live NF with in-flight TX, exact 0x1c0, verified reset/deferred INI/new generation/restart, sleep during recovery, 8 unsafe cases retain BOTH mappings passed"
+    },
+    {
+      "test": "test_macos_rx_overrun",
+      "result": "passed",
+      "output": "Actual adapter: 12 full-bank RXORN+EOL/TX-pending bursts preserve WPA2/link/PN and mappings, early recycle, verified TX-stall reset/restart and 7 quarantine cases passed"
+    }
+  ]
+}

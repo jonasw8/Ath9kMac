@@ -1,0 +1,7 @@
+us 1 256 iguais 256 menor 0 maior 0
+us 2 256 iguais 256 menor 0 maior 0
+us 3 256 iguais 256 menor 0 maior 0
+delim 1 4608 iguais 4608 menor 0 maior 0
+delim 2 4608 iguais 4608 menor 0 maior 0
+delim 3 4608 iguais 4608 menor 0 maior 0
+b8: all 14592 duration and delimiter comparisons matched Linux

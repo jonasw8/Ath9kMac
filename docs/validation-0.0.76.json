@@ -1,0 +1,241 @@
+{
+  "version": "0.0.76",
+  "build": 76,
+  "paired_app": "0.1.12",
+  "linux_reference_commit": "d0f871bfb831705d9f55479f5b2b40f636ea7b16",
+  "control": {
+    "basic": 1,
+    "advanced": 4,
+    "advanced_selector": 7,
+    "shared_sha256": {
+      "Ath9kControlABI.h": "ede04d2869ece17dcd107decd92c02108530e3aa5d13dc52f5d671b8a5e9dca0",
+      "Ath9kAdvancedABI.h": "999dca756cbbc58fd19e4367f2209086d9a50c5a1353cb2eb20bee6dd26d9b2e",
+      "Ath9kHTCapabilities.h": "fe0c6a32b538044554e15ef54f6a1ae388e0caa5e2d6cda64208ad945f0eef2a"
+    }
+  },
+  "host": {
+    "platform": "Linux x86_64",
+    "compiler": "14.2.0",
+    "commands": [
+      "sh scripts/run-host-tests.sh",
+      "sh scripts/check-macos-adapter-syntax.sh",
+      "sh scripts/run-family-tests.sh"
+    ],
+    "cpp_test_files": 112,
+    "hal_test_runs": [
+      {
+        "pci": "168c:0023",
+        "srev": "d.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:0024",
+        "srev": "c.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:0027",
+        "srev": "40.1",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:0029",
+        "srev": "80.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:002a",
+        "srev": "80.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:002b",
+        "srev": "c0.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:002c",
+        "srev": "c0.2",
+        "dma": "legacy"
+      },
+      {
+        "pci": "168c:0030",
+        "srev": "1c0.3",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0032",
+        "srev": "240.1",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0033",
+        "srev": "1c0.4",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0034",
+        "srev": "280.3",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0036",
+        "srev": "2c0.2",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0037",
+        "srev": "240.1",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0036",
+        "srev": "2c0.0",
+        "dma": "EDMA"
+      },
+      {
+        "pci": "168c:0036",
+        "srev": "2c0.1",
+        "dma": "EDMA"
+      }
+    ],
+    "new_adapter_test": {
+      "pci_ids": [
+        "168c:002b",
+        "168c:0032",
+        "168c:0036"
+      ],
+      "coverage": [
+        "attach",
+        "foreground passive scan",
+        "open and WPA2 association",
+        "M4 ACK authorization",
+        "encrypted RX/TX",
+        "replay rejection",
+        "deauthentication",
+        "resume and reconnect",
+        "DMA quarantine"
+      ]
+    }
+  },
+  "sanitizers": {
+    "address": true,
+    "undefined_behavior": true,
+    "leak_detection": false,
+    "reproduce": "ASAN_OPTIONS=detect_leaks=0 UBSAN_OPTIONS=halt_on_error=1 sh scripts/run-family-tests.sh --sanitize"
+  },
+  "kernel_headers": {
+    "tool": "libclang 19 x86_64-apple-darwin -mkernel with MacKernelSDK headers",
+    "errors": 0,
+    "units": [
+      "Ath9kMac/Ath9kMac.c",
+      "Ath9kMac/Core/ChipCatalog.cpp",
+      "Ath9kMac/Hardware/80211/TinyAES/aes.c",
+      "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp",
+      "Ath9kMac/Hardware/FamilyOps.cpp",
+      "Ath9kMac/Hardware/LinuxHAL/LinuxCompat.c",
+      "Ath9kMac/Hardware/LinuxHAL/StationHAL.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ani.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar5008_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_mac.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_eeprom.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mac.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_rtt.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_4k.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_9287.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_def.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/mac.c",
+      "Ath9kMac/macOS/Ath9kEthernetController.cpp",
+      "Ath9kMac/macOS/Ath9kPCIAdvanced.cpp",
+      "Ath9kMac/macOS/Ath9kPCIBackground.cpp",
+      "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+      "Ath9kMac/macOS/Ath9kPCIControl.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDevicePower.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp",
+      "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp",
+      "Ath9kMac/macOS/Ath9kPCIFamilies.cpp",
+      "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp",
+      "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+      "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp",
+      "Ath9kMac/macOS/Ath9kPCIPower.cpp",
+      "Ath9kMac/macOS/Ath9kPCIProbe.cpp",
+      "Ath9kMac/macOS/Ath9kPCIRecovery.cpp",
+      "Ath9kMac/macOS/Ath9kPCIStation.cpp",
+      "Ath9kMac/macOS/Ath9kPCIStationPower.cpp",
+      "Ath9kMac/macOS/Ath9kPCITX.cpp",
+      "Ath9kMac/macOS/Ath9kUserClient.cpp"
+    ]
+  },
+  "xcode_structure": {
+    "version": "0.0.76",
+    "build": "76",
+    "target_units": 49,
+    "source_files": [
+      "Ath9kMac/Ath9kMac.c",
+      "Ath9kMac/Core/ChipCatalog.cpp",
+      "Ath9kMac/Hardware/80211/TinyAES/aes.c",
+      "Ath9kMac/Hardware/Families/AR5008/AR5008Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9002/AR9002Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9003/AR9003Ops.cpp",
+      "Ath9kMac/Hardware/Families/AR9004/AR9004Ops.cpp",
+      "Ath9kMac/Hardware/FamilyOps.cpp",
+      "Ath9kMac/Hardware/LinuxHAL/LinuxCompat.c",
+      "Ath9kMac/Hardware/LinuxHAL/StationHAL.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ani.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar5008_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_mac.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9002_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_eeprom.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_mac.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_phy.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/ar9003_rtt.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/calib.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_4k.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_9287.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/eeprom_def.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/hw.c",
+      "Ath9kMac/Hardware/LinuxHAL/ath9k/mac.c",
+      "Ath9kMac/macOS/Ath9kEthernetController.cpp",
+      "Ath9kMac/macOS/Ath9kPCIAdvanced.cpp",
+      "Ath9kMac/macOS/Ath9kPCIBackground.cpp",
+      "Ath9kMac/macOS/Ath9kPCIBringup.cpp",
+      "Ath9kMac/macOS/Ath9kPCIControl.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDevice.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDevicePower.cpp",
+      "Ath9kMac/macOS/Ath9kPCIDiagnostics.cpp",
+      "Ath9kMac/macOS/Ath9kPCIEEPROM.cpp",
+      "Ath9kMac/macOS/Ath9kPCIFamilies.cpp",
+      "Ath9kMac/macOS/Ath9kPCIIntegratedINI.cpp",
+      "Ath9kMac/macOS/Ath9kPCILegacyDiagnostics.cpp",
+      "Ath9kMac/macOS/Ath9kPCIPassiveRX.cpp",
+      "Ath9kMac/macOS/Ath9kPCIPower.cpp",
+      "Ath9kMac/macOS/Ath9kPCIProbe.cpp",
+      "Ath9kMac/macOS/Ath9kPCIRecovery.cpp",
+      "Ath9kMac/macOS/Ath9kPCIStation.cpp",
+      "Ath9kMac/macOS/Ath9kPCIStationPower.cpp",
+      "Ath9kMac/macOS/Ath9kPCITX.cpp",
+      "Ath9kMac/macOS/Ath9kUserClient.cpp"
+    ]
+  },
+  "native_xcode_build": false,
+  "physical_hardware": false,
+  "test_scope": "Station 2.4 GHz, legacy modes for the additional PCI families"
+}

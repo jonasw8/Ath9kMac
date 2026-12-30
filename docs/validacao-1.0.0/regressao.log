@@ -1,0 +1,8 @@
+Comparação de 207 casos em 13 IDs com a b8
+Perfil HT removido em 39 casos sem HT. SGI40 removido em mais 68 casos com largura máxima de 20 MHz.
+100 casos com HT40 em pelo menos uma banda mantiveram os dois indicadores. 0 divergências no resultado final.
+Reconexão WPA2, largura e plano de canais conferidos nos 207 cenários.
+radio.csv idêntico à b8, SHA-256 376112cd6aec7c669866144a956d9eca8643a8f09ece5124e4f8697798d5537f
+eventos.csv idêntico à b8, SHA-256 da58786e1b716424a22b4d8868baef457979bcc0d024760a08faa30b57d3079d
+AR9287 com 32 casos PCI e 32 PCIe incluídos na regressão.
+Info.plist idêntico após normalizar os campos de versão.

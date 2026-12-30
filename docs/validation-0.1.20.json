@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-26",
+  "release": "0.1.20",
+  "build": 120,
+  "source": "Ath9kMac-0.1.19.zip",
+  "source_sha256": "c5d2ff615346e35527aa9ddcf840c1e354a0d324d86074e7d25517815b24fe44",
+  "target": "macOS Intel x86_64",
+  "host": "Linux",
+  "physical_hardware": false,
+  "macOS_SDK": false,
+  "baseline": {
+    "simulation": "168c:002e, 2412 MHz, HT20. Model holds DO_CAL if the trigger is issued with ENABLE_NF clear. Deliberate injected dependency, not evidence of hardware causality.",
+    "before": {
+      "version": "0.1.19",
+      "result": "family-9287-calibration-iq",
+      "triggers": 2,
+      "timing4": "0x0491A000",
+      "agc_at_trigger": "0x00040D20"
+    },
+    "after": {
+      "version": "0.1.20",
+      "result": "IQ accepted, first authentication TX observed and completed",
+      "triggers": 1,
+      "timing4": "0x0490A800",
+      "agc_at_trigger": "0x00048D20"
+    },
+    "confirmed_on_reported_hardware": false
+  },
+  "checks": {
+    "sh scripts/run-host-tests.sh": "passed",
+    "python3 tests/test_build_macos.py": "passed using simulated Xcode and plist commands. Isolated dedicated variant, source untouched, mismatching variant and stale product rejected.",
+    "python3 tests/test_physical_checks.py": "passed with synthetic IORegistry, routing and HTTPS. Reject missing final NF refresh, pending IQ, invalid RX counters and wrong route. Verify the calibration allowlist.",
+    "sh scripts/check-macos-adapter-syntax.sh": "passed with declaration shims",
+    "clang_syntax_darwin_target_units_with_shims": {
+      "cpp": 20,
+      "c": 2,
+      "scope": "20 macOS C++ units, StationHAL.c, ar9002_calib.c, x86_64-apple-darwin with stub declarations. No Apple SDK, linking or execution."
+    },
+    "sh scripts/run-family-tests.sh --sanitize": "passed, GCC with AddressSanitizer and UndefinedBehaviorSanitizer, leak detection disabled for IOKit simulation",
+    "simulated_pci_ids": [
+      "168c:0023",
+      "168c:0024",
+      "168c:0027",
+      "168c:0029",
+      "168c:002a",
+      "168c:002b",
+      "168c:002c",
+      "168c:002d",
+      "168c:002e",
+      "168c:0030",
+      "168c:0032",
+      "168c:0033",
+      "168c:0034",
+      "168c:0036",
+      "168c:0037"
+    ],
+    "AR9287_simulated": {
+      "ids": [
+        "168c:002d",
+        "168c:002e"
+      ],
+      "cases": [
+        "final NF rearm with ENABLE_NF, RX/CAL mask checks, stopped trigger, five second delay and fresh RX before retry, retry cancellation and stuck refresh",
+        "passive scan, WPA2 HT20, 1194 more beacons, voluntary disconnect, fresh IQ, reconnect on PCI and PCIe",
+        "pre-RX trigger stall guard, no calibration on a bad CRC frame",
+        "5 NF samples, fresh RX, HT20 IQ and HT40 ADC DC then IQ before authentication",
+        "completion observed by late timer, second attempt can finish after previous 32 second limit",
+        "two stuck IQ samples, invalid IQ power, no RX, blocked NF load, blocked NF measurement",
+        "all-ones CALMODE register records address on failure",
+        "legacy DMA status validation, WPA2 and external authenticator regressions"
+      ]
+    },
+    "unchanged_headers_compared_to_Connectivity_0.1.33": [
+      "Ath9kAdvancedABI.h",
+      "Ath9kChannels.h",
+      "Ath9kControlABI.h",
+      "Ath9kHTCapabilities.h"
+    ]
+  },
+  "pending": [
+    "Xcode build and kext loading on macOS Intel",
+    "Confirm trigger AGC, timing, fresh NF, IQ and link on actual AR9287. Compare dedicated profile if needed.",
+    "Verify DHCP, HTTPS, bidirectional traffic, reconnect and background scan on hardware"
+  ]
+}

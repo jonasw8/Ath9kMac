@@ -1,0 +1,28 @@
+{
+  "kext_version": "0.0.70",
+  "app_version": "0.1.5",
+  "host_cpp_tests": 103,
+  "host_python_tests": 5,
+  "asan_ubsan_executables": 14,
+  "mac_kernel_header_units": 26,
+  "mac_header_diagnostics": 0,
+  "bsd_c_imports": 19,
+  "adapter_syntax_units": 14,
+  "app_c_transport_executables": 2,
+  "linux_ht40_differential": {
+    "rf_cases": 810,
+    "power_olpc_cases": 260
+  },
+  "upstream_modules": {
+    "exit_code": 0,
+    "upstream": "wpa_supplicant 2.12",
+    "openssl": "3.5.9 static",
+    "test": "wpas_module_tests",
+    "socket_transport": "unavailable in this container; direct test entry point used"
+  },
+  "native_kext_build": "not run: requires macOS/Xcode",
+  "native_app_build": "not run: requires macOS/Xcode",
+  "physical_radio": "not run: requires AR9287 test machine",
+  "hardware_ccmp_scope": "TX only; RX and PMF remain software",
+  "roaming_scope": "background visits and automatic reassociation; FT/zero-loss not implemented"
+}

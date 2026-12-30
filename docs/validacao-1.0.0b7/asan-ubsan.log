@@ -1,0 +1,135 @@
+b5: passive BB watchdog, repeated event, active TX and OFDM failure passed
+b5: Osprey 21 checkpoints x 4 modes, descriptor chains, DMA reads and Kiwi CLKREQ passed
+b2: missing AR9002 calibration state rejected before MMIO
+Coexistence: three-wire, MCI DMA gates, single-stream PAPRD exclusion and open-link WoW resume passed
+PCI 168c:0023 SREV d.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0024 SREV c.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0027 SREV 40.1, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0029 SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002a SREV 80.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002b SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002c SREV c0.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0030 SREV 1c0.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0032 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0033 SREV 1c0.4, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0034 SREV 280.3, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0036 SREV 2c0.2, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0037 SREV 240.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002d SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:002e SREV 180.2, legacy attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0023 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0024 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0027 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0029 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:002a 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0030 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0033 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+PCI 168c:0034 5 GHz: passive DFS, regulatory guards and HT40 reset passed
+AR9565 board data: EEPROM preference, invalid EEPROM fallback to OTP and 2 GHz width limits passed
+AR9565 RX IQ: usable sample, signed saturation and preservation of previous coefficients passed
+PCI 168c:0036 SREV 2c0.0, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+PCI 168c:0036 SREV 2c0.1, EDMA attach/reset/RX/TX/stop/sleep/passive passed
+AR9485 polling: INI MSI bit retained, fatal cause preserved, real mask errors rejected
+PCI 168c:002b IRQ: transient reads, real timeout, BME-off reset and lost BAR guards passed
+PCI 168c:0032 IRQ: transient reads, real timeout, BME-off reset and lost BAR guards passed
+Multi-family guards: invalid SREV, truncated OTP, EEPROM checksum/PDADC, RXD stall and MMIO fault passed
+DFS managed client 168c:0030: passive discovery, peer lock, WPA2 and quiet stop passed
+DFS managed client 168c:002a: passive discovery, peer lock, WPA2 and quiet stop passed
+PCI 0032 SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 002b SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 0036 SAE status=30, AP=40960 ms, elapsed=40960 ms phase=connecting error=
+PCI 0032 TX descriptor rate=0x80 AR_2040_0=0 AR_GI0=1
+PCI 0032 notify-width=20 MHz, link width=40 MHz, TX= 7222 kbit/s
+Queue estimate: limits, retries, TID, sequence wrap, legacy and EDMA passed
+release28 native roaming: opt-in, three distinct samples, retune and port hold passed
+release28 RX-TID1=0 independent TX expiry and deferred DELBA passed
+release28 RX-TID1=1 independent TX expiry and deferred DELBA passed
+release28 id=002e mixed grouped=893 bytes
+release28 id=0032 mixed grouped=893 bytes
+release28 DMA=direct feedback=noACK cap=16 reductions=1
+release28 DMA=direct feedback=empty cap=16 reductions=1
+release28 DMA=bounce feedback=noACK cap=16 reductions=1
+release28 DMA=bounce feedback=empty cap=16 reductions=1
+Radio power: matching BR AP retune, neighbour isolation, no automatic increase on AR9287/AR9485 passed
+AR9287 adaptive BA: two 24/32 BAs, two clean retry batches, one QCU chain, direct/bounced DMA passed
+DFS: 600 s passive observation, generation, interruption and radar guards passed
+DynACK: opted-in HT station and RX telemetry on legacy and EDMA passed
+WPA2 retries: ADDBA extensions, PN, MIC, BAR and DELBA passed on AR9287/AR9280/AR9462
+84 retry selections and 28 split RX / oversize checks passed
+Block Ack: 140 cases on 14 HT IDs, direct/indirect DMA passed
+MCI: 17 slots including ring wrap on AR9462 and AR9565 with direct/indirect DMA passed
+ASPM: matching, asymmetric, missing bridge, AR9285 coexistence and changed wake policy passed
+Interrupts: independent GTT/CST and MAC liveness check passed
+AR9287: timer cancellation on sleep and network disable, delayed DMA recovery with WPA2 passed
+AR9287 PCI/PCIe: legacy RX/TX unstable DONE, busy QCU, ring wrap, WPA2 M4, direct/indirect DMA and fail-closed status tests passed
+AR9287: final NF refresh, verified stop, delayed retry with live RX, cancellation and chain masks passed
+AR9287: deferred IQ, live target beacon, WPA2, protected RX/TX, late completion, verified stop, failed stop, invalid IQ and fresh reset passed
+AR9287: scan, WPA2 HT20, 1194 simulated beacons and a new connection passed on PCI and PCIe
+AR9287: RX before IQ, 5 NF samples, HT40 ADC DC, bounded retry and safe failure passed
+Legacy adaptive TX: six IDs, direct/indirect DMA, linked tails, invalid snapshot, WPA2, bounded recovery and healthy pairs passed
+Legacy: four active QCUs, out-of-order completion, aggregate tail BA and selective retry passed
+MAC hang and silent RX recovered after verified DMA stop, late checks ignored
+AR9287: serialized A-MPDU, busy TXE, stall capture, WPA2 reauthentication, single MPDUs, bounded STBC fallback and manual reconnect passed
+64-frame TX BA window: two 32-MPDU aggregates, separate BA feedback and selective retry passed
+AR2427 and AR9485: TIM-based power save, PM transitions and U-APSD service timeout passed
+PCI 168c:0023 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0024 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0027 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0029 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:002a 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0030 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0033 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+PCI 168c:0034 5 GHz: scan policy, OFDM probe, HT40 and WPA2 traffic passed
+AR9285: external authentication, PMF and port authorization passed
+Multi-family macOS adapter: legacy and EDMA scan including final RX completions, Probe TX, HT20/MCS TX, open/WPA2 A-MPDU reorder, BAR/DELBA, authorization, power and DMA quarantine passed
+AR9485: mixed RSN discovery, CCMP unicast, TKIP GTK receive/rekey, MIC reports and timed countermeasures passed
+AR9485: protected HT20 TX and bounded fast polling during TX and RX passed
+AR9485: deferred NF load during traffic, verified reset and fresh WPA2 after persistent timeout passed
+AR9485 and AR9565: polling policy, PCI MSI guard, verified reset and WPA2 reassociation passed
+AR9485: EDMA overlap, cross-AC completions, ring wrap, underrun isolation and TX-stall recovery passed
+AR9485: HT40/SGI, CSA session continuity, ANI and split EDMA RX passed
+AR9485: RX time budget, queue bypass, shared INTx and watchdog fallback passed
+AR9485: CCMP RX key-ring replacement, verified completion, replay and software fallback passed
+AR9485: EDMA TX A-MPDU with partial Block Ack/MPDU retry and optional TX CCMP passed
+AR9485: mismatched TX BA TID ignored, retries bounded with original CCMP PN, BAR advance and DELBA fallback passed
+AR9485: negotiated power-save notices, passive off-channel scan, home restore and preserved WPA2 passed
+AR9485: reassociation holds the BSD link with the controlled port closed until authorized
+AR9485: external SAE, M4 ACK + IGTK, protected ADDBA/DELBA and deauthentication across PTK rekey passed
+AR9485: FT with a current association and installed PTK/IGTK, queued TX A-MSDU and fast channel change/fallback passed
+AR9565: default attach, INTx and fast polling, HT40 fallback, WPA3/PMF, CCMP offload and background scan passed
+Cycles 002e: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed
+Cycles 0032: 100 WPA2 connections/disconnects, 30 D3 resumes with fresh handshake passed
+b2: HT probe fallback, airtime bound and per-TID retry limits passed
+b2: AR9285/2427 ASPM policy and explicit BT wiring passed
+b2: 16 non-HT 5 GHz AP limits and 30 WPA2 resume orderings passed
+b2: AR9287 PCI/PCIe periodic IQ success, retry, retention, stuck trigger and bounded recovery passed
+b3: AR9287 idle IQ waits for U-APSD completion and PM=0 ACK before refresh
+b3: WPA2 AP return requires fresh handshake and stale ANI signal expires on legacy and EDMA
+b3: burst loss per MCS, width and GI, software retry isolation, sparse and partial BA passed
+b3: U-APSD single recovery and proactive roam fading/channel-change guard passed
+b3: 002e 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed
+b3: 0032 100 RX reorder allocation cycles, deferred free and AP return after 45 s passed
+b4: NSS, DFS, DMA spans, idle polling and cancelled timer passed
+b5: parallel BAR on legacy/EDMA, sequence wrap, global gate and fallback airtime passed
+b5: 64-event freeze, repeated clock samples and AR9287 chain exclusion passed
+b6: background return, replacement BSSID, external reauthentication and stale generation passed
+b6: ACK and first TX gates, retry bounds, countdown, split triplets, denial, HT20 and fresh association passed
+b6: 0023 join, early RX, zero cap, power and CSA passed
+b6: 0024 join, early RX, zero cap, power and CSA passed
+b6: 0027 join, early RX, zero cap, power and CSA passed
+b6: 0029 join, early RX, zero cap, power and CSA passed
+b6: 002a join, early RX, zero cap, power and CSA passed
+b6: 002b join, early RX, zero cap, power and CSA passed
+b6: 002c join, early RX, zero cap, power and CSA passed
+b6: 002d join, early RX, zero cap, power and CSA passed
+b6: 002e join, early RX, zero cap, power and CSA passed
+b6: 0030 join, early RX, zero cap, power and CSA passed
+b6: 0032 join, early RX, zero cap, power and CSA passed
+b6: 0033 join, early RX, zero cap, power and CSA passed
+b6: 0034 join, early RX, zero cap, power and CSA passed
+b6: 0036 join, early RX, zero cap, power and CSA passed
+b6: 0037 join, early RX, zero cap, power and CSA passed
+b6: 138 channel/power combinations, 60 join cases and 45 pre-IQ cases passed
+b7: cancellation retains stricter power, rejects a different AP, bounds public actions and clears normal countdowns
+b7: 594 checks on 15 PCI IDs and 46 band/security profiles passed (184 power, 138 timers, 184 cancel/chain/action/self, 88 width)
+b7: 96 RX sequences passed (reverse arrival, late gap, legitimate timeout, 12-bit wrap)

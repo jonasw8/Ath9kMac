@@ -1,0 +1,13 @@
+{
+  "app_project": "Ath9k Connectivity.xcodeproj",
+  "app_target_id": "DDE38ACC30A77C62009DE4FE",
+  "bundle_identifier_preserved": "br.com.jonasw8.app.Ath9k-Connectivity",
+  "deployment_target_preserved": "11.5",
+  "shared_scheme_checked": true,
+  "version": "0.1.5",
+  "kext_version": "0.0.70",
+  "abi_sha256": "ede04d2869ece17dcd107decd92c02108530e3aa5d13dc52f5d671b8a5e9dca0",
+  "external_project_source_dependencies": 0,
+  "native_app_build": "pending: macOS/Xcode required",
+  "app_transport_host_test": "passed"
+}
